@@ -1,0 +1,9 @@
+ipykernel
+datasets
+underthesea
+scikit-learn
+pandas
+numpy
+matplotlib
+psutil
+joblib

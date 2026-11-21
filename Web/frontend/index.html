@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17203A">
+  <title>NewsClassifier · Trò chuyện phân loại bài báo</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/fonts.css">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="app" id="app" data-sidebar="closed">
+    <!-- ---------- Lịch sử trò chuyện ---------- -->
+    <aside class="sidebar" id="sidebar" aria-label="Lịch sử trò chuyện">
+      <div class="sidebar-head">
+        <a href="/" class="brand" aria-label="NewsClassifier, về trang đầu">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          NewsClassifier
+        </a>
+        <button class="icon-button sidebar-close" id="sidebar-close" type="button" aria-label="Đóng lịch sử">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <button class="new-chat" id="new-chat" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        Cuộc trò chuyện mới
+      </button>
+      <label class="history-search">
+        <span class="visually-hidden">Tìm trong lịch sử</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+        <input id="history-search" type="search" placeholder="Tìm trong lịch sử" autocomplete="off">
+      </label>
+      <nav class="history" id="history" aria-label="Các cuộc trò chuyện"></nav>
+      <section class="bookmarklet-box" aria-labelledby="bookmarklet-title">
+        <h2 id="bookmarklet-title">Gửi bài từ trình duyệt</h2>
+        <a class="bookmarklet" id="bookmarklet" href="#" draggable="true" title="Kéo nút này lên thanh dấu trang">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+          Gửi sang NewsClassifier
+        </a>
+        <p>Kéo nút lên thanh dấu trang (Ctrl+Shift+B để hiện thanh). Khi đọc bài trên trang báo, bấm nút để gửi bài sang đây. Dùng khi trang báo chặn tải bằng đường dẫn.</p>
+      </section>
+      <div class="sidebar-foot">
+        <p class="model-state" id="model-state" role="status" data-state="checking">Đang kiểm tra mô hình</p>
+        <p class="model-info" id="model-info"></p>
+        <button class="link-button" id="clear-history" type="button">Xóa toàn bộ lịch sử</button>
+      </div>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+
+    <!-- ---------- Khung chat ---------- -->
+    <main class="chat" id="chat">
+      <header class="chat-head">
+        <button class="icon-button menu-button" id="menu-button" type="button" aria-label="Mở lịch sử" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <h1 class="chat-title" id="chat-title">Cuộc trò chuyện mới</h1>
+      </header>
+
+      <div class="thread" id="thread">
+        <section class="welcome" id="welcome" aria-labelledby="welcome-title">
+          <span class="welcome-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <h2 id="welcome-title">Gửi một bài báo, mình cho bạn biết nó thuộc nhóm nào</h2>
+          <p>Dán nội dung bài, gửi đường dẫn hoặc đính kèm tệp TXT, DOCX, PDF. Bài được kiểm tra ngay khi gửi.</p>
+          <ul class="groups" aria-label="Bốn nhóm chủ đề">
+            <li data-label="0"><span></span>Đời sống – Giáo dục – Xã hội</li>
+            <li data-label="1"><span></span>Khoa học – Công nghệ – Kỹ thuật</li>
+            <li data-label="2"><span></span>Văn hóa – Thể thao – Giải trí</li>
+            <li data-label="3"><span></span>Khác</li>
+          </ul>
+          <div class="examples" id="examples"></div>
+        </section>
+        <ol class="messages" id="messages" role="log" aria-live="polite" aria-label="Tin nhắn"></ol>
+      </div>
+
+      <form class="composer" id="composer" novalidate>
+        <div class="attachment" id="attachment" hidden>
+          <span class="file-icon" aria-hidden="true"></span>
+          <span class="attachment-name" id="attachment-name"></span>
+          <button class="icon-button small" id="attachment-remove" type="button" aria-label="Bỏ tệp đính kèm">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="composer-box" id="composer-box">
+          <input id="file" class="visually-hidden" type="file" accept=".txt,.docx,.pdf" tabindex="-1">
+          <button class="icon-button" id="attach" type="button" aria-label="Đính kèm tệp TXT, DOCX hoặc PDF" title="Đính kèm tệp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5l-7.8 7.8a5 5 0 01-7-7.1l8.5-8.5a3.3 3.3 0 014.7 4.7l-8.5 8.5a1.7 1.7 0 01-2.4-2.4l7.8-7.8"/></svg>
+          </button>
+          <label for="message" class="visually-hidden">Tin nhắn</label>
+          <textarea id="message" rows="1" maxlength="120000" placeholder="Dán bài báo, đường dẫn hoặc kéo thả tệp vào đây…" autocomplete="off"></textarea>
+          <button class="send" id="send" type="submit" aria-label="Gửi" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </button>
+        </div>
+        <p class="composer-hint"><span id="composer-count"></span>Enter để gửi · Shift + Enter để xuống dòng · Kết quả mang tính tham khảo</p>
+      </form>
+      <div class="drop-overlay" id="drop-overlay" hidden><p>Thả tệp TXT, DOCX hoặc PDF để phân loại</p></div>
+    </main>
+  </div>
+
+  <!-- ---------- Đọc toàn bài ---------- -->
+  <dialog class="reader" id="reader" aria-labelledby="reader-title">
+    <div class="reader-sheet" id="reader-sheet" data-label="none">
+      <header class="reader-head">
+        <span class="label-tag" id="reader-tag"></span>
+        <button class="icon-button" id="reader-close" type="button" aria-label="Đóng">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </header>
+      <article class="reader-body" tabindex="0">
+        <h2 id="reader-title"></h2>
+        <p class="reader-description" id="reader-description"></p>
+        <p class="reader-meta" id="reader-meta"></p>
+        <div class="reader-content" id="reader-content"></div>
+      </article>
+    </div>
+  </dialog>
+
+  <template id="tpl-typing">
+    <li class="message assistant">
+      <span class="avatar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="bubble typing">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="typing-step">Đang đọc bài báo…</span>
+      </div>
+    </li>
+  </template>
+</body>
+</html>

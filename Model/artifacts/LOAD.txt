@@ -1,0 +1,10 @@
+Giải nén ZIP và chạy Python từ thư mục giải nén.
+Cài thư viện: python -m pip install -r requirements.txt
+
+import joblib
+from news_preprocessing import predict_article
+model = joblib.load("news_classifier.joblib")
+label_id = predict_article(model, title="Tiêu đề", content="Nội dung đầy đủ của bài báo.")
+print(label_id)
+
+Tên nhóm tương ứng nằm trong labels.json. Chỉ nạp tệp joblib từ nguồn tin cậy.

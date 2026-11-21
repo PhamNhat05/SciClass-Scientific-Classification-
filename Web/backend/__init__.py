@@ -1,0 +1,1 @@
+"""NewsClassifier web application."""

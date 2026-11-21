@@ -1,0 +1,16 @@
+# Cấu hình triển khai NewsClassifier lên Render (gói Free).
+# Render đọc tệp này khi tạo dịch vụ bằng New > Blueprint và tự triển khai lại mỗi lần đẩy code lên GitHub.
+services:
+  - type: web
+    name: newsclassifier
+    runtime: python
+    plan: free
+    # Cài thư viện của web và đúng phiên bản thư viện đã huấn luyện ra mô hình.
+    buildCommand: pip install -r Web/requirements.txt -r Model/artifacts/requirements.txt
+    startCommand: cd Web && python -m uvicorn backend.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips "*"
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      # Mô hình được huấn luyện bằng Python 3.11; dùng cùng nhánh phiên bản để nạp joblib an toàn.
+      - key: PYTHON_VERSION
+        value: "3.11"

@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dữ liệu lớn (hàng trăm MB, vượt giới hạn 100 MB/tệp của GitHub) và điều khoản dataset: không đưa lên git
+data/cache/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/manifests/*
+!data/manifests/.gitkeep
+Data/cache/
+Data/raw/*
+Data/processed/*
+Data/manifests/*
+
+# Mô hình: giữ gói đang dùng (khoảng 1 MB) để web trên Render chạy được; bỏ các lần chạy thử
+Model/runs/
+Model/artifacts/results/
+Model/results/test_predictions.csv
+
+# Tệp tạm trên máy
+tools/
+_ban_cu_*/

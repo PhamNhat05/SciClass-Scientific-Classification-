@@ -1,0 +1,14 @@
+max_article_chars = 120000
+max_upload_bytes = 8388608
+max_fetch_bytes = 6291456
+max_document_inflated_bytes = 33554432
+max_pdf_pages = 50
+fetch_timeout_seconds = 8
+max_redirects = 8
+# Bài có cấu trúc bài nghiên cứu khoa học (Tóm tắt, Từ khóa, Phương pháp, Tài liệu tham khảo...)
+# được xếp vào nhóm 1 Khoa học – Công nghệ – Kỹ thuật thay cho nhãn của mô hình tin tức.
+academic_override = true
+# Dưới ngưỡng xác suất này, web cảnh báo mô hình đang phân vân.
+low_confidence = 0.6
+# Tin nhắn chat ngắn hơn ngưỡng này (ký tự) không được phân loại; dữ liệu huấn luyện loại bài dưới 100 ký tự.
+min_chat_chars = 80

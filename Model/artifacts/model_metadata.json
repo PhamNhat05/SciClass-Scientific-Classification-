@@ -1,0 +1,248 @@
+{
+  "trained_at_utc": "2026-11-20T16:35:41.598428+00:00",
+  "python_version": "3.11.4",
+  "dependency_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "underthesea": "9.5.0",
+    "underthesea-core": "3.3.2"
+  },
+  "dataset": "VLUS06/VietOnlineNews",
+  "dataset_revision": "bd8d2a865c8981d34cb9d85f69f62bda7c40b520",
+  "config": {
+    "seed": 42,
+    "mapping_version": "1",
+    "minimum_content_chars": 100,
+    "near_duplicate_distance": 3,
+    "near_duplicate_min_length_ratio": 0.8,
+    "tfidf": {
+      "max_features": 20000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "sublinear_tf": true,
+      "norm": "l2",
+      "use_idf": true,
+      "smooth_idf": true
+    },
+    "svm_c": [
+      0.1,
+      1,
+      10
+    ],
+    "knn_k": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "knn_batch": 256,
+    "mlp": {
+      "hidden_layer_sizes": [
+        128
+      ],
+      "activation": "relu",
+      "solver": "adam",
+      "learning_rate_init": 0.001,
+      "batch_size": 256,
+      "alpha": 0.0001
+    },
+    "mlp_epochs": 100,
+    "mlp_patience": 10,
+    "mlp_min_delta": 0.0001,
+    "smoke_rows_per_label": {
+      "train": 300,
+      "validation": 100
+    }
+  },
+  "mapping": {
+    "đời sống": 0,
+    "giáo dục": 0,
+    "pháp luật": 0,
+    "sức khỏe": 0,
+    "thời sự": 0,
+    "khoa học công nghệ": 1,
+    "giải trí": 2,
+    "thể thao": 2,
+    "kinh doanh": 3,
+    "bất động sản": 3
+  },
+  "label_counts": {
+    "train": {
+      "0": 62177,
+      "1": 14705,
+      "2": 51190,
+      "3": 27906
+    },
+    "validation": {
+      "0": 13323,
+      "1": 3151,
+      "2": 10970,
+      "3": 5982
+    },
+    "test": {
+      "0": 13331,
+      "1": 3151,
+      "2": 10971,
+      "3": 5982
+    }
+  },
+  "review_csv_sha256": null,
+  "model_bytes": 876939,
+  "selection": {
+    "candidate": "LinearSVC_C1",
+    "params": {
+      "C": 1
+    },
+    "macro_f1": 0.9462999223387426,
+    "accuracy": 0.9547358343804224,
+    "min_class_f1": 0.906585510186829,
+    "validation_predict_seconds": 0.0921396999983699,
+    "classification_report": {
+      "0": {
+        "precision": 0.9493652089984409,
+        "recall": 0.959768820836148,
+        "f1-score": 0.9545386682591819,
+        "support": 13323.0
+      },
+      "1": {
+        "precision": 0.9421170450911417,
+        "recall": 0.9349412884798477,
+        "f1-score": 0.9385154507805034,
+        "support": 3151.0
+      },
+      "2": {
+        "precision": 0.984976782299918,
+        "recall": 0.986144029170465,
+        "f1-score": 0.9855600601284562,
+        "support": 10970.0
+      },
+      "3": {
+        "precision": 0.9170514793911407,
+        "recall": 0.8963557338682715,
+        "f1-score": 0.906585510186829,
+        "support": 5982.0
+      },
+      "accuracy": 0.9547358343804224,
+      "macro avg": {
+        "precision": 0.9483776289451604,
+        "recall": 0.9443024680886831,
+        "f1-score": 0.9462999223387426,
+        "support": 33426.0
+      },
+      "weighted avg": {
+        "precision": 0.9545862723663111,
+        "recall": 0.9547358343804224,
+        "f1-score": 0.9546272136711906,
+        "support": 33426.0
+      }
+    }
+  },
+  "test_metrics": {
+    "macro_f1": 0.9429523809538917,
+    "accuracy": 0.9520263197248392,
+    "classification_report": {
+      "0": {
+        "precision": 0.9483131004692038,
+        "recall": 0.9551421498762284,
+        "f1-score": 0.951715374841169,
+        "support": 13331.0
+      },
+      "1": {
+        "precision": 0.9400580083789881,
+        "recall": 0.925737860996509,
+        "f1-score": 0.9328429804924848,
+        "support": 3151.0
+      },
+      "2": {
+        "precision": 0.983625943782407,
+        "recall": 0.9855983957706681,
+        "f1-score": 0.9846111819340739,
+        "support": 10971.0
+      },
+      "3": {
+        "precision": 0.9079837618403248,
+        "recall": 0.8973587428953528,
+        "f1-score": 0.9026399865478393,
+        "support": 5982.0
+      },
+      "accuracy": 0.9520263197248392,
+      "macro avg": {
+        "precision": 0.9449952036177309,
+        "recall": 0.9409592873846896,
+        "f1-score": 0.9429523809538917,
+        "support": 33435.0
+      },
+      "weighted avg": {
+        "precision": 0.9519067988432109,
+        "recall": 0.9520263197248392,
+        "f1-score": 0.9519505778396093,
+        "support": 33435.0
+      }
+    },
+    "confusion_counts": [
+      [
+        12733,
+        65,
+        136,
+        397
+      ],
+      [
+        96,
+        2917,
+        20,
+        118
+      ],
+      [
+        114,
+        15,
+        10813,
+        29
+      ],
+      [
+        484,
+        106,
+        24,
+        5368
+      ]
+    ],
+    "confusion_normalized": [
+      [
+        0.9551421498762284,
+        0.0048758532743230065,
+        0.010201785312429676,
+        0.02978021153701898
+      ],
+      [
+        0.030466518565534752,
+        0.925737860996509,
+        0.006347191367819739,
+        0.037448429070136464
+      ],
+      [
+        0.010391030899644518,
+        0.0013672409078479629,
+        0.9855983957706681,
+        0.0026433324218393946
+      ],
+      [
+        0.08090939485122033,
+        0.017719826145101973,
+        0.004012036108324975,
+        0.8973587428953528
+      ]
+    ]
+  },
+  "reload_example": {
+    "input": {
+      "title": "Đại học công bố phương án tuyển sinh",
+      "content": "Trường đại học công bố chỉ tiêu tuyển sinh và hướng dẫn học sinh đăng ký nguyện vọng."
+    },
+    "prediction": 0
+  }
+}
