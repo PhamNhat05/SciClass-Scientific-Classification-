@@ -1,14 +1,12 @@
-"""Nhận diện văn bản học thuật (bài nghiên cứu khoa học) và ngôn ngữ đầu vào.
+"""Tín hiệu cấu trúc bài nghiên cứu, ngôn ngữ đầu vào, và trích phần tóm tắt, từ khóa.
 
-Mô hình phân loại được huấn luyện trên tin tức báo điện tử, nên lớp
-"Khoa học – Công nghệ – Kỹ thuật" chủ yếu học từ vựng tin công nghệ
-(điện thoại, viễn thông, chuyển đổi số...). Bài nghiên cứu khoa học có văn phong
-và từ vựng khác hẳn nên hay bị xếp sai. Theo định nghĩa nhóm (README, bảng bốn nhóm chủ đề), nhóm 1
-bao gồm "nghiên cứu, phát minh, công nghệ và phương pháp ... trong mọi ngành nghề",
-vì vậy bài có cấu trúc của một công trình nghiên cứu được xếp vào nhóm 1.
-
-Bộ nhận diện dựa trên cấu trúc bài (Tóm tắt, Từ khóa, Phương pháp, Tài liệu tham khảo...)
-và dấu hiệu trích dẫn, thống kê; không dựa vào một từ khóa đơn lẻ như "nghiên cứu".
+Quyết định "tin báo hay bài nghiên cứu" do Mô hình 1 (nhóm 4 Bài nghiên cứu) đưa ra.
+Mô-đun này chỉ:
+  * liệt kê dấu hiệu cấu trúc (Tóm tắt, Từ khóa, Phương pháp, Tài liệu tham khảo, trích dẫn...)
+    để hiển thị cho người dùng;
+  * trích phần Tóm tắt và Từ khóa từ PDF/DOCX nguyên bài, vì mô hình lĩnh vực học từ
+    tiêu đề + từ khóa + tóm tắt;
+  * ước lượng ngôn ngữ để cảnh báo văn bản không phải tiếng Việt.
 """
 
 import re
@@ -95,3 +93,30 @@ def describe(signals: dict) -> list[str]:
     parts = [SECTION_NAMES[name] for name in signals["sections"]]
     parts += [CUE_NAMES[name] for name in signals["cues"]]
     return parts
+
+
+# Trích tóm tắt và từ khóa. Mục Tóm tắt kết thúc ở mục kế tiếp (Từ khóa, Abstract, Mở đầu...).
+ABSTRACT_START = re.compile(rf"(?:^|\n)[ \t]*{NUMBERING}tóm[ \t]*tắt[ \t]*(?:[:.\n—–]|-\s)", re.IGNORECASE)
+KEYWORDS_START = re.compile(r"(?:^|\n|[.]\s)[ \t]*(?:từ[ \t]*kh[oó]á|từ[ \t]*khóa)[ \t]*[:.\-–—][ \t]*", re.IGNORECASE)
+ABSTRACT_END = re.compile(
+    rf"(?:^|\n|[.;]\s)[ \t]*{NUMBERING}(?:{SECTIONS['keywords']}|abstract|{SECTIONS['intro']}|"
+    rf"{SECTIONS['objective']}|{SECTIONS['method']})[ \t]*(?:[:.\n—–]|-\s)", re.IGNORECASE)
+MAX_ABSTRACT_CHARS = 3000
+
+
+def paper_parts(text: str) -> dict:
+    """Trả về {"abstract", "keywords"} trích từ phần đầu văn bản; chuỗi rỗng nếu không tìm thấy."""
+    head = unicodedata.normalize("NFC", text or "")[:40000]
+    abstract = ""
+    start = ABSTRACT_START.search(head)
+    if start:
+        rest = head[start.end():start.end() + MAX_ABSTRACT_CHARS + 500]
+        end = ABSTRACT_END.search(rest)
+        stop = MAX_ABSTRACT_CHARS if end is None else end.start() + (rest[end.start()] in ".;")
+        abstract = " ".join(rest[:stop].split())
+    keywords = ""
+    found = KEYWORDS_START.search(head)
+    if found:
+        line = head[found.end():found.end() + 400].split("\n", 1)[0]
+        keywords = " ".join(line.split()).rstrip(".")[:300]
+    return {"abstract": abstract if len(abstract) >= 150 else "", "keywords": keywords}

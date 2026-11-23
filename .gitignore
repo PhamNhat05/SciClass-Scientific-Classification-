@@ -3,7 +3,7 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Dữ liệu lớn (hàng trăm MB, vượt giới hạn 100 MB/tệp của GitHub) và điều khoản dataset: không đưa lên git
+# Dữ liệu lớn (hàng trăm MB, vượt giới hạn 100 MB/tệp của GitHub): notebook tự tải và tạo lại
 data/cache/
 data/raw/*
 !data/raw/.gitkeep
@@ -11,15 +11,15 @@ data/processed/*
 !data/processed/.gitkeep
 data/manifests/*
 !data/manifests/.gitkeep
-Data/cache/
-Data/raw/*
-Data/processed/*
-Data/manifests/*
+data/papers/*
+!data/papers/stats/
+Data/
 
-# Mô hình: giữ gói đang dùng (khoảng 1 MB) để web trên Render chạy được; bỏ các lần chạy thử
+# Mô hình: chỉ giữ gói đã đóng gói mà web dùng (Model/artifacts/sciclass); kết quả và các lần chạy ở trên máy
 Model/runs/
-Model/artifacts/results/
-Model/results/test_predictions.csv
+Model/results/
+Model/artifacts/*
+!Model/artifacts/sciclass/
 
 # Tệp tạm trên máy
 tools/

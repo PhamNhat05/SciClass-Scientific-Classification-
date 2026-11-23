@@ -6,7 +6,7 @@
     python start.py --no-browser    # không tự mở trình duyệt
 
 Lần đầu, script tạo môi trường ảo .venv ở thư mục dự án và cài thư viện
-(Web/requirements.txt và Model/artifacts/requirements.txt — đúng phiên bản đã huấn luyện mô hình).
+(Web/requirements.txt và requirements.txt của gói mô hình — đúng phiên bản đã huấn luyện mô hình).
 Những lần sau chỉ cài lại khi các tệp requirements thay đổi. Dừng web bằng Ctrl+C.
 """
 
@@ -29,7 +29,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 WEB_DIR = ROOT / "Web"
 VENV_DIR = ROOT / ".venv"
-REQUIREMENTS = [WEB_DIR / "requirements.txt", ROOT / "Model" / "artifacts" / "requirements.txt"]
+# Thư viện của web và của gói mô hình (gói ghép sciclass nếu có, nếu không thì gói tin báo cũ).
+MODEL_REQUIREMENTS = [ROOT / "Model" / "artifacts" / name / "requirements.txt" for name in ("sciclass", "news")]
+REQUIREMENTS = [WEB_DIR / "requirements.txt",
+                next((path for path in MODEL_REQUIREMENTS if path.is_file()), MODEL_REQUIREMENTS[-1])]
 STAMP = VENV_DIR / "newsclassifier-requirements.txt"
 MIN_PYTHON = (3, 11)
 
@@ -154,9 +157,15 @@ def launch(port: int = 8000, lan: bool = False) -> tuple[subprocess.Popen | None
     say(f"Khởi động web ở cổng {port}...")
     process = start_server(python, port, host)
     info = wait_until_ready(process, port)
-    status = {"ready": "Mô hình đã sẵn sàng", "missing": "CHƯA CÓ GÓI MÔ HÌNH (Model/artifacts)",
+    status = {"ready": "Mô hình đã sẵn sàng", "missing": "CHƯA CÓ GÓI MÔ HÌNH (Model/artifacts/sciclass)",
               "load_error": "KHÔNG NẠP ĐƯỢC MÔ HÌNH, xem lỗi ở trên"}.get(info.get("model_status"), "?")
     say(f"Web đang chạy tại http://127.0.0.1:{port} · {status}")
+    kind = {"sciclass": "mô hình ghép SciClass (5 nhóm, bài nghiên cứu → 6 lĩnh vực)",
+            "news": "mô hình tin báo 4 nhóm cũ (chưa có Model/artifacts/sciclass)"}.get(info.get("model_kind"))
+    if kind:
+        say(f"Đang dùng {kind}")
+    if info.get("paper_model_status") == "load_error":
+        say("KHÔNG NẠP ĐƯỢC gói Model/artifacts/sciclass, xem lỗi ở trên")
     if lan:
         for address in lan_addresses():
             say(f"Máy khác cùng mạng mở: http://{address}:{port}")

@@ -1,0 +1,10 @@
+Cài thư viện: python -m pip install -r requirements.txt
+Chạy Python từ thư mục chứa gói:
+
+import joblib
+import news_preprocessing, sciclass_model   # cần cho joblib.load
+model = joblib.load("sciclass.joblib")
+print(model.predict(["Tiêu đề\nNội dung văn bản..."]))   # "news:0".."news:3" hoặc "paper:1".."paper:6"
+print(model.predict_proba(["..."]), model.labels_)
+
+Tên nhãn nằm trong labels.json. Chỉ nạp tệp joblib từ nguồn tin cậy.

@@ -220,12 +220,17 @@ def extract_pasted_html(html: str) -> dict:
 
 
 def extract_file(filename: str, data: bytes) -> str:
+    return read_document(filename, data)[0]
+
+
+def read_document(filename: str, data: bytes) -> tuple[str, str]:
+    """Trả về (nội dung, tiêu đề ghi trong thông tin tệp PDF/DOCX — có thể rỗng)."""
     extension = Path(filename).suffix.lower()
     try:
         if extension == ".txt":
             if data.startswith((b"\xff\xfe", b"\xfe\xff")):
-                return data.decode("utf-16")
-            return data.decode("utf-8-sig")
+                return data.decode("utf-16"), ""
+            return data.decode("utf-8-sig"), ""
         if extension == ".docx":
             from docx import Document
 
@@ -233,7 +238,8 @@ def extract_file(filename: str, data: bytes) -> str:
                 if sum(item.file_size for item in archive.infolist()) > LIMITS["max_document_inflated_bytes"]:
                     raise ArticleError("Tệp DOCX quá lớn sau khi giải nén.")
             document = Document(BytesIO(data))
-            return "\n\n".join(paragraph.text for paragraph in document.paragraphs if paragraph.text.strip())
+            content = "\n\n".join(paragraph.text for paragraph in document.paragraphs if paragraph.text.strip())
+            return content, (document.core_properties.title or "").strip()
         if extension == ".pdf":
             from pypdf import PdfReader
 
@@ -245,7 +251,8 @@ def extract_file(filename: str, data: bytes) -> str:
             content = "\n\n".join(page.extract_text() or "" for page in reader.pages)
             if not content.strip():
                 raise ArticleError("PDF không có lớp văn bản. Hãy dùng bản có thể bôi đen và sao chép chữ.")
-            return content
+            metadata = reader.metadata
+            return content, str((metadata.title if metadata else "") or "").strip()
     except ArticleError:
         raise
     except UnicodeDecodeError as exc:

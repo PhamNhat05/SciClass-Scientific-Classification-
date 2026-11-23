@@ -5,9 +5,15 @@ max_document_inflated_bytes = 33554432
 max_pdf_pages = 50
 fetch_timeout_seconds = 8
 max_redirects = 8
-# Bài có cấu trúc bài nghiên cứu khoa học (Tóm tắt, Từ khóa, Phương pháp, Tài liệu tham khảo...)
-# được xếp vào nhóm 1 Khoa học – Công nghệ – Kỹ thuật thay cho nhãn của mô hình tin tức.
-academic_override = true
+# Mô hình 1 cho xác suất văn bản thuộc nhóm 4 (Bài nghiên cứu). Khi xác suất này cách 50% ít hơn paper_margin,
+# web cảnh báo mô hình phân vân giữa tin báo và bài nghiên cứu.
+paper_margin = 0.15
+
+# Chỉ dùng khi chưa có gói SciClass (web chạy bằng mô hình tin báo 4 nhóm cũ).
+# Nhãn luôn do mô hình quyết định. Bộ nhận diện bài nghiên cứu khoa học (Tóm tắt, Từ khóa, Phương pháp,
+# Tài liệu tham khảo...) chỉ thêm cảnh báo. Đặt true để ép bài nhận ra là bài nghiên cứu vào nhóm 1
+# (quy tắc ghi đè kết quả mô hình — không khuyến khích).
+academic_override = false
 # Dưới ngưỡng xác suất này, web cảnh báo mô hình đang phân vân.
 low_confidence = 0.6
 # Tin nhắn chat ngắn hơn ngưỡng này (ký tự) không được phân loại; dữ liệu huấn luyện loại bài dưới 100 ký tự.

@@ -22,6 +22,15 @@
   --c1: #2f54d6; --on-c1: #ffffff; --tint-c1: #e6ebfb;  /* Khoa học – Công nghệ – Kỹ thuật */
   --c2: #c83a6e; --on-c2: #ffffff; --tint-c2: #f9e4ec;  /* Văn hóa – Thể thao – Giải trí */
   --c3: #5f6b80; --on-c3: #ffffff; --tint-c3: #eceef2;  /* Khác */
+  --c4: #6b3fa0; --on-c4: #ffffff; --tint-c4: #efe8f7;  /* Bài nghiên cứu (Mô hình 1, nhóm 4) */
+
+  /* Sáu lĩnh vực bài nghiên cứu (Thông tư 24/2025/TT-BKHCN) */
+  --f1: #0f7f86; --on-f1: #ffffff; --tint-f1: #ddf1f2;  /* Khoa học tự nhiên */
+  --f2: #4b3fb5; --on-f2: #ffffff; --tint-f2: #eae8f9;  /* Khoa học kỹ thuật và công nghệ */
+  --f3: #c0392b; --on-f3: #ffffff; --tint-f3: #f9e3e0;  /* Khoa học y, dược */
+  --f4: #3b7f35; --on-f4: #ffffff; --tint-f4: #e4f1e2;  /* Khoa học nông nghiệp */
+  --f5: #e08a1e; --on-f5: #17203a; --tint-f5: #fcefdc;  /* Khoa học xã hội */
+  --f6: #8a5236; --on-f6: #ffffff; --tint-f6: #f3e8e1;  /* Khoa học nhân văn */
 
   --error: #b3261e;
   --error-tint: #fbe9e7;
@@ -61,6 +70,13 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 [data-label="1"] { --c: var(--c1); --on-c: var(--on-c1); --tint: var(--tint-c1); }
 [data-label="2"] { --c: var(--c2); --on-c: var(--on-c2); --tint: var(--tint-c2); }
 [data-label="3"] { --c: var(--c3); --on-c: var(--on-c3); --tint: var(--tint-c3); }
+[data-label="4"] { --c: var(--c4); --on-c: var(--on-c4); --tint: var(--tint-c4); }
+[data-label="f1"] { --c: var(--f1); --on-c: var(--on-f1); --tint: var(--tint-f1); }
+[data-label="f2"] { --c: var(--f2); --on-c: var(--on-f2); --tint: var(--tint-f2); }
+[data-label="f3"] { --c: var(--f3); --on-c: var(--on-f3); --tint: var(--tint-f3); }
+[data-label="f4"] { --c: var(--f4); --on-c: var(--on-f4); --tint: var(--tint-f4); }
+[data-label="f5"] { --c: var(--f5); --on-c: var(--on-f5); --tint: var(--tint-f5); }
+[data-label="f6"] { --c: var(--f6); --on-c: var(--on-f6); --tint: var(--tint-f6); }
 [data-label="none"] { --c: var(--line-strong); --on-c: var(--ink); --tint: var(--wash); }
 
 /* ---------- Khung ứng dụng ---------- */
@@ -285,6 +301,10 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .note svg { width: 17px; height: 17px; flex: none; margin-top: 1px; }
 .note.academic { background: var(--tint-c1); color: #1d3593; }
 .note.warning { background: var(--warn-tint); color: var(--warn); }
+.note.router { background: var(--wash); color: var(--ink-soft); }
+.note.router > div { flex: 1; }
+.router-track { height: 6px; margin-top: .4rem; border-radius: 3px; background: var(--line); overflow: hidden; }
+.router-fill { height: 100%; border-radius: 3px; background: var(--ink-soft); }
 .chips { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .35rem; }
 .chips span { padding: .1rem .45rem; border-radius: 6px; background: rgba(47, 84, 214, .12); font-size: .72rem; font-weight: 600; }
 

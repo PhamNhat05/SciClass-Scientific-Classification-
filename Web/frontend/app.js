@@ -110,9 +110,15 @@ function currentChat() {
   return chats.find((chat) => chat.id === currentId) || null;
 }
 
+// Bài nghiên cứu dùng bảng màu riêng cho 6 lĩnh vực (f1–f6), tin báo dùng màu 4 nhóm (0–3).
+const isPaper = (prediction) => prediction.kind === "paper";
+const labelKey = (prediction) => (isPaper(prediction) ? "f" : "") + prediction.label_id;
+const labelTag = (prediction) => isPaper(prediction)
+  ? `Bài nghiên cứu · ${prediction.label_name}` : prediction.label_name;
+
 function chatLabel(chat) {
   const last = [...chat.messages].reverse().find((message) => message.prediction);
-  return last ? String(last.prediction.label_id) : "none";
+  return last ? labelKey(last.prediction) : "none";
 }
 
 /* ---------- Thanh lịch sử ---------- */
@@ -226,7 +232,35 @@ function userMessage(message) {
 }
 
 /* ---------- Tin nhắn trả lời ---------- */
+function routerSentence(prediction) {
+  const router = prediction.router;
+  if (!router) return "";
+  const paper = percent(router.probability_paper);
+  return isPaper(prediction)
+    ? ` Mô hình 1 xếp văn bản vào nhóm Bài nghiên cứu (xác suất ${paper}), rồi Mô hình 2 tìm lĩnh vực.`
+    : ` Xác suất là bài nghiên cứu chỉ ${paper}.`;
+}
+
+function paperReply(prediction) {
+  const ranked = [...prediction.probabilities].sort((a, b) => b.probability - a.probability);
+  const head = [
+    {text: "Đây là bài nghiên cứu thuộc lĩnh vực "},
+    {text: prediction.label_name, cls: "label-word", label: labelKey(prediction)},
+    {text: ` (mã ${prediction.label_id}, Thông tư 24/2025/TT-BKHCN).`},
+  ];
+  let detail;
+  if (prediction.confidence >= 0.85) {
+    detail = `Mô hình 2 khá chắc chắn với xác suất ${percent(prediction.confidence)}.`;
+  } else if (prediction.confidence >= 0.6) {
+    detail = `Xác suất ${percent(prediction.confidence)}; lĩnh vực gần thứ hai là ${ranked[1].label_name} (${percent(ranked[1].probability)}).`;
+  } else {
+    detail = `Mô hình 2 phân vân giữa ${ranked[0].label_name} (${percent(ranked[0].probability)}) và ${ranked[1].label_name} (${percent(ranked[1].probability)}); bài có thể mang tính liên ngành.`;
+  }
+  return [head, [{text: detail + routerSentence(prediction)}]];
+}
+
 function replySegments(prediction) {
+  if (isPaper(prediction)) return paperReply(prediction);
   const label = String(prediction.label_id);
   const head = [
     {text: "Bài này thuộc nhóm "},
@@ -240,6 +274,9 @@ function replySegments(prediction) {
       ? ` Nếu chỉ dựa vào từ vựng tin tức, ${modelName} sẽ nghiêng về nhóm ${prediction.model_label_name} (${percent(prediction.confidence)}).`
       : "";
     detail = "Đây là một bài nghiên cứu khoa học: bài có cấu trúc của công trình nghiên cứu, nên được xếp vào nhóm Khoa học – Công nghệ – Kỹ thuật." + fromModel;
+  } else if (prediction.academic?.detected && !prediction.router) {
+    detail = `Kết quả của ${modelName}, xác suất ${percent(prediction.confidence)}. Lưu ý: văn bản có dạng bài nghiên cứu khoa học, `
+      + "loại văn bản mô hình chưa được học (mô hình học từ tin báo), nên kết quả kém tin cậy.";
   } else if (prediction.confidence >= 0.85) {
     detail = `${capitalize(modelName)} khá chắc chắn với xác suất ${percent(prediction.confidence)}.`;
   } else if (prediction.confidence >= 0.6) {
@@ -247,7 +284,7 @@ function replySegments(prediction) {
   } else {
     detail = `${capitalize(modelName)} còn phân vân giữa ${ranked[0].label_name} (${percent(ranked[0].probability)}) và ${ranked[1].label_name} (${percent(ranked[1].probability)}).`;
   }
-  return [head, [{text: detail}]];
+  return [head, [{text: detail + routerSentence(prediction)}]];
 }
 
 const capitalize = (text) => text.charAt(0).toLocaleUpperCase("vi") + text.slice(1);
@@ -280,7 +317,7 @@ async function typeReply(container, paragraphs, animate) {
 }
 
 function previewCard(article, prediction) {
-  const label = String(prediction.label_id);
+  const label = labelKey(prediction);
   const url = article.source_url ? safeUrl(article.source_url) : null;
   const length = article.length || article.content.length;
   const minutes = Math.max(1, Math.round(length / 1100));
@@ -290,7 +327,7 @@ function previewCard(article, prediction) {
     article.filename ? el("span", {text: article.filename}) : null);
   return el("section", {class: "card preview", "data-label": label, "aria-label": "Xem trước bài báo"},
     el("div", {class: "preview-body"},
-      el("span", {class: "label-tag", text: prediction.label_name}),
+      el("span", {class: "label-tag", text: labelTag(prediction)}),
       el("h3", {text: article.title || "Bài không có tiêu đề"}),
       article.description ? el("p", {class: "description", text: article.description}) : null,
       meta,
@@ -301,22 +338,36 @@ function previewCard(article, prediction) {
 }
 
 function resultCard(prediction) {
-  const label = String(prediction.label_id);
+  const paper = isPaper(prediction);
+  const label = labelKey(prediction);
+  const prefix = paper ? "f" : "";
   const sub = prediction.decided_by === "academic" ? "Nhận diện bài nghiên cứu khoa học"
-    : `${capitalize(modelName)} · xác suất ${percent(prediction.confidence)}`;
+    : `${paper ? "Mô hình 2 · lĩnh vực" : capitalize(modelName)} · xác suất ${percent(prediction.confidence)}`;
   const top = Math.max(...prediction.probabilities.map((item) => item.probability));
   const bars = el("div", {class: "bars"});
   for (const item of [...prediction.probabilities].sort((a, b) => a.label_id - b.label_id)) {
     const fill = el("div", {class: "bar-fill", "data-width": (item.probability * 100).toFixed(1) + "%"});
-    bars.append(el("div", {class: "bar" + (item.probability === top ? " is-top" : ""), "data-label": String(item.label_id)},
+    bars.append(el("div", {class: "bar" + (item.probability === top ? " is-top" : ""), "data-label": prefix + item.label_id},
       el("span", {class: "bar-name", text: `${item.label_id} · ${item.label_name}`}),
       el("span", {class: "bar-value", text: percent(item.probability)}),
       el("div", {class: "bar-track"}, fill)));
   }
   const notes = [];
+  if (prediction.router) {
+    const value = prediction.router.probability_paper;
+    notes.push(el("div", {class: "note router"}, icon(ICONS.flask),
+      el("div", {}, `Mô hình 1: ${paper ? "nhóm Bài nghiên cứu" : "tin báo"} · xác suất là bài nghiên cứu ${percent(value)}`,
+        el("div", {class: "router-track"}, el("div", {class: "router-fill", style: `width: ${(value * 100).toFixed(1)}%`})))));
+  }
+  if (paper && prediction.paper?.keywords) {
+    notes.push(el("div", {class: "note academic"}, icon(ICONS.book),
+      el("div", {}, "Từ khóa của bài:",
+        el("div", {class: "chips"}, prediction.paper.keywords.split(/[;,]/).map((word) => word.trim()).filter(Boolean)
+          .slice(0, 8).map((word) => el("span", {text: word}))))));
+  }
   if (prediction.academic?.detected) {
     notes.push(el("div", {class: "note academic"}, icon(ICONS.flask),
-      el("div", {}, "Có cấu trúc bài nghiên cứu khoa học:",
+      el("div", {}, "Dấu hiệu bài nghiên cứu khoa học:",
         el("div", {class: "chips"}, prediction.academic.signals.map((signal) => el("span", {text: signal}))))));
   }
   for (const warning of prediction.warnings || []) {
@@ -327,7 +378,7 @@ function resultCard(prediction) {
     el("div", {class: "verdict", "data-label": label},
       el("span", {class: "verdict-code", text: label}),
       el("div", {}, el("p", {class: "verdict-name", text: prediction.label_name}), el("p", {class: "verdict-sub", text: sub}))),
-    el("h4", {text: "Xác suất theo mô hình"}),
+    el("h4", {text: paper ? "Xác suất theo lĩnh vực" : "Xác suất theo mô hình"}),
     bars,
     el("p", {class: "bars-note", text: prediction.calibrated ? "Xác suất đã hiệu chỉnh trên tập validation." : "Xác suất chưa được hiệu chỉnh, chỉ để so sánh tương đối."}),
     notes);
@@ -371,9 +422,8 @@ function assistantMessage(message, {animate}) {
 
 /* ---------- Đọc toàn bài ---------- */
 function openReader(article, prediction) {
-  const label = String(prediction.label_id);
-  $("reader-sheet").dataset.label = label;
-  $("reader-tag").textContent = `${label} · ${prediction.label_name}`;
+  $("reader-sheet").dataset.label = labelKey(prediction);
+  $("reader-tag").textContent = `${prediction.label_id} · ${labelTag(prediction)}`;
   $("reader-title").textContent = article.title || "Bài không có tiêu đề";
   $("reader-description").textContent = article.description || "";
   $("reader-description").hidden = !article.description;
@@ -649,6 +699,14 @@ async function checkHealth() {
     if (name) parts.push(name);
     if (typeof info.test_macro_f1 === "number") parts.push(`Macro-F1 test ${info.test_macro_f1.toLocaleString("vi-VN", {maximumFractionDigits: 3})}`);
     if (info.trained_at_utc) parts.push(`huấn luyện ${new Date(info.trained_at_utc).toLocaleDateString("vi-VN")}`);
+    const papers = info.papers;
+    if (health.paper_model_status === "ready" && papers) {
+      let text = "5 nhóm + 6 lĩnh vực bài nghiên cứu";
+      if (typeof papers.field_unseen_macro_f1 === "number") {
+        text += ` (Macro-F1 tạp chí chưa gặp ${papers.field_unseen_macro_f1.toLocaleString("vi-VN", {maximumFractionDigits: 3})})`;
+      }
+      parts.push(text);
+    }
     $("model-info").textContent = parts.join(" · ");
   } catch {
     modelReady = false;

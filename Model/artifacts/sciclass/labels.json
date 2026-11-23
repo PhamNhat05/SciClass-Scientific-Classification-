@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "0": "Đời sống – Giáo dục – Xã hội",
+    "1": "Khoa học – Công nghệ – Kỹ thuật",
+    "2": "Văn hóa – Thể thao – Giải trí",
+    "3": "Khác",
+    "4": "Bài nghiên cứu"
+  },
+  "fields": {
+    "1": "Khoa học tự nhiên",
+    "2": "Khoa học kỹ thuật và công nghệ",
+    "3": "Khoa học y, dược",
+    "4": "Khoa học nông nghiệp",
+    "5": "Khoa học xã hội",
+    "6": "Khoa học nhân văn"
+  },
+  "paper_group": 4,
+  "labels": {
+    "news:0": "Đời sống – Giáo dục – Xã hội",
+    "news:1": "Khoa học – Công nghệ – Kỹ thuật",
+    "news:2": "Văn hóa – Thể thao – Giải trí",
+    "news:3": "Khác",
+    "paper:1": "Khoa học tự nhiên",
+    "paper:2": "Khoa học kỹ thuật và công nghệ",
+    "paper:3": "Khoa học y, dược",
+    "paper:4": "Khoa học nông nghiệp",
+    "paper:5": "Khoa học xã hội",
+    "paper:6": "Khoa học nhân văn"
+  }
+}

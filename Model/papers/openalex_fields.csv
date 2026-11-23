@@ -1,0 +1,98 @@
+openalex_id,level,name,field_id,field_code2,note
+11,field,Agricultural and Biological Sciences,4,499,Mặc định; các phân ngành bên dưới được gán riêng
+1101,subfield,Agricultural and Biological Sciences (miscellaneous),4,499,
+1102,subfield,Agronomy and Crop Science,4,401,Trồng trọt
+1103,subfield,Animal Science and Zoology,4,402,Chăn nuôi
+1104,subfield,Aquatic Science,4,405,Thủy sản
+1105,subfield,"Ecology, Evolution, Behavior and Systematics",1,106,Sinh học
+1106,subfield,Food Science,2,211,Kỹ thuật thực phẩm và đồ uống
+1107,subfield,Forestry,4,404,Lâm nghiệp
+1108,subfield,Horticulture,4,401,Trồng trọt
+1109,subfield,Insect Science,4,401,Côn trùng học ứng dụng (bảo vệ thực vật) thuộc Trồng trọt
+1110,subfield,Plant Science,1,106,Thực vật học thuộc Sinh học
+1111,subfield,Soil Science,4,401,Khoa học đất thuộc Trồng trọt
+12,field,Arts and Humanities,6,699,Mặc định
+1202,subfield,History,6,601,Lịch sử và khảo cổ học
+1203,subfield,Language and Linguistics,6,602,Ngôn ngữ học và văn học
+1204,subfield,Archeology (arts and humanities),6,601,Lịch sử và khảo cổ học
+1205,subfield,Classics,6,699,
+1206,subfield,Conservation,6,699,
+1207,subfield,History and Philosophy of Science,6,603,"Triết học, đạo đức học và tôn giáo"
+1208,subfield,Literature and Literary Theory,6,602,Ngôn ngữ học và văn học
+1209,subfield,Museology,6,699,
+1210,subfield,Music,6,604,Nghệ thuật
+1211,subfield,Philosophy,6,603,"Triết học, đạo đức học và tôn giáo"
+1212,subfield,Religious studies,6,603,"Triết học, đạo đức học và tôn giáo"
+1213,subfield,Visual Arts and Performing Arts,6,604,Nghệ thuật
+13,field,"Biochemistry, Genetics and Molecular Biology",1,106,Sinh học
+1306,subfield,Cancer Research,3,301,Y học cơ sở
+1313,subfield,Molecular Medicine,3,301,Y học cơ sở
+14,field,"Business, Management and Accounting",5,502,Kinh tế và kinh doanh
+15,field,Chemical Engineering,2,204,Kỹ thuật hóa học
+16,field,Chemistry,1,104,Hóa học
+17,field,Computer Science,1,102,Khoa học máy tính và thông tin thuộc Khoa học tự nhiên theo Thông tư
+18,field,Decision Sciences,5,502,Kinh tế và kinh doanh (quản trị và vận trù)
+1804,subfield,"Statistics, Probability and Uncertainty",1,101,Toán học và thống kê
+19,field,Earth and Planetary Sciences,1,105,Các khoa học trái đất và môi trường liên quan
+20,field,"Economics, Econometrics and Finance",5,502,Kinh tế và kinh doanh
+21,field,Energy,2,202,"Kỹ thuật điện, điện tử, thông tin"
+2104,subfield,Nuclear Energy and Engineering,2,299,
+2105,subfield,"Renewable Energy, Sustainability and the Environment",2,207,Kỹ thuật môi trường
+22,field,Engineering,2,299,Mặc định
+2202,subfield,Aerospace Engineering,2,299,
+2203,subfield,Automotive Engineering,2,203,"Kỹ thuật cơ khí, chế tạo máy"
+2204,subfield,Biomedical Engineering,2,206,Kỹ thuật y học
+2205,subfield,Civil and Structural Engineering,2,201,Kỹ thuật công trình xây dựng
+2206,subfield,Computational Mechanics,2,203,"Kỹ thuật cơ khí, chế tạo máy"
+2207,subfield,Control and Systems Engineering,2,202,"Kỹ thuật điện, điện tử, thông tin"
+2208,subfield,Electrical and Electronic Engineering,2,202,"Kỹ thuật điện, điện tử, thông tin"
+2209,subfield,Industrial and Manufacturing Engineering,2,203,"Kỹ thuật cơ khí, chế tạo máy"
+2210,subfield,Mechanical Engineering,2,203,"Kỹ thuật cơ khí, chế tạo máy"
+2211,subfield,Mechanics of Materials,2,205,Kỹ thuật vật liệu và luyện kim
+2212,subfield,Ocean Engineering,2,201,Kỹ thuật công trình xây dựng
+2213,subfield,"Safety, Risk, Reliability and Quality",2,299,
+2214,subfield,Media Technology,2,202,"Kỹ thuật điện, điện tử, thông tin"
+2215,subfield,Building and Construction,2,201,Kỹ thuật công trình xây dựng
+2216,subfield,Architecture,2,201,Kỹ thuật công trình xây dựng (kiến trúc)
+23,field,Environmental Science,1,105,Mặc định: khoa học môi trường thuộc 105; phần kỹ thuật thuộc 207; phần xã hội thuộc 507
+2303,subfield,Ecology,1,106,Sinh học
+2305,subfield,Environmental Engineering,2,207,Kỹ thuật môi trường
+2307,subfield,"Health, Toxicology and Mutagenesis",3,303,Y tế
+2308,subfield,"Management, Monitoring, Policy and Law",5,507,Địa lý kinh tế và xã hội (quản lý tài nguyên và môi trường)
+2311,subfield,Waste Management and Disposal,2,207,Kỹ thuật môi trường
+24,field,Immunology and Microbiology,1,106,Sinh học (vi sinh)
+2403,subfield,Immunology,3,301,Y học cơ sở
+2405,subfield,Parasitology,3,301,Y học cơ sở
+2406,subfield,Virology,3,301,Y học cơ sở
+25,field,Materials Science,2,205,Kỹ thuật vật liệu và luyện kim
+26,field,Mathematics,1,101,Toán học và thống kê
+27,field,Medicine,3,302,Mặc định: Y học lâm sàng
+2739,subfield,"Public Health, Environmental and Occupational Health",3,303,Y tế
+2736,subfield,Pharmacology (medical),3,304,Dược học
+28,field,Neuroscience,3,301,Y học cơ sở
+29,field,Nursing,3,303,Y tế
+30,field,"Pharmacology, Toxicology and Pharmaceutics",3,304,Dược học
+31,field,Physics and Astronomy,1,103,Vật lý
+32,field,Psychology,5,501,Tâm lý học
+33,field,Social Sciences,5,599,Mặc định
+3302,subfield,Archeology,6,601,Lịch sử và khảo cổ học
+3303,subfield,Development,5,502,Kinh tế và kinh doanh (kinh tế phát triển)
+3304,subfield,Education,5,503,Khoa học giáo dục
+3305,subfield,"Geography, Planning and Development",5,507,Địa lý kinh tế và xã hội
+3306,subfield,Health (social science),5,504,Xã hội học
+3307,subfield,Human Factors and Ergonomics,5,501,Tâm lý học
+3308,subfield,Law,5,505,Pháp luật và Luật học
+3309,subfield,Library and Information Sciences,5,508,Thông tin đại chúng và truyền thông
+3310,subfield,Linguistics and Language,6,602,Ngôn ngữ học và văn học
+3312,subfield,Sociology and Political Science,5,504,Xã hội học
+3314,subfield,Anthropology,5,504,Xã hội học (nhân học)
+3315,subfield,Communication,5,508,Thông tin đại chúng và truyền thông
+3316,subfield,Cultural Studies,6,699,Khoa học nhân văn khác (văn hóa học)
+3317,subfield,Demography,5,504,Xã hội học
+3318,subfield,Gender Studies,5,504,Xã hội học
+3320,subfield,Political Science and International Relations,5,506,Khoa học chính trị
+3321,subfield,Public Administration,5,506,Khoa học chính trị
+3322,subfield,Urban Studies,5,507,Địa lý kinh tế và xã hội
+34,field,Veterinary,4,403,Thú y
+35,field,Dentistry,3,302,Y học lâm sàng
+36,field,Health Professions,3,303,Y tế
