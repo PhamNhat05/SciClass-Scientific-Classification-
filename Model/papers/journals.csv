@@ -1,0 +1,90 @@
+slug,journal_name,field_id,field_code2,role,note
+CSKHTN,Tạp chí Khoa học Đại học Huế: Khoa học Tự nhiên,1,199,train,Chuyên san khoa học tự nhiên
+DHSPHN-KHTN,Tạp chí Khoa học - Trường Đại học Sư phạm Hà Nội: Khoa học Tự nhiên,1,199,train,Chuyên san khoa học tự nhiên
+DHQGHCM-KNTN,VNUHCM Journal of Advanced Research in Natural Sciences,1,199,train,Có cả bài tiếng Anh; chỉ giữ tóm tắt tiếng Việt
+vnuhcm_jmcs,VNUHCM Journal of Mathematics and Computing Science,1,101,train,Toán và khoa học máy tính (mã 101 và 102)
+TCPTHLS,"Tạp chí Phân tích Hóa, Lý và Sinh học",1,104,train,
+hoahocungdung,Tạp chí Hóa học và Ứng dụng,1,104,train,
+TCKHTV,Tạp chí Khí tượng Thủy văn,1,105,train,Khoa học trái đất
+TCKHBDKH,Tạp chí Khoa học Biến đổi khí hậu,1,105,train,Khoa học trái đất và môi trường
+TDMT,Tạp chí Khoa học Đại học Huế: Khoa học Trái đất và Môi trường,1,105,train,
+TCHH,Tạp chí Hóa học (Vietnam Journal of Chemistry),1,104,train,Có cả bài tiếng Anh; chỉ giữ tóm tắt tiếng Việt
+cnsh,Tạp chí Công nghệ Sinh học (Vietnam Journal of Biotechnology),1,106,train,Công nghệ sinh học xếp trong Sinh học (mã cấp 3 10615); có thể lẫn bài nông nghiệp hoặc y học
+DHQGHCM-TDMT,VNUHCM Journal of Environment and Earth Sciences,1,105,train,Khoa học trái đất và môi trường; có thể lẫn bài kỹ thuật môi trường
+dthu,Tạp chí Khoa học Đại học Đồng Tháp: Khoa học Tự nhiên,1,199,unseen,Tạp chí để riêng cho tập kiểm tra chưa thấy
+tckhcnxaydung,Tạp chí Khoa học công nghệ Xây dựng,2,201,train,
+nuce,Tạp chí Khoa học công nghệ Xây dựng (Đại học Xây dựng Hà Nội),2,201,train,
+tccauduongVietNam,Tạp chí Cầu đường Việt Nam,2,201,train,
+hau,Tạp chí Khoa học Kiến trúc & Xây dựng,2,201,train,
+vawr,Tạp chí Khoa học và Công nghệ Thủy lợi,2,201,train,
+tcdhgiaothongvantai,Tạp chí Khoa học Giao thông vận tải,2,201,train,
+tcvienvatlieu,Tạp chí Vật liệu và Xây dựng,2,205,train,
+jstmetal,Tạp chí Luyện Kim - Khoa học vật liệu,2,205,train,
+TCDHDL,Tạp chí Khoa học và Công nghệ Năng lượng,2,202,train,
+miningindustryjournal-vn,Tạp chí Công nghiệp Mỏ,2,299,train,
+vaajast,Tạp chí Khoa học Công nghệ Hàng Không,2,299,train,
+DHH-KTCN,Tạp chí Khoa học Đại học Huế: Kỹ thuật và Công nghệ,2,299,train,
+vimaru,Tạp chí Khoa học Công nghệ Hàng hải,2,299,unseen,Tạp chí để riêng cho tập kiểm tra chưa thấy
+tckhtieuhoavietnam,Tạp chí Khoa học Tiêu hóa Việt Nam,3,302,train,
+tapchitaimuihong,Tạp chí Tai Mũi Họng Việt Nam,3,302,train,
+tapchinhankhoavn,Tạp chí nhãn khoa Việt Nam,3,302,train,
+tcungthuhocvietnam,Tạp chí Ung thư học Việt Nam,3,302,train,
+tkh,Tạp chí Thần kinh học Việt Nam,3,302,train,
+tchoinoitietvadaithaoduongvn,Tạp chí Nội tiết & Đái tháo đường,3,302,train,
+tchoidienquangvayhochatnhan,Tạp chí Điện quang và Y học hạt nhân Việt Nam,3,302,train,
+Yhcm_yhoc,Tạp chí Y học Thành phố Hồ Chí Minh – Y học,3,302,train,
+Yhcm_duochoc,Tạp chí Y học Thành phố Hồ Chí Minh – Dược học,3,304,train,
+tcyduochoccanthotiengviet,Tạp chí Y Dược học Cần Thơ,3,399,train,
+jmp,Tạp chí Y Dược Huế,3,399,train,
+tcnghiencuuyhoc,Tạp chí Nghiên cứu y học,3,399,train,
+yhocvietnam,Tạp chí Y học Việt Nam,3,399,train,
+ydhqs,Tạp chí Y Dược học Quân sự,3,399,train,
+pnt,Tạp chí Y Dược học Phạm Ngọc Thạch,3,399,train,
+TTCC,Tạp chí Y tế Công cộng,3,303,train,
+DHDDND,Tạp chí Khoa học Điều dưỡng,3,303,train,
+tcsuckhoevalaohoa,Tạp chí Sức khoẻ và Lão hoá,3,399,train,
+tcyduocthaibinh-vie,Tạp chí Y Dược Thái Bình,3,399,unseen,Tạp chí để riêng cho tập kiểm tra chưa thấy
+vaas,Tạp chí Khoa học và công nghệ Nông nghiệp Việt Nam,4,499,train,
+hvnn,Tạp chí Khoa học Nông nghiệp Việt Nam,4,499,train,
+hcmuaf,Tạp chí Nông nghiệp và Phát triển,4,499,train,
+NNPTNT,Tạp chí Khoa học Đại học Huế: Nông nghiệp và Phát triển Nông thôn,4,499,train,
+tckhoahoclamnghiep,Tạp chí Khoa học Lâm nghiệp,4,404,train,
+TapchinghecasongCuuLong,Tạp chí Nghề cá sông Cửu Long,4,405,train,
+tapchiHoichannuoiVietnam,Tạp chí Khoa học Kỹ thuật Chăn nuôi,4,402,train,
+tckhchannuoivathuy,Tạp chí Khoa học Chăn nuôi và Thú y,4,402,train,
+kk-ty,Tạp chí Khoa học kỹ thuật Thú y,4,403,train,
+tcnongnghiepmoitruong-vie,Tạp chí Nông nghiệp và Môi trường,4,499,train,Tạp chí của Bộ Nông nghiệp và Môi trường; có thể lẫn bài môi trường
+HD-khnonglamngunghiep,Tạp chí Khoa học Trường Đại học Hồng Đức – Khoa học Nông - Lâm - Ngư nghiệp,4,499,unseen,Tạp chí để riêng cho tập kiểm tra chưa thấy
+tap-chi-kinh-te-va-phat-trien,Tạp chí Kinh tế và Phát triển,5,502,train,
+due,Tạp chí Khoa học Kinh tế,5,502,train,
+js,Tạp chí Kinh tế và Kinh doanh,5,502,train,
+tcdhkinhtevaquantrikinhdoanh,Tạp chí Kinh tế và Quản trị kinh doanh,5,502,train,
+vaa,Tạp chí Kế toán và Kiểm toán,5,502,train,
+tcdhtaichinh-marketing-hcm,Tạp chí Nghiên cứu Tài chính – Marketing,5,502,train,
+CSKTPT,Tạp chí Khoa học Đại học Huế: Kinh tế và Phát triển,5,502,train,
+tclh,Tạp chí Luật học,5,505,train,
+nhanuocphapluat,Tạp chí Nhà nước và Pháp luật,5,505,train,
+pltt,Tạp chí Pháp luật và Thực tiễn,5,505,train,
+moet,Tạp chí Giáo dục,5,503,train,
+khqlgd,Tạp chí Khoa học Quản lý giáo dục,5,503,train,
+DHSP-GD,Tạp chí Khoa học - Trường Đại học Sư phạm Hà Nội: Khoa học Giáo dục,5,503,train,
+TLH,Tạp chí Tâm lý học,5,501,train,
+Xahoihocvatamlyhoc-XHH,Tạp chí Xã hội học và Tâm lý học - Xã hội học,5,504,train,
+tcncconnguoigiadinhvagioi-vie,"Tạp chí Nghiên cứu Con người, Gia đình và Giới",5,504,train,
+khct,Tạp chí Khoa học Chính trị,5,506,train,
+tlgd,Tạp chí Tâm lý – Giáo dục,5,501,unseen,Tạp chí để riêng cho tập kiểm tra chưa thấy
+khaoco,Tạp chí Khảo cổ học,6,601,train,
+hists,Tạp chí Nghiên cứu Lịch sử,6,601,train,
+phil,Tạp chí Triết học,6,603,train,
+thvn,Tạp chí Nghiên cứu Triết học,6,603,train,
+rsr,Tạp chí Nghiên cứu Tôn Giáo,6,603,train,
+ngonngu,Tạp chí Ngôn ngữ,6,602,train,
+tcvanhocVN,Tạp chí Nghiên cứu Văn học,6,602,train,
+nnvh,Tạp chí Khoa học Ngôn ngữ và Văn hóa,6,602,train,
+tapchimythuat,Tạp chí Mỹ thuật,6,604,train,
+tcvanhoanghethuat,Tạp chí Văn hóa Nghệ thuật,6,604,train,
+2354-0680,Tạp chí Nghiên cứu Sân khấu - Điện ảnh,6,604,train,
+tcnghiencuuvanhoa,Tạp chí Nghiên cứu Văn hóa,6,699,train,
+nghiencuuvanhoaVietNam,Tạp chí Nghiên cứu Văn hoá Việt Nam,6,699,train,
+tcvanhoathethaodulichvanhoahoc,"Tạp chí Văn hóa, Thể thao và Du lịch - Văn hoá học",6,699,train,
+NNDS,Tạp chí Ngôn ngữ và Đời sống,6,602,unseen,Tạp chí để riêng cho tập kiểm tra chưa thấy

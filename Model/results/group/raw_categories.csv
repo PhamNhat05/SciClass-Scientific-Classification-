@@ -1,0 +1,40 @@
+source_split,category_original,count
+test,Bất động sản,995
+test,Du lịch,1377
+test,Giáo dục,3365
+test,Giải trí,6130
+test,Khoa học công nghệ,3151
+test,Kinh doanh,4987
+test,Pháp luật,488
+test,Sức khỏe,2500
+test,Thế giới,2227
+test,Thể thao,4842
+test,Thời sự,4110
+test,Xe,2820
+test,Đời sống,2868
+train,Bất động sản,4645
+train,Du lịch,6425
+train,Giáo dục,15703
+train,Giải trí,28605
+train,Khoa học công nghệ,14706
+train,Kinh doanh,23269
+train,Pháp luật,2279
+train,Sức khỏe,11666
+train,Thế giới,10393
+train,Thể thao,22595
+train,Thời sự,19179
+train,Xe,13164
+train,Đời sống,13381
+validation,Bất động sản,996
+validation,Du lịch,1377
+validation,Giáo dục,3365
+validation,Giải trí,6129
+validation,Khoa học công nghệ,3151
+validation,Kinh doanh,4986
+validation,Pháp luật,489
+validation,Sức khỏe,2500
+validation,Thế giới,2227
+validation,Thể thao,4841
+validation,Thời sự,4110
+validation,Xe,2821
+validation,Đời sống,2867

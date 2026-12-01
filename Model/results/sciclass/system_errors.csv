@@ -1,0 +1,988 @@
+﻿source,id,title,truth,predicted
+news,132830,"VRG đẩy mạnh hợp tác toàn cầu, nâng tầm vị thế doanh nghiệp cao su Việt Nam",news:0,news:3
+news,20087,Vietnam Airlines tổ chức thành công Ngày hội việc làm 2025 lần đầu tiên,news:3,news:0
+news,238598,"Chủ động ứng phó kịp thời sự cố thiên tai, tìm kiếm cứu nạn trên biển",news:0,news:1
+news,182755,"Bình Định 'chạy thử' mô hình chính quyền 2 cấp tại 58 xã, phường",news:1,news:0
+news,106987,TP.HCM giảm ùn tắc từ cửa ngõ vào nội đô,news:3,news:0
+news,151722,TPHCM thu hơn 10.000 tỷ đồng tiền sử dụng đất trong năm 2024,news:3,news:0
+news,132461,Cầu Thanh An vượt sông Sài Gòn nối Bình Dương - Tây Ninh sắp hợp long,news:0,news:3
+news,182513,Nông nghiệp số - Nông trại thông minh với IoT,news:1,paper:1
+news,66507,Dược phẩm Meracine tổ chức hoạt động thể thao gây quỹ từ thiện cho trẻ em,news:0,news:2
+news,186831,Hãng hàng không đầu tiên đạt chứng nhận 'Bảo mật quốc tế cấp độ 2',news:1,news:3
+news,73931,Người dân TP.HCM lưu ý: Từ hôm nay đi metro phải quét mã QR,news:0,news:3
+news,196438,Pi là gì? Cẩn thận kẻo dính “bẫy lừa” đầu tư đào tiền ảo Pi,news:3,news:0
+news,258285,Tại sao giàu có như vậy nhưng Mark Zuckerberg chỉ mặc áo phông xám đi làm,news:0,news:2
+news,106270,"Không nhận được thông báo, có được xóa phạt nguội?",news:3,news:0
+news,264073,Tiến sĩ tâm lý Tô Nhi A thay MC Cát Tường dẫn chương trình hẹn hò,news:0,news:2
+news,247307,Người dân Hà Nội không phải xếp hàng xin cấp phép xây dựng nhà ở từ 9/6,news:0,news:3
+news,135161,"Xử lý vụ cấp sổ đỏ gần 4,3ha trùng lên đất Trại giam Đại Bình",news:0,news:3
+news,194781,NHNN yêu cầu đuổi việc ngay nhân viên ngân hàng bán thông tin khách hàng,news:3,news:0
+news,16920,"Tổng Bí thư Tô Lâm, Thủ tướng Phạm Minh Chính dự hội nghị chuyên đề Bình dân học vụ số - Quốc hội số",news:1,news:0
+news,68344,Tưng bừng bữa tiệc văn hóa Việt Nam tại Thụy Sĩ,news:0,news:2
+news,138747,"La Nina duy trì đến 2026, Nam bộ có mưa trái mùa, nắng nóng từ tháng 3",news:0,news:3
+news,162320,Chuyện lạ ở một trường vùng cao,news:2,news:0
+news,104169,Gia Lai: Hơn 1.000 tỉ đồng GPMP các khu tái định cư đường sắt tốc độ cao,news:3,news:0
+news,202031,Những loại nến thơm 'đốt tiền' của giới nhà giàu,news:3,news:0
+news,161733,Hành trang để trở thành những chàng trai bản lĩnh và thành công,news:2,news:0
+news,43640,Giá cát 'nhảy múa' ở các chợ miền Tây,news:0,news:3
+news,295,Điều tra vụ lừa đảo liên quan 2 căn nhà giá 56 tỉ ở Đà Nẵng,news:3,news:0
+news,182943,"Vingroup và Viettel hợp tác thúc đẩy chuyển đổi xanh, chuyển đổi số doanh nghiệp",news:1,news:3
+news,263167,"Tập đoàn TH chung tay cùng cộng đồng bảo vệ, phục hồi rừng",news:0,news:3
+news,257352,Chuyên gia 'mách' bí quyết giúp cha mẹ đồng hành cùng con thời 4.0,news:0,paper:5
+news,107331,Nóng: Gia hạn chuyển đổi tài khoản giao thông cho hàng triệu xe doanh nghiệp,news:3,news:0
+news,106662,Hiệu quả lan tỏa 'Tiết kiệm điện thành thói quen' trên các nền tảng số ở EVNHCMC,news:3,news:0
+news,46289,Khai trương Trung tâm dữ liệu quốc gia có quy mô hàng đầu Đông Nam Á,news:0,news:1
+news,263565,Vinh danh 9 dự án khởi nghiệp vùng nông thôn và 42 nhà nông trẻ,news:0,news:3
+news,239297,"Vẫn còn trên 2,8 triệu tài khoản chưa nâng cấp tài khoản giao thông",news:0,news:3
+news,131388,"Hải Phòng: Hàng nghìn học sinh, sinh viên hào hứng tham gia giải chạy S-Race",news:2,news:0
+news,106883,Sau chỉ đạo của Thủ tướng: 5 tấn thanh long được cấp phép tạm thời đi châu Âu,news:3,news:0
+news,202875,Kỹ năng ‘ẩn’ quan trọng số 1 đằng sau thành công của tỷ phú Bill Gates,news:3,news:2
+news,156632,"Phim ngắn Tổng tài tràn lan trên mạng, Cục Cục Phát thanh, truyền hình nói gì?",news:2,news:1
+news,198624,Thương hiệu thời trang Uniqlo chung tay khắc phục hậu quả mưa lũ tại Huế,news:3,news:0
+news,181260,‘Mưa đỏ’ cán mốc 1 triệu lượt xem sau 24 giờ phát miễn phí trên TV360,news:1,news:2
+news,241700,"1 năm sau thông xe 2 tuyến cao tốc: Cung đường rút ngắn, khách du lịch tăng",news:0,news:3
+news,22971,"Intel đối diện nguy cơ bị thâu tóm, do sai lầm chiến lược?",news:3,news:1
+news,200198,Thủ phủ cá chép đỏ tung ra thị trường 30 tấn dịp ông Công ông Táo,news:3,news:0
+news,4862,Chuyên gia: AI gây áp lực thay đổi mạnh mẽ đào tạo logistics,news:0,news:3
+news,182582,"Quỹ đầu tư nhà nước không thể đầu tư 'nóng', có kết quả trong ngày một, ngày hai",news:1,news:3
+news,24879,VIB đưa nghệ thuật vào trải nghiệm khách hàng,news:3,news:2
+news,133106,Vì sao người dân chưa đồng thuận giao đất cho dự án thủy điện Đăk Pru 3?,news:0,news:3
+news,108866,"Sáng nay, bầu trời TP.HCM lại mù mịt, ô nhiễm không khí mức nào?",news:3,news:0
+news,14708,Trung tâm thẩm mỹ có hoa hậu Hà Kiều Anh góp vốn bị kiện,news:2,news:0
+news,24830,"Kết dư quỹ hơn 63.000 tỉ đồng, đủ chi bảo hiểm thất nghiệp cho viên chức tinh gọn bộ máy",news:3,news:0
+news,182770,"Cách đăng ký tài khoản định danh điện tử online trên VNeID cho cơ quan, tổ chức",news:1,news:0
+news,44782,Làm sao rời ao làng để ra biển lớn?,news:0,news:2
+news,264197,Kim Huyền Sâm: Luôn sống bằng sự biết ơn,news:0,news:2
+news,20294,PRO Việt Nam trao 73 suất học bổng cho con em công nhân môi trường đô thị,news:3,news:0
+news,67417,"Anh chàng Nhật mặc áo cờ đỏ sao vàng, hát nhạc Việt giữa Osaka: Còn gì đẹp hơn!",news:0,news:2
+news,107300,"Không có lãnh đạo mới, chỉ có tư duy mới",news:3,news:0
+news,182213,Vertu Việt Nam ‘được lòng’ khách hàng ở nhiều tỉnh thành,news:1,news:3
+news,73461,Nhận diện lừa đảo qua mạng: Những chiêu thức qua điện thoại cần ghi nhớ,news:0,news:1
+news,47120,Kon Tum chuyển đổi 96 căn hộ tái định cư sang nhà ở xã hội,news:0,news:3
+news,198863,Giới trẻ tiết lộ cách nhận lại tiền triệu từ mua sắm online chỉ bằng 3 thao tác,news:3,news:1
+news,43422,Chiến tranh hiện đại và lưới lửa phòng không - Kỳ 4: UAV thay đổi chiến tranh phòng không thế nào?,news:0,news:1
+news,198648,"Đếm ngược 24 giờ cuối săn sale, ăn ngon tại Hội chợ Mùa thu 2025",news:3,news:0
+news,21550,CEO Nvidia được tăng lương sau 10 năm,news:3,news:1
+news,183969,Cà Mau: Chuẩn hoá dữ liệu mã số thuế cá nhân,news:1,news:3
+news,182695,Ngân hàng Gen Liệt Sĩ: 51.000 mẫu ADN và hành trình tri ân bằng khoa học,news:1,news:0
+news,200193,Cá chép đỏ cúng ông Công ông Táo tăng giá theo ngày,news:3,news:0
+news,99981,Công bố các trường đại diện Việt Nam thi đấu chung kết giải robot quốc tế,news:0,news:1
+news,106332,Các nhân chứng lịch sử trận đánh Điện Biên Phủ xúc động đi metro số 1,news:3,news:0
+news,18366,Xác minh thông tin quán ăn ở quốc lộ 1 đoạn qua Phú Yên bị khách tố 'chặt chém',news:3,news:0
+news,189327,Doanh nghiệp cố tình trốn bảo hiểm xã hội sẽ kiến nghị khởi tố,news:3,news:0
+news,22936,Cô gái Đà Lạt đi 'nhân' vườn khắp cả nước,news:3,news:0
+news,19483,2 quán ăn nổi tiếng Đà Lạt sử dụng thực phẩm không rõ nguồn gốc,news:3,news:0
+news,22713,MobiFone và Nokia ‘bắt tay’ nhằm mục tiêu tăng cường phát triển 5G,news:3,news:1
+news,67,"Thủ tướng: Không để người mua nhà ở xã hội phải chen chúc, chạy vạy mới được mua",news:3,news:0
+news,195860,"TPHCM tặng 800 vé máy bay, 6.700 vé tàu, xe đưa công nhân về quê ăn Tết 2026",news:3,news:0
+news,17178,Bình chọn Better Choice Awards 2025: góp phần định hình thị trường công nghệ,news:1,news:3
+news,199716,"Sau vụ ‘lòng xe điếu’, TPHCM thu giữ hơn 50 tấn nội tạng không rõ nguồn gốc",news:3,news:0
+news,104403,"Các sân bay cửa ngõ tắc từ trong ra ngoài, Bộ GTVT nói gì?",news:3,news:0
+news,203168,Tiền hỗ trợ khám chữa bệnh hiểm nghèo có chịu thuế thu nhập cá nhân?,news:3,paper:5
+news,262718,Người dùng Grab có thể chung tay tạo thêm mảng xanh cho Ninh Thuận,news:0,news:1
+news,22493,Vụ chủ khách sạn 'tố' bị lực lượng cưỡng chế tự ý bán tài sản: Đơn vị phá dỡ nói gì?,news:3,news:0
+news,131665,Tưng bừng hội thao mừng kỷ niệm 94 năm truyền thống ngành cao su Việt Nam,news:2,news:0
+news,104802,TP.HCM chốt một ngày khởi công 2 dự án trọng điểm mừng Quốc khánh,news:3,news:0
+news,98270,Xem xét chấm dứt hợp đồng với nhà đầu tư Trường đại học Y dược Cà Mau,news:0,news:3
+news,108117,"EVNSPC không ngừng, giảm cấp điện dịp Giỗ tổ Hùng Vương và lễ 30.4 - 1.5",news:3,news:0
+news,44566,Cầu Mỹ Thuận 2 và cao tốc Mỹ Thuận - Cần Thơ: Khơi thông nguồn lực cho không gian phát triển mới,news:0,news:3
+news,22063,Phân bón Cà Mau tài trợ Giải bóng chuyền vô địch quốc gia 2025,news:3,news:2
+news,186641,Công an Bình Định lập các kênh tuyên truyền ‘chặn’ lừa đảo trên không gian mạng,news:1,news:0
+news,262233,Gỡ rối sắm trang sức cưới cho các cặp đôi,news:0,news:3
+news,14413,"Ninh Dương Lan Ngọc, Midu, Đoàn Thiên Ân, Chiến sĩ quả cảm gửi lời chúc sĩ tử thi tốt nghiệp THPT",news:2,news:0
+news,262963,Yếu tố then chốt để thu hút nhân tài ngành ngân hàng,news:0,news:3
+news,137581,TP.HCM sau sáp nhập: Người dân thanh toán tiền điện ở đâu?,news:0,news:3
+news,106969,Kiến tạo cực tăng trưởng biển mới trong kỷ nguyên phát triển,news:3,news:0
+news,117426,Megan Fox hé lộ lịch sử 'dao kéo' và nỗi bất an về phẫu thuật thẩm mỹ,news:0,news:2
+news,185177,Phủ sóng di động ngay trong đêm phục vụ cứu hộ cứu nạn tại Làng Nủ,news:1,news:0
+news,18218,"Ngân 98 khẳng định không liên quan Công ty ZUBU, tố bị đem hàng trôi nổi đi kiểm nghiệm để vu khống",news:3,news:2
+news,183478,Chủ nhân 2 huy chương vàng Olympic giành quán quân kỳ thi lập trình VNOI,news:1,news:0
+news,151126,"Phó Thủ tướng chỉ đạo xử lý loạt dự án sai phạm, tồn đọng ở Khánh Hòa",news:3,news:0
+news,262826,Hoa hậu Yoga lên tiếng về trào lưu tạo dáng yoga nhạy cảm nơi công cộng,news:0,news:2
+news,246584,Tạm giữ hơn 23.000 sản phẩm yến chưng tại Phú Thọ,news:0,news:3
+news,256418,Bạn muốn hẹn hò tập 1108: Người phụ nữ từ chối anh nhạc công,news:0,news:2
+news,238882,Bộ Xây dựng thông tin về dự án đường sắt tốc độ cao Vingroup vừa rút lui,news:0,news:3
+news,200606,"Có điện, người dân vẫn phải đun nước bằng bếp củi, không dám xem tivi",news:3,news:0
+news,28793,Nhóm máu có ảnh hưởng đến điều hòa thân nhiệt không?,news:0,news:2
+news,181011,Hội đồng Anh vừa công bố 90 từ tiếng Anh nổi bật,news:0,news:1
+news,182512,Nâng cao năng lực kinh doanh số cho 20 triệu thanh niên Việt Nam,news:1,news:0
+news,202704,CapitaLand Development hỗ trợ 30.000 đô la Mỹ cho trẻ em có hoàn cảnh khó khăn,news:3,news:2
+news,182535,Gần 800 thủ tục hành chính có thành phần hồ sơ thay thế bằng dữ liệu,news:1,news:0
+news,109154,Nhóm bạn trẻ hành động vì 'Nghệ An xanh',news:3,news:0
+news,23974,"Hàng nhái đăng ký nhãn hiệu gần giống thương hiệu đang lưu hành, sau đó kiện ngược",news:3,news:0
+news,186256,Xác thực sinh trắc học khi chuyển tiền sẽ khiến vấn nạn lừa đảo hết đất sống,news:1,news:3
+news,174265,Thanh Hóa: Đẩy mạnh chuyển đổi số giáo dục thông qua nền tảng Khan Academy,news:0,news:1
+news,257285,Điều hòa trung tâm: Lựa chọn tối ưu cho không gian gia đình,news:0,news:3
+news,25082,‘Rần rần’ rủ nhau giới thiệu khách hàng cho Temu để kiếm tiền,news:3,news:1
+news,258664,Độc giả may mắn nhận quà chương trình Nhân vật VietNamNet truyền cảm hứng đợt 3,news:0,news:2
+news,263300,"TKV thúc đẩy phong trào ‘Tuổi trẻ sáng tạo’ trong đoàn viên, thanh niên",news:0,news:3
+news,199453,Bộ sưu tập đồng hồ Epos Swiss -Tinh hoa Thụy Sĩ chỉ có tại Đăng Quang Watch,news:3,news:2
+news,17410,Bạn trẻ làm ứng dụng chia sẻ khóa học trực tuyến,news:1,news:3
+news,258665,Vinhomes công bố chiến lược nâng tầm chuẩn sống cho cư dân,news:0,news:3
+news,174047,Nền tảng vị thế Olympic của Mỹ nằm ở giáo dục thể thao học đường,news:0,news:2
+news,104704,Hà Nội triển khai vùng phát thải thấp: Bước đi quan trọng cải thiện ô nhiễm,news:3,news:0
+news,13660,Nhiều bài viết về Lễ hội Áo dài trên báo quốc tế,news:2,news:3
+news,199050,Sơn USkolor AI tri ân hệ thống nhà phân phối với sự kiện Winning The Battle,news:3,news:1
+news,26904,Làm sao để được mua nhà ở xã hội?,news:0,news:3
+news,260841,"'Đột nhập' nhà dân lúc nửa đêm, voi rừng nghịch thỏa thích trong hồ bơi",news:0,paper:4
+news,16923,Bộ trưởng Nguyễn Mạnh Hùng: Đổi mới lần 2 để 'thoát bẫy thu nhập trung bình',news:1,news:0
+news,84061,"Chàng học viên chinh phục cô gái xinh đẹp, muốn cưới sau 2 tháng hẹn hò",news:2,news:0
+news,261631,"Người đàn ông được mệnh danh 'hoàng tử ẩm thực', khiến nhiều đầu bếp nể sợ",news:0,news:2
+news,202210,‘Bước chân không nghỉ’ - hành trình kết nối bền bỉ của Viettel Money,news:3,news:1
+news,58415,Công nghệ pin sạc đầy xe điện chỉ trong 18 giây,news:1,news:3
+news,134248,Đưa sản phẩm Halal tới Kuwait và vùng Vịnh,news:0,news:3
+news,20657,Sacombank ươm mầm cho những ước mơ - chung tay vun đắp thế hệ trẻ,news:3,news:0
+news,104239,"VinHMS, công ty 'con' của VinGroup âm thầm chinh phục Đông Nam Á",news:3,news:1
+news,133032,"Sốt đất sau công bố quy hoạch KCN: Chủ yếu 'lướt sóng', đặt cọc bán sang tay",news:0,news:3
+news,201587,"Những phiên chợ đặc biệt, chỉ bán một loại hàng hóa ở Việt Nam",news:3,news:0
+news,183257,Giải pháp ERP - đòn bẩy tăng trưởng cho doanh nghiệp Việt,news:1,news:0
+news,202568,Hành trình khởi nghiệp ‘nghẹt thở' của CEO 9X tỷ đô từng bỏ học,news:3,news:1
+news,161586,'Tuyệt chiêu' của cô hiệu trưởng giúp học sinh mê đọc sách,news:2,news:0
+news,263579,Bạn muốn hẹn hò tập 947: Giảng viên chờ 10 năm tham gia show và cái kết,news:0,news:2
+news,151432,TPHCM sắp triển khai dự án nhà ở xã hội quy mô 20.000 căn hộ,news:3,news:0
+news,196678,Cầu nối Đồng Nai và TP.HCM qua Vành đai 3 chuẩn bị hợp long,news:3,news:0
+news,162025,Cuốn sách được tái bản sau 1 ngày có quyết định chính thức phát hành,news:2,news:0
+news,172918,Apollo English đạt chứng nhận ‘Nơi làm việc tuyệt vời’,news:0,news:3
+news,234713,Pharaon đồng hành cùng giải VinClub Golf Championship 2025,news:2,news:3
+news,161679,Tắt đi tiếng nói con người phản diện để sống cuộc đời tối ưu,news:2,news:0
+news,106345,"Xe bọc thép đã có mặt, bảo vệ sân bay Tân Sơn Nhất đại lễ 30.4",news:3,news:0
+news,104080,Cao tốc Vĩnh Hảo - Phan Thiết: Vì sao tai nạn gia tăng?,news:3,news:0
+news,183963,"Cà Mau: Chuẩn mực, chuyên nghiệp hướng đến sự hài lòng",news:1,news:0
+news,137473,"Công ty Hiệp Phú Land không bàn giao quỹ bảo trì, TP.Thủ Đức đề nghị cưỡng chế",news:0,news:3
+news,43051,Mua bán vàng 'ngoài quầy': Liều thật!,news:0,news:3
+news,25021,Bitcoin lần đầu vượt 80.000 USD,news:3,news:1
+news,140875,Thu nhập bình quân của lao động tại địa phương nào đang dẫn đầu cả nước?,news:0,news:3
+news,106215,Hồi sinh con kênh Hàng Bàng ô nhiễm bậc nhất TP.HCM,news:3,news:0
+news,109752,Chiếu xạ hạt nhân tạo giống lạ cho hoa,news:3,paper:1
+news,131473,Lần đầu tiên eSport góp mặt tại sân chơi thể thao sinh viên,news:2,news:0
+news,28883,"Mỗi lon sữa Hiup giá gốc 87.000 đồng, bán ra thị trường hơn 546.000 đồng",news:0,news:3
+news,247088,Cảnh tượng chán chường tại khu đô thị hạng sang ở Hà Nội,news:0,news:3
+news,255602,Chuỗi hoạt động thể thao của OMO cổ vũ tinh thần ‘ngại gì bẩn’ của gia đình trẻ,news:0,news:2
+news,161614,"Giáo sư, nhà văn Mai Quốc Liên qua đời",news:2,news:0
+news,172648,4 giải pháp giúp Vinschool đạt giải Doanh nghiệp chuyển đổi số xuất sắc 2025,news:0,news:1
+news,134302,"TP.HCM: Kiểm tra Saigon Square, phát hiện loạt sản phẩm nghi hàng giả",news:0,news:3
+news,45348,Điện lực An Giang đưa 20 máy phát điện phục vụ dân Phú Quốc,news:0,news:3
+news,130,Chủ tịch UBND tỉnh An Giang: Trụ sở dôi dư rất nhiều sau sáp nhập,news:3,news:0
+news,40161,Giá như có sân vận động hiện đại ở trường đua Phú Thọ,news:2,news:0
+news,96619,Học lịch sử qua tọa đàm,news:0,news:2
+news,136616,"Biển báo 20 km/giờ ở Đồng Nai, tài xế than 'không chạy được'",news:0,news:3
+news,887,"Đại học đau đầu vì đất, khó tìm cho đủ để đạt chuẩn",news:3,news:0
+news,201058,"Người trẻ săn lùng, thị trường bán lại hàng xa xỉ bùng nổ",news:3,news:1
+news,44563,Giải thưởng Sách quốc gia: Tôn vinh sách hay vì bạn đọc,news:0,news:2
+news,238401,Bắc Ninh xây kè chống sạt lở đê hữu Cầu xong trước mùa mưa bão,news:0,news:3
+news,142924,Điểm đặc biệt của xe tăng T-54B dẫn đầu khối khí tài diễu binh A80,news:0,news:1
+news,135076,"Cận cảnh cảng cá Thọ Quang, trung tâm nghề cá lớn ở Đà Nẵng",news:0,news:3
+news,142205,Nhà văn Nguyễn Quang Sáng và những chuyện vui,news:0,news:2
+news,181826,‘Đại tiệc’ ưu đãi các gói cước data của MobiFone,news:1,news:3
+news,104779,10 ngày ‘chạy’ nước rút trên công trường cao tốc Cần Thơ – Cà Mau,news:3,news:0
+news,105777,Khởi công dự án kết nối giao thông Quảng Nam với Tây nguyên,news:3,news:0
+news,208217,Bước chuyển lớn trong ứng dụng công nghệ khám chữa bệnh ở Bình Định,news:0,news:1
+news,43573,"Bóng đá nữ Việt Nam, 30 năm hành trình World Cup - Kỳ 6: Đời cầu thủ đâu chỉ quanh quả bóng",news:0,news:2
+news,138355,TP.HCM dự kiến đấu giá đất ở Thủ Thiêm đầu tháng 12.2025,news:0,news:3
+news,40556,Bác sĩ Ngô Hải Sơn: Tôi mong nhiều người có thể leo núi,news:2,news:0
+news,196096,Du lịch Lạng Sơn: Biến tiềm năng thành lợi thế phát triển,news:3,news:1
+news,196415,Đại học tư nhân 'bỏ tiền túi' đầu tư trung tâm về công nghệ bán dẫn,news:3,news:0
+news,138797,Quảng Ngãi đề nghị hỗ trợ 2.350 tỉ đồng nâng cấp QL24 qua đèo Vi Ô Lắc,news:0,news:3
+news,24165,Người hái dừa thuê ở Cần Thơ trúng 2 tờ vé số độc đắc,news:3,news:0
+news,256988,Vợ thủ môn Đình Triệu bật mí chuyện đời thường thú vị về chồng,news:0,news:2
+news,245730,"Vingroup khởi kiện kẻ tung tin bôi nhọ, phá hoại, không đối đầu quan điểm khác",news:0,news:3
+news,150857,"Một số loại hoa kiêng kỵ trong ngày Tết để tránh đen đủi, tan vỡ",news:3,news:0
+news,164290,Chuyện thú vị về sự hồi sinh của di tích Văn Miếu,news:2,news:0
+news,261532,Người đàn ông chơi nhạc bằng máy tính cầm tay gây sốt,news:0,news:2
+news,260004,Mẹ chồng nàng dâu tập 311: Thu Thuỷ khóc hết nước mắt vì bị mẹ chồng hiểu lầm,news:0,news:2
+news,184901,Hơn 100 triệu tòa nhà có thể bị ngập trong vài thế kỷ tới,news:1,news:3
+news,44503,Thiếu cát đến khi nào?,news:0,news:3
+news,17952,Hàng ngàn khách chờ tại sân bay Đà Nẵng vì bão số 10 làm trễ chuyến hàng loạt,news:3,news:0
+news,138373,Rapper HIEUTHUHAI: 'Cảm hứng sáng tác đến từ những điều bình dị',news:0,news:2
+news,42275,Nhìn con đường kinh tế báo chí từ Tuổi Trẻ: Tập đoàn báo chí - 'đường băng' mới cho báo chí Việt Nam,news:0,news:3
+news,59913,Shopee giúp người dùng tiết kiệm 2.300 tỉ đồng trong ngày mua sắm 11.11,news:1,news:3
+news,73903,Ngư dân 'trúng đậm' thu về hàng chục triệu sau chuyến biển xuyên tết,news:0,news:3
+news,183648,"Gia Lộc đã lập tài khoản cho 99,64% số người thuộc diện chính sách",news:1,news:0
+news,17392,TP.HCM: Tăng cường tuyên truyền giúp nhân dân phòng ngừa tội phạm trên môi trường số,news:1,news:0
+news,107319,Quy hoạch TP.Nha Trang bao gồm 14 phân khu nào?,news:3,news:0
+news,175671,"Trở thành CEO từ năm 4, nam sinh chia sẻ khát vọng khởi nghiệp trước Thủ tướng",news:0,news:1
+news,22683,Nhiều doanh nhân chia sẻ chuyện khởi nghiệp đầy cảm hứng đến các bạn sinh viên,news:3,news:0
+news,41098,Thể thao người khuyết tật: Niềm vui cho những mảnh đời kém may mắn,news:2,news:0
+news,455,Dự thảo quy định 15m2 mới được đăng ký thường trú: Có giúp cuộc sống... 'đáng sống hơn'?,news:3,news:0
+news,21220,Mưa bão ảnh hưởng cả ngàn chuyến bay: An toàn của hành khách là ưu tiên cao nhất,news:3,news:0
+news,202258,"VietinBank sắp tổ chức nhạc hội ở TP.HCM, quy tụ dàn ca sĩ ‘khủng’",news:3,news:2
+news,26787,"Chung cư chưa đủ điều kiện mở bán nhưng vẫn chào bán và nhận cọc, có phạm luật?",news:0,news:3
+news,142085,Bộ đội đặc công: Nữ chiến sĩ đặc công,news:0,paper:5
+news,196085,"Cuộc đua ‘đốt tiền’ chưa hạ nhiệt, chia phần miếng bánh 9 tỷ USD tại Việt Nam",news:3,news:1
+news,106711,"Có nên cấm xe tải, xe khách trên cao tốc Cam Lộ - La Sơn?",news:3,news:0
+news,200362,Onsen - bí quyết gìn giữ thanh xuân của phụ nữ Nhật Bản,news:3,news:0
+news,153748,"Mẹo vệ sinh đồ gỗ, nội thất sạch bóng đón Tết Nguyên Đán 2023",news:3,news:0
+news,207,Làm thêm đường dẫn từ đèo Prenn vào nội ô Đà Lạt,news:3,news:0
+news,4827,Viettel AI Race: Từ đường đua thuật toán đến chiến lược nhân lực AI,news:0,news:1
+news,133702,Lâm Đồng: Báo cáo 'gỡ vướng' 6 dự án điện gió chồng lấn quy hoạch,news:0,news:3
+news,198771,"Điều kỳ diệu của mẫu smartphone Vertu vừa ra mắt, giá từ 160 triệu đồng",news:3,news:1
+news,184214,Bình Định: Đào tạo nhân lực đón đầu xu thế chuyển đổi số,news:1,news:0
+news,67507,Cuộc thi 'hoa hậu' cá koi mời tổ trọng tài Nhật Bản sang chấm giải,news:0,news:2
+news,199620,Vụ C.P. Việt Nam bị tố: Vì sao trên heo bệnh lại có dấu được lưu thông?,news:3,news:0
+news,46385,Ra mắt trang web có tất cả thông tin về A80,news:0,news:1
+news,184499,Bộ trưởng Y tế: Khẩn trương triển khai bệnh án điện tử không dùng bệnh án giấy,news:1,news:0
+news,20754,Saigontourist Group giới thiệu dấu ấn 50 năm tại Đại hội Đảng bộ UBND TP.HCM,news:3,news:0
+news,18124,"Bán thuốc online phải công khai chứng chỉ hành nghề, số điện thoại người tư vấn",news:3,news:0
+news,241600,200 ngày bứt tốc hoàn thành nhà ga T3 sân bay Tân Sơn Nhất,news:0,news:3
+news,188632,TPHCM đặt mục tiêu xây trung tâm tái chế pin xe điện công suất 3.000 tấn/năm,news:3,news:0
+news,64141,VNG bổ nhiệm ông Lê Hồng Minh làm Chủ tịch Hội đồng quản trị,news:1,news:3
+news,162065,Anabasis - Cuộc hành trình vượt qua thế hiểm nghèo,news:2,news:0
+news,139944,"Tạm dừng dịch vụ xe điện 4 bánh, Sở Xây dựng TP.HCM nói gì?",news:0,news:3
+news,65,"UBND TP.HCM thống nhất mở rộng quốc lộ 13, thúc dự án BOT hơn 21.000 tỉ đồng",news:3,news:0
+news,59426,Shopee cán mốc doanh thu toàn cầu 1 tỉ USD trong ngày 11.11,news:1,news:3
+news,56235,Xe điện chạy bằng năng lượng mặt trời sắp thành hiện thực,news:1,news:3
+news,923,"Năm học mới cận kề, trường học ở khu tái định cư sân bay Long Thành vẫn chưa xong",news:3,news:0
+news,57403,Hãng sản xuất Pokémon Go bị cáo buộc kỳ thị giới tính,news:1,news:0
+news,190030,Sinh viên được cấp tiền thật để đầu tư chứng khoán,news:3,news:0
+news,162568,Khi ẩm thực trở thành nhịp cầu gắn kết tinh thần dân tộc,news:2,news:0
+news,109138,"Nhiệt độ bình quân có thể tăng 1,5 C trong 5 năm tới",news:3,news:0
+news,181274,"Bộ Công Thương tung Mega Livestream “vạch mặt” hàng giả, bảo vệ người mua sắm số",news:1,news:3
+news,64282,Khám phá bản nhạc chuông huyền thoại trên máy Nokia,news:1,news:2
+news,68004,Mùa xuân yêu thương cùng Chubb Life,news:0,news:3
+news,198294,Ecomobi và giải pháp chuyển đổi mô hình Social Commerce cho thương hiệu,news:3,news:1
+news,57566,Tỉ phú Elon Musk gửi thông điệp về năng lượng mặt trời,news:1,news:3
+news,240140,‘Siêu âm’ mặt đường tìm nguyên nhân sụt lún dự án hơn 1.350 tỷ đồng ở Nha Trang,news:0,news:3
+news,150510,Nữ kiến trúc sư U60 truyền cảm hứng khởi nghiệp cho giới trẻ,news:3,news:0
+news,109611,"Đợt rét đậm rét hại mới đang về, có nơi dưới 5 độ C kèm mưa lớn",news:3,news:0
+news,173681,Chuỗi kỉ niệm 20 năm đầy màu sắc của Hệ thống giáo dục Lý Thái Tổ,news:0,news:2
+news,263455,"Số chuyến bay liên tục tăng, du lịch Phú Quốc ‘tỏa sắc’ cuối năm",news:0,news:3
+news,18468,Cảnh báo người dân dùng hàng xách tay một sản phẩm sữa của Hàn Quốc bị thu hồi,news:3,news:0
+news,185702,5 dấu hiệu cần biết để tránh các vụ lừa đảo đầu tư như AntEx của Shark Bình,news:1,news:3
+news,105377,Hầm chui qua sân bay Đà Nẵng được đề xuất xây dựng ra sao?,news:3,news:0
+news,57512,Grab Việt Nam dành 8 tỉ đồng hỗ trợ người dân vùng lũ,news:1,news:0
+news,26988,Cá nhân kinh doanh khi đóng thuế có được tính giảm trừ gia cảnh?,news:0,news:3
+news,42046,Ông Lê chế tạo máy cho nông dân được phong Anh hùng Lao động,news:0,news:3
+news,183827,Hưng Hà: Đẩy mạnh chi trả trợ cấp an sinh xã hội không dùng tiền mặt,news:1,news:3
+news,183658,Quan tâm thực thi bản quyền trên môi trường số để thúc đẩy công nghiệp văn hóa,news:1,news:2
+news,181473,Thị trường bộ nhớ 2025: Đà tăng giá lan rộng trên nhiều phân khúc,news:1,news:3
+news,198674,Gần 2.000 container sầu riêng bị ùn ứ: Phó Thủ tướng yêu cầu làm rõ trách nhiệm,news:3,news:0
+news,153745,Mẹo decor phòng bếp dị Tến Nguyên Đán đón tài lộc và bình an,news:3,news:0
+news,200618,Hành trình 50 năm chinh phục thị trường tủ lạnh toàn cầu của Samsung,news:3,news:1
+news,198474,Quất cảnh Ninh Bình vào vụ Tết: Cây đẹp giá gần 40 triệu vẫn 'cháy hàng',news:3,news:0
+news,22239,Hành trình 'phá kén thành bướm' của nghệ sĩ trẻ,news:3,news:2
+news,183218,5 nhóm giải pháp quan trọng trong cải cách toàn diện hệ thống thuế,news:1,news:3
+news,198862,Vùng trời 'ngủ yên' và cơ hội cho Việt Nam,news:3,news:0
+news,59864,Klook: Khách du lịch quốc tế đến Việt Nam tăng mạnh trong nửa đầu năm 2024,news:1,news:3
+news,150575,Cách lao động tự do chứng minh thu nhập để mua chung cư 824 triệu ở Hà Nội,news:3,news:0
+news,199974,'Sống khỏe góp xanh' của Panasonic xác lập kỷ lục 1 triệu cây xanh,news:3,news:0
+news,161358,Cuốn sách đúc kết tinh hoa về nghệ thuật quản trị doanh nghiệp,news:2,news:3
+news,17012,"Thứ trưởng Nguyễn Thanh Lâm: 'Công nghệ thì có thể 4.0 hoặc 5.0, nhưng lợi ích luôn là 1.0'",news:1,news:0
+news,183718,32 tác phẩm ấn tượng tại Giải thưởng 'Công nghệ từ trái tim',news:1,news:2
+news,21331,Omachi Debut 2025: ra mắt sản phẩm mới trên đại lộ Lê Lợi,news:3,news:0
+news,187435,"CT UAV, Long Châu, BE, VPBank, ACB, HDBank… đoạt giải Better Choice Awards",news:1,news:3
+news,22520,Viettel Marathon Hà Nội 2024: Xuất phát và về đích tại sân vận động Mỹ Đình,news:3,news:2
+news,151404,Lý do loạt khách sạn nổi tiếng Hong Kong bất ngờ đóng cửa,news:3,news:1
+news,182036,"Tổng doanh thu trên 5 sàn thương mại điện tử Việt Nam tăng 53,4% trong năm 2023",news:1,news:3
+news,108607,Unilever định hình ba trọng tâm phát triển bền vững qua công nghệ - đổi mới,news:3,news:1
+news,19345,AC Library - ứng dụng thú vị trong thế giới thiết kế nội thất,news:3,news:1
+news,151976,"“Mua nhà thứ 2, thứ 3 mà sử dụng đúng mục đích thì cần khuyến khích”",news:3,news:0
+news,19580,"Hơn 40.000 lượt khách đến Lễ hội Văn hóa ẩm thực, món ngon",news:3,news:0
+news,184802,"Thách thức lớn với doanh nghiệp Việt từ yêu cầu chuyển đổi số, chuyển đổi xanh",news:1,news:3
+news,199397,Lý do quan trọng khiến giá iPhone đồng loạt giảm từ 1/7,news:3,news:1
+news,185687,"‘Mẹ bỉm thời 4.0’: Vừa chăm con, vừa khởi nghiệp kinh tế số",news:1,news:0
+news,150856,Cách lau dọn ban thờ dịp cuối năm đón Tết Nguyên Đán hút tài lộc,news:3,news:0
+news,162126,Giới thiệu cuốn sách Xây dựng để trường tồn,news:2,news:0
+news,149534,Loạt trụ sở UBND huyện ở Hà Nội chưa được nghiệm thu PCCC đã đưa vào hoạt động,news:3,news:0
+news,182757,"Làm báo cho Gen Z, nội dung sáng tạo nhưng không lạc lối",news:1,news:0
+news,16971,Lý do giúp Viettel AGILE giành giải quốc tế về chuyển đổi số,news:1,news:3
+news,21709,Ra mắt sản phẩm diệt cỏ Baloric 310EC,news:3,news:0
+news,104156,"TP.HCM dự kiến làm 4 bãi đậu xe cao tầng, sức chứa hơn 500 xe",news:3,news:0
+news,17068,"Coi chừng 'bẫy đăng ký' khi mua mỹ phẩm, thực phẩm chức năng online",news:1,news:3
+news,38766,Đấu giá kỷ vật ngoại giao thu 430 triệu đồng hỗ trợ bệnh nhi ung thư,news:2,news:0
+news,16797,"ABB mở rộng danh mục, ủy quyền nhà phân phối mới tại Việt Nam",news:1,news:3
+news,20420,Xem xét cấp phép cho Tập đoàn Sơn Hải cắm bảng bảo hành 10 năm cao tốc Hoài Nhơn - Quy Nhơn,news:3,news:0
+news,184155,Nhiệt điện Uông Bí ứng dụng công nghệ cải tiến kỹ thuật,news:1,news:3
+news,196268,Sân bay Phù Cát sử dụng đường băng bê tông xi măng đã khai thác hơn 60 năm,news:3,news:0
+news,199490,J&T Express: “Siêu quay trúng ngay” tăng nhiệt chặng cuối,news:3,news:1
+news,196477,"Việt Nam chưa giàu dân số đã già, tăng trưởng kinh tế gặp khó",news:3,news:0
+news,108246,Câu chuyện đam mê công nghệ đến bén duyên kinh doanh của 9X Đỗ Trường Khuê,news:3,news:0
+news,113925,Công ty CP Thanh toán số MobiFone được cấp phép dịch vụ trung gian thanh toán,news:3,news:1
+news,168431,Ca sĩ Khánh Phương lên tiếng thông tin 'bị dừng giao dịch tài sản',news:2,news:0
+news,16929,TPCOMS - Đối tác công nghệ bền vững trong hành trình chuyển đổi số,news:1,news:3
+news,17883,Shopee Mega Sale 11-11: Góp phần thúc đẩy tiêu dùng cuối năm,news:3,news:1
+news,198985,Bill Nguyễn Bonsai Garden - hành trình gìn giữ di sản cây Việt,news:3,news:0
+news,195870,Cơ hội từ dân số vàng: Yếu tố then chốt cho tăng trưởng kinh tế,news:3,news:0
+news,181403,Viettel - những đêm trắng giữ vững thông tin liên lạc trong mưa bão,news:1,news:0
+news,181412,"InnoEx 2025 khai mạc, kích hoạt liên minh đổi mới sáng tạo toàn cầu",news:1,news:3
+news,18272,"Chuẩn bị khai trương nhà ga T3 Tân Sơn Nhất, hãng bay hỗ trợ hành khách hạn chế đi nhầm",news:3,news:0
+news,184437,Quận Ba Đình (TP Hà Nội) tích cực chuyển đổi số thư viện trường học,news:1,news:0
+news,65369,Bao bì sáng tạo giúp doanh nghiệp F&B bứt phá trên thị trường,news:1,news:3
+news,22256,Một năm ghi dấu ấn tượng của Another Saigon by LG,news:3,news:1
+news,202975,Chủ tịch nghìn tỷ nhảy dưới mưa và câu hỏi hot nhất mạng xã hội,news:3,news:0
+news,150941,3 nỗi lo thường gặp của tường nhà sau mùa mưa lũ,news:3,news:0
+news,109539,Tuyến đường xe đạp đầu tiên ở Hà Nội: Vì sao vắng bóng người?,news:3,news:0
+news,151602,Tin mới về vụ đất công biến thành đất tư liên quan 'bà chủ' Quốc Cường Gia Lai,news:3,news:0
+news,20572,“Hiến kế phát triển công thương TP.HCM”: Cân bằng sáng kiến dài hạn và giải pháp thực tiễn,news:3,news:0
+news,19459,"BMW 'trình làng' ô tô điện đến khách Việt, giá trên 3,5 tỉ đồng/chiếc",news:3,news:1
+news,201288,Trí tuệ nhân tạo đang định kiến giới với phụ nữ,news:3,news:1
+news,57813,"Grab triển khai chương trình học bổng GrabScholar dành cho học sinh, sinh viên Việt Nam",news:1,news:0
+news,181278,Hành trình ấn tượng của gian hàng VTC tại Hội chợ Mùa thu 2025,news:1,news:3
+news,200191,Bến xe Nước Ngầm sẵn sàng phục vụ hành khách cao điểm Tết Ất Tỵ,news:3,news:0
+news,107484,Xe ra/vào sân bay Tân Sơn Nhất chính thức không phải trả tiền mặt,news:3,news:0
+news,62608,Trào lưu độc hại tràn ra đường để quay clip gây bức xúc,news:1,news:0
+news,199172,Di Động Việt tiên phong vận hành brandshop chính hãng của Bear tại Việt Nam,news:3,news:1
+news,188742,'Dạy' pin điện mặt trời 'nhảy múa với gió’ để tăng độ bền,news:3,paper:2
+news,107173,12 chiến sĩ Điện Biên Phủ trải nghiệm tuyến metro đầu tiên của TP.HCM,news:3,news:0
+news,104840,Trung tâm Cần Thơ 'thoát ngập' dù triều cường vượt báo động 3,news:3,news:0
+news,18993,Tin tức sáng 9-3: TP.HCM có khu công nghiệp dược; Sắp đến cao điểm xâm nhập mặn ĐBSCL,news:3,news:0
+news,17454,"Doanh nghiệp ứng dụng Auto Dial, Auto Call để tăng hiệu suất, giảm chi phí",news:1,news:3
+news,182804,"Hợp tác xã, hộ kinh doanh học cách đưa sản phẩm OCOP lên sàn thương mại điện tử",news:1,news:3
+news,202545,"Hai lần thoát truy sát trong gang tấc, tỷ phú 48 tuổi rời xa hào nhoáng",news:3,news:0
+news,198894,"Lũ tràn về sau bão số 10, tiểu thương Nghệ An lội nước vớt tài sản",news:3,news:0
+news,18866,Lần đầu tiên tổ chức lễ hội sâm quốc tế tại Việt Nam,news:3,news:0
+news,19140,"Người Sài Gòn trải nghiệm làm chè, bánh dân gian, mua sắm đặc sản tại Hội trường Thống Nhất",news:3,news:0
+news,19839,"Nhân sự Việt giỏi tìm kiếm trên Google nhưng thiếu tính tự nghiên cứu, tư duy phản biện",news:3,news:0
+news,201779,"Chữ ký số từ xa VNPT CA: Bảo mật, tiện lợi, bảo vệ quyền lợi người dùng",news:3,news:1
+news,197476,Hàng nghìn công nhân sản xuất giày da đến công ty rồi bỏ về,news:3,news:0
+news,196334,"Sau sắp xếp đơn vị hành chính, trụ sở dôi dư ưu tiên làm trường học, bệnh viện",news:3,news:0
+news,104296,Từ tro tàn chiến tranh đến hub du lịch thế giới,news:3,news:0
+news,203133,"Chủ quán ăn bất ngờ nhận đơn 'khủng', sự thật phía sau gây lo ngại",news:3,news:0
+news,183550,"Chuyển đổi số báo chí ở các báo Đảng khu vực trung du, miền núi phía Bắc",news:1,news:0
+news,190399,Giải pháp tiếp thị ‘0 đồng’ toàn diện Partnership Marketing,news:3,news:1
+news,104855,Gạo ST25 lần thứ 2 thắng giải 'Gạo ngon nhất thế giới',news:3,news:0
+news,109206,Giáo dục và đào tạo nguồn nhân lực chất lượng cao hướng tới tương lai Net Zero,news:3,news:0
+news,104633,Cầu Rạch Miễu 2 đã hoàn thành 99% khối lượng thi công,news:3,news:0
+news,107304,Cách mạng số tiến vào kỷ nguyên mới,news:3,news:0
+news,113947,Trương Huệ Vân - cháu bà Trương Mỹ Lan đã khai gì?,news:3,news:0
+news,188619,Tuabin điện gió kỳ lạ của Trung Quốc gây ngạc nhiên,news:3,news:1
+news,144,"Một phường ở Đà Nẵng công bố 3 đường dây nóng về an ninh, đất đai, xây dựng, giải quyết hồ sơ",news:3,news:0
+news,202033,Loại mứt làm từ 'nhân sâm của người nghèo' thành đặc sản đắt khách dịp Tết,news:3,news:0
+news,196814,'Cơn khát' đất hiếm toàn cầu và sự chiếm lĩnh của Trung Quốc,news:3,news:1
+news,192677,"Kiểm toán Nhà nước cần thực sự công tâm, khách quan, trong sáng",news:3,news:0
+news,189129,Ủy ban chuyên gia Đan Mạch đề xuất thuế phát thải CO2 cho nông nghiệp,news:3,news:0
+news,106315,Làm thế nào 'kéo' gần 300.000 dân về Bàu Bàng thành lập thị xã: Nhà giá rẻ là giải pháp hữu hiệu?,news:3,news:0
+news,152915,Thêm 5 người bị tạm dừng giao dịch tài sản liên quan vụ án Công ty Nhật Nam,news:3,news:0
+news,183002,Nghệ An thí điểm không tiếp nhận hồ sơ giấy 65 thủ tục hành chính,news:1,news:0
+news,199801,Focus Travel - hành trình 25 năm giong buồm ra biển lớn,news:3,news:0
+news,17341,Metaverse và cách bảo vệ sức khỏe tâm lý trong thế giới ảo,news:1,news:0
+news,18301,Nhà hàng cơm niêu từng dính đến Quang Linh Vlogs kêu cứu,news:3,news:0
+news,195722,"Bộ sưu tập đặc biệt: Tiền 'đắp nền', tiền xé ra để giao dịch",news:3,news:0
+news,56744,Cẩn trọng khi dùng tai nghe ở mức âm lượng lớn,news:1,news:0
+news,104942,Thách thức cho Việt Nam khi các nước ASEAN lần lượt kiểm soát thuốc lá mới,news:3,news:0
+news,17223,Brain Rot: Trào lưu giải trí hay nguy cơ ‘thối não’ tư duy?,news:1,news:0
+news,22676,Acecook Việt Nam: Phát triển lứa cầu thủ trẻ cho bóng đá Việt,news:3,news:1
+news,184143,'Cổng làng thông minh' góp phần tích cực trong công tác phòng chống tội phạm,news:1,news:0
+news,17879,"Khai trương Plumeria Spa Bình Dương, thêm điểm đến lý tưởng để tái tạo năng lượng sống",news:3,news:0
+news,199880,Quạt đối lưu không khí Acerpure Cozy - lựa chọn lý tưởng cho mùa hè oi nóng,news:3,news:1
+news,106848,Đề xuất chi hơn 10.300 tỉ đồng vốn ngân sách giải quyết 8 dự án BOT 'treo',news:3,news:0
+news,700,"Lo thiếu cát đắp nền, chuyên gia đề xuất xây cao tốc trên cao tại Đồng bằng sông Cửu Long",news:3,news:0
+news,17904,Miễn phí xe đưa đón tham quan Hội chợ mùa thu 2025,news:3,news:2
+news,107498,Đắk Nông tiếp tục công bố tình huống khẩn cấp về thiên tai,news:3,news:0
+news,106878,Chuyển đổi số để phát triển chính quyền số và an sinh xã hội ở Bình Thuận,news:3,news:1
+news,22735,"Show 'Anh trai vượt ngàn chông gai' giúp Yeah1 lãi lớn, sếp tổng lĩnh lương 2 tỉ đồng",news:3,news:2
+news,104276,Chính thức thử nghiệm thu phí không dừng tại 2 sân bay lớn nhất đúng cao điểm tết,news:3,news:0
+news,109719,Lúa đông xuân 'chạy mặn' trúng lớn,news:3,news:0
+news,201010,Trúng 350 triệu đồng nhờ uống Trà Xanh Không Độ,news:3,news:0
+news,200345,Ocean City tổ chức hội chợ Xuân Giảng Võ phiên bản đặc biệt,news:3,news:0
+news,200769,Nữ CEO và khát vọng hàng không chung ‘sử dụng cả bầu trời’,news:3,news:0
+news,202133,"Nam Dược nỗ lực bảo tồn, phát triển nguồn gen dược liệu Việt",news:3,news:0
+news,56866,Oppo có đại sứ thương hiệu mới,news:1,news:2
+news,199495,Techvify: Từ startup công nghệ đến đối tác đồng hành SME chuyển đổi số,news:3,news:1
+news,25409,Chứng khoán ‘rơi tự do’ trong ngày đầu tuần,news:3,news:0
+news,183370,Ứng dụng công nghệ để tránh những sự cố đau lòng như sập cầu Phong Châu,news:1,news:0
+news,19198,Thời trang da cao cấp Khatoco chinh phục cánh mày râu,news:3,news:0
+news,342,Khu 79 căn biệt thự trái phép ở Phú Quốc giờ ra sao?,news:3,news:0
+news,107376,"Chuyến bay khởi hành sớm 15 phút, khách cũng có thể được hoàn tiền",news:3,news:0
+news,19028,"Vé số miền Tây đắt hàng, hôm nay chưa xổ đã bán cho ngày hôm sau",news:3,news:0
+news,191513,"Sau vụ khởi tố 6 bị can, Công ty vàng SJC có quyền tổng giám đốc",news:3,news:0
+news,201050,Doanh số Nutifood dẫn đầu thị trường sữa bột pha sẵn trẻ em tại Việt Nam,news:3,news:0
+news,188043,EZVIZ - camera thông minh đồng hành chăm sóc gia đình hiện đại,news:1,news:0
+news,196727,"Từ 10 đôi cầy vòi mốc gây nuôi thành hàng nghìn con, 9X Phú Thọ thu 3 tỷ/năm",news:3,news:0
+news,104761,Hai 'ông lớn' công nghệ Marvell và FPT thành đối tác chiến lược với Đà Nẵng,news:3,news:1
+news,17851,Độc lạ với kỷ lục 100 món ngon 3 miền được làm từ gạo và bún,news:3,news:0
+news,201541,Fatzbaby - thiết bị chăm sóc mẹ và bé bán chạy số 1 trên sàn thương mại điện tử,news:3,news:0
+news,108546,"Mưa lớn liên tục, cảnh báo lũ khẩn cấp trên hệ thống sông Đồng Nai",news:3,news:0
+news,202233,“Cõng điện” lên non thắp sáng bản làng,news:3,news:0
+news,198692,Giá iPhone 16 giảm sâu nhất kể từ khi xuất hiện,news:3,news:1
+news,185389,Nhật Bản sắp ra mắt ngôi trường thực tế ảo đầu tiên,news:1,news:0
+news,18946,"Xe buýt TP.HCM 'lột xác' với dàn xe mới 239 chiếc, người dân phấn khởi trải nghiệm tiện ích 5 sao",news:3,news:0
+news,107721,Trắng đêm lắp dầm cầu bộ hành đầu tiên kết nối tuyến metro số 1 TP.HCM,news:3,news:0
+news,108558,"Siêu bão Ragasa cách Quảng Ninh 650 km, Biển Đông bão chồng bão",news:3,news:0
+news,22787,Chặn đứng lãng phí tài sản công,news:3,news:0
+news,182066,MyTV chiếu miễn phí loạt ‘bom tấn’ điện ảnh dịp Tết Giáp Thìn,news:1,news:2
+news,200834,Văn phòng phẩm Hồng Hà - Bản giao hưởng dấu son 65 năm,news:3,news:0
+news,64884,Âm nhạc Taylor Swift bất ngờ trở lại nền tảng TikTok,news:1,news:2
+news,149863,Tòa lâu đài nguy nga trên khu đất 'vàng' của đại gia xăng dầu,news:3,news:0
+news,105538,Yêu cầu dừng thi công tòa nhà câu lạc bộ golf trong Đồi Cù Đà Lạt,news:3,news:0
+news,199503,Công ty của Vũ Hồng Phúc 'Cún Bông' kinh doanh gì?,news:3,news:0
+news,23107,MobiFone tung thêm ưu đãi cho khách hàng đổi máy 2G,news:3,news:1
+news,25700,"Bốn khoản chi nâng cấp cuộc sống, trả góp 36 tháng",news:3,news:0
+news,104668,"Dự án công viên, quảng trường hồ Hoàn Kiếm: 34/43 hộ dân đồng thuận nhận bồi thường",news:3,news:0
+news,105738,Tác hại của thuốc lá mới: Nhiều nghiên cứu đã bị hủy,news:3,news:0
+news,183132,Ninh Bình đẩy mạnh chuyển đổi số trong lĩnh vực nông nghiệp,news:1,news:3
+news,59131,"Samsung sắp mở thêm nhà máy 1,8 tỉ USD tại Việt Nam",news:1,news:3
+news,59128,J&T Express trao thưởng gần 300 triệu đồng cho các shipper,news:1,news:0
+news,182544,Nữ nhiếp ảnh gia mở lối cho nông sản Tây Bắc lên sàn online,news:1,news:0
+news,184917,Camera AI - 'mắt thần' của CSGT tự động phát hiện được hơn 20 lỗi vi phạm,news:1,news:0
+news,184762,Thí điểm dùng tài khoản định danh điện tử mức độ 2 tại sân bay từ 1/6,news:1,news:0
+news,184893,Giáo sư Nhật Bản nói gì về mục tiêu đào tạo 50.000 kỹ sư bán dẫn của Việt Nam?,news:1,news:0
+news,17462,Ánh sáng xanh từ điện thoại tác động xấu đến làn da,news:1,news:0
+news,181846,Đại nhạc hội Sound Freedom by VinaPhone mùa 2 sẽ đi qua 6 tỉnh thành,news:1,news:3
+news,62495,Xe điện Mercedes sẽ có sơn năng lượng mặt trời,news:1,news:3
+news,16969,Bắc Giang vào top 10 địa phương đổi mới sáng tạo 2024,news:1,news:3
+news,53412,"Tậu tủ lạnh dịp tết, có ngay giải pháp 'hài hòa' không gian, 'vừa vặn' túi tiền",news:1,news:3
+news,182171,"2h livestream bán mật ong, doanh nghiệp thu về hơn 7 triệu đồng",news:1,news:3
+news,58015,"FPT Shop khuyến mãi Tết: Tết Táo Quân, tặng quà hấp dẫn",news:1,news:3
+news,188024,Clip robot hình người làm điều kỳ lạ trên đường phố gây sốt mạng,news:1,news:0
+news,182533,Đồng Nai đẩy mạnh phát triển công nghệ cao gắn với sân bay Long Thành,news:1,news:3
+news,181633,Mark Zuckerberg đến Washington và mua biệt thự,news:1,news:3
+news,183831,Cà Mau: Hoàn thiện bản đồ số hộ kinh doanh,news:1,news:3
+news,62197,Alibaba được 'tháo vòng kim cô',news:1,news:3
+news,182718,"Sinh viên PTIT dùng tín chỉ xanh P-Coin đổi cà phê, được miễn phí gửi xe",news:1,news:0
+news,181556,VNPT nỗ lực vươn mình trong kỷ nguyên số,news:1,news:3
+news,17091,Làm sao kẻ gian lấy được tiền trong tài khoản ngân hàng số của bạn?,news:1,news:3
+news,60826,EA chi 588 triệu USD để sở hữu bản quyền giải Ngoại hạng Anh,news:1,news:2
+news,17118,Hành trình níu giữ ký ức bằng công nghệ,news:1,news:0
+news,65476,Đã tìm ra 3 đội giành giải tại cuộc thi 'Thách thức Net Zero 2024',news:1,news:3
+news,181364,Trung Quốc vẫn im lặng sau khi ông Trump tuyên bố đạt thỏa thuận về TikTok,news:1,news:3
+news,182925,Người trẻ Việt phải hiểu và biết ứng dụng AI,news:1,news:0
+news,184671,12 lập trình viên trẻ Việt Nam sắp đua tài ở vòng chung kết VNOI CUP 2023,news:1,news:0
+news,183773,Đại học Đồng Tháp hội thảo “Vai trò của người thầy trong bối cảnh chuyển đổi số”,news:1,news:0
+news,181425,"‘Đại gia’ Pháp cân nhắc rút khỏi Việt Nam, Truyền hình K+ nói gì?",news:1,news:2
+news,185268,Phát triển bền vững theo cách của Viettel,news:1,news:3
+news,17580,Chiến lược giúp nhà bán hàng tăng trưởng với livestream,news:1,news:3
+news,60119,Vivo V40 Lite được trải nghiệm thực tế tại Việt Nam,news:1,news:0
+news,61447,Đại lý bán lẻ nghĩ cách chống gian lận thẻ tín dụng,news:1,news:3
+news,17497,Toshiba ghi dấu ấn cùng sự kiện ‘Business Partners Day 2024’,news:1,news:3
+news,17357,Hành trình tiến vào chung kết Đấu Trường Danh Vọng Mùa Xuân 2025 của FPT x Flash,news:1,news:2
+news,57632,Khởi động cuộc thi Samsung Solve for Tomorrow khu vực phía nam,news:1,news:0
+news,183823,"Thành phố Bắc Ninh triển khai, cập nhật Hồ sơ sức khoẻ phiên bản nâng cao",news:1,news:0
+news,185323,Khai thác hiệu quả kho dữ liệu ngành y tế Hải Dương,news:1,news:0
+news,183216,"14 Công đoàn thi giới thiệu mô hình, ý tưởng cải cách hành chính",news:1,news:0
+news,54130,Đón hè hứng khởi với loạt sản phẩm công nghệ xanh từ Sharp,news:1,news:3
+news,181774,"Nhiệt điện Duyên Hải nỗ lực cung ứng điện an toàn, ổn định",news:1,news:3
+news,182813,"Bí thư Bình Định: Khắc phục các ‘điểm nghẽn’, tạo không gian phát triển mới",news:1,news:0
+news,61608,"TGDĐ lập quỹ học bổng 'vượt trội' 1,5 tỉ đồng cho mùa thi 2025",news:1,news:0
+news,186894,Thao túng tâm lý nạn nhân qua điện thoại để lừa đảo chiếm đoạt tài sản,news:1,news:3
+news,181500,"Miễn thuế hàng hóa nhập khẩu để phát triển khoa học, công nghệ, đổi mới sáng tạo",news:1,news:3
+news,62339,"Livestream theo chuỗi dịp sinh nhật, Shopee giúp doanh nghiệp đẩy doanh số cuối năm",news:1,news:3
+news,16874,Gian hàng của GELEX Electric hút khách tham quan tại triển lãm ETE & Enertec Expo 2023,news:1,news:3
+news,16887,"Thanh toán dễ dàng, minh bạch hơn với hóa đơn thông minh",news:1,news:3
+news,184272,Ứng dụng kết nối người dân - chính quyền tỉnh Tây Ninh,news:1,news:0
+news,187174,PUBG MOBILE phủ sóng Bangkok trước thềm chung kết thế giới PMGC 2025,news:1,news:2
+news,184399,Sân bay Singapore nhập cảnh không cần hộ chiếu từ năm 2024,news:1,news:0
+news,185703,"Chân dung Chen Zhi, từ doanh nhân quyền lực đến trùm lừa đảo quốc tế",news:1,news:3
+news,182195,Dàn âm thanh gần 40 tỷ đồng xuất hiện tại AVShow 2023,news:1,news:0
+news,182580,Chủ tịch TPHCM yêu cầu xử lý dứt điểm hồ sơ trễ hạn và xin lỗi người dân,news:1,news:0
+news,65343,Giải pháp 'bê tông xanh' cho ngành xây dựng giảm phát thải CO2,news:1,news:3
+news,186788,Facebooker Võ Quốc có bị đưa vào danh sách đen quảng cáo?,news:1,news:0
+news,16860,Đi xem những dàn loa tiền tỉ tại triển lãm thiết bị nghe nhìn AVShow 21,news:1,news:3
+news,57007,Đại lễ 30.4: MobiFone sẵn sàng bảo đảm liên lạc trên mọi miền Tổ quốc,news:1,news:3
+news,16895,AI vào tuyển sinh đại học Mỹ: Điều gì xảy ra với hồ sơ của thí sinh?,news:1,news:0
+news,187608,Loạt UAV đáng chú ý đang được giới thiệu tại Triển lãm thành tựu đất nước 80 năm,news:1,news:0
+news,182241,"Giữa ‘cuộc chiến’ giá rẻ, Di Động Việt công bố cam kết vượt trội",news:1,news:0
+news,185974,"Những lưu ý với người dùng để giao dịch, thanh toán online an toàn dịp Tết",news:1,news:3
+news,63522,Giải Vietnam iContent 2024 vinh danh FPT Play là 'Nền tảng giải trí Việt của năm',news:1,news:2
+news,188270,Mắc bệnh hiếm vì nghe lời ChatGPT thay muối ăn bằng chất độc,news:1,news:0
+news,182832,FPT bắt tay “đại gia” công nghệ Thái Lan thúc đẩy chuyển đổi số ngành ngân hàng,news:1,news:3
+news,182394,Vì sao Toyota chưa ‘tất tay’ vào xe điện?,news:1,news:3
+news,181686,Smartphone đẳng cấp của Vertu ‘sốt’ trở lại ở Việt Nam,news:1,news:3
+news,182038,BSC và Edmond de Rothschild hợp tác thành lập công ty quản lý quỹ tại Việt Nam,news:1,news:3
+news,17419,Đầu tư tiền số để rồi trắng tay,news:1,news:3
+news,182453,Phát động cuộc thi viết thư quốc tế UPU lần thứ 55,news:1,news:0
+paper_seen,W7212193947,Người dân đô thị Cần Thơ nhận thức như thế nào về rủi ro ngập lụt và các yếu tố tác động?,paper:1,paper:5
+paper_seen,W4410070395,ẢNH HƯỞNG CỦA DUNG DỊCH DINH DƯỠNG TỪ BÃ ĐẬU NÀNH ĐẾN SỰ SINH TRƯỞNG VÀ NĂNG SUẤT CỦA CẢI XANH (Brassica juncea L.),paper:1,paper:4
+paper_seen,W3117756343,NGHIÊN CỨU HIỆU ỨNG THỂ TÍCH VÀ HIỆU ỨNG CẢN XẠ CỦA BỀ DÀY LỚP LITHIUM KHUẾCH TÁN TRONG ĐẦU DÒ HPGe LOẠI p,paper:1,paper:2
+paper_seen,W7117532302,Nhân học đô thị và ký ức đời thường: Đọc Sài Gòn thị thành hoang dại của Khải Đơn qua không gian cửa hàng tiện lợi,paper:5,paper:6
+paper_seen,W4400364784,Bào chế và đánh giá hoạt tính sinh học của hệ vi hạt PLGA chứa cao chiết lá Hoàn ngọc đỏ (Strobilanthes schomburgkii),paper:2,paper:3
+paper_seen,W7217712860,Các yếu tố khí tượng tác động đến khí hậu đô thị thành phố Hồ Chí Minh,paper:2,paper:1
+paper_seen,W7220196175,VẬN DỤNG PHƯƠNG PHÁP DẠY HỌC TÍCH CỰC TRONG THIẾT KẺ TÀI LIỆU HƯỚNG DẪN HỌC MÔN TRIẾT HỌC MÁC-LÊNIN THEO ĐỊNH HƯỚNG CHUẨN ĐẦU RA,paper:5,paper:6
+paper_seen,W7217754084,Bước đầụ nghiên cứu ảnh hưởng của môi trường đến sự sinh trưởng của loài rong enteromorpha intestinalis ở đồng bằng sông Cửu Long,paper:1,paper:4
+paper_seen,W4406407344,CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN VIỆC ỨNG DỤNG CÔNG NGHỆ VÀO GIẢNG DẠY TIẾNG ANH EFL TẠI VIỆT NAM: MỘT NGHIÊN CỨU ĐIỂN HÌNH,paper:5,paper:6
+paper_seen,W7222735004,ẢNH HƯỞNG CỦA KHOÁNG VI LƯỢNG KẾT HỢP VỚI BENZYLADENINE ĐẾN SỰ TĂNG TRƯỞNG TRÁI DỨA QUEEN (Ananas comosus (L.) Merr.),paper:1,paper:2
+paper_seen,W4205389818,ĐA DẠNG VỀ THÀNH PHẦN LOÀI VÀ ĐẶC ĐIỂM PHÂN BỐ* CỦA BỘ CÁNH ÚP (INSECTA: PLECOPTERA) Ở VƯỜN QUỐC GIA BẠCH MÃ TỈNH THỪA THIÊN – HUẾ,paper:4,paper:1
+paper_seen,W4416722438,Mối liên quan giữa Áp lực học tập và Chiến lược ứng phó học thuật của sinh viên Điều dưỡng tại Đại học Y Dược Thành phố Hồ Chí Minh,paper:5,paper:3
+paper_seen,W4378836205,HÌNH ẢNH NGƯỜI PHỤ NỮ TRONG TIỂU THUYẾT SÔNG CỦA NGUYỄN NGỌC TƯ DƯỚI GÓC NHÌN SINH THÁI NỮ QUYỀN,paper:6,paper:5
+paper_seen,W2520614442,Tăng tính tích cực của sinh viên khi giảng môn Logic học,paper:5,paper:6
+paper_seen,W4386879607,Study of the impact of timer on network conference and cpu processing performance when implementing ospf-v3 in ipv6 network,paper:1,paper:2
+paper_seen,W4406182264,GIÁO DỤC THẨM MỸ TRONG NHÀ TRƯỜNG PHỔ THÔNG: NHỮNG VẤN ĐỀ ĐẶT RA,paper:6,paper:5
+paper_seen,W7155053114,Định vị lại vai trò của hạ tầng kỹ thuật trong đào tạo thiết kế đô thị tại Việt Nam theo hướng tiếp cận hệ thống liên ngành,paper:6,paper:2
+paper_seen,W2256572602,Water Doctoral Network of Engineering and Management,paper:6,paper:1
+paper_seen,W4401624181,APPLICATION OF ANN AND NATURE-INSPIRED ALGORITHM IN DESIGN OPTIMIZATION OF THE FRAME OF A LARGE-SCALE 3D CONCRETE PRINTER,paper:1,paper:2
+paper_seen,W4206100454,Sử dụng phương pháp hiệu chỉnh toán học các trị đo kép trong việc kiểm tra và hiệu chỉnh sai số hệ thống trong hai dãy độ cao chuẩn toàn cầu và độ cao chuẩn quốc gia,paper:2,paper:1
+paper_seen,W4400052355,Ứng dụng Plasma lạnh trong điều trị bàn chân đái tháo đường,paper:3,paper:1
+paper_seen,W4389761935,"Trầm cảm, lo âu, căng thẳng và một số yếu tố liên quan ở người bệnh cắt bao quy đầu tại Khoa Nam học và Y học giới tính - Bệnh viện Đại học Y Hà Nội",paper:5,paper:3
+paper_seen,W3134195999,"VẤN ĐỀ LỰA CHỌN CHỮ MÔNG TRONG ĐÀO TẠO, BỒI DƯỠNG TIẾNG MÔNG HIỆN NAY (NHÌN TỪ THỰC TIỄN TẠI HAI TỈNH BẮC KẠN VÀ THÁI NGUYÊN)",paper:6,paper:5
+paper_seen,W4415965436,ỨNG DỤNG CÔNG NGHỆ TẾ BÀO GỐC TRONG ĐIỀU TRỊ BỆNH ĐỘT QUỴ,paper:1,news:0
+paper_seen,W7220046489,XÂY DỰNG ỨNG DỤNG TỪ ĐIỂN LÀO - VIỆTTRÊN ĐIỆN THOẠI THÔNG MINH,paper:6,paper:1
+paper_seen,W4309269727,"MÔ HÌNH TỔ CHỨC DẠY TIẾNG DÂN TỘC THIỂU SỐ CHO ĐỘI NGŨ CÁN BỘ, CÔNG CHỨC, VIÊN CHỨC VÙNG DÂN TỘC THIỂU SỐ VÀ MIỀN NÚI",paper:6,paper:5
+paper_seen,W7167676010,TỐI ƯU HÓA ĐIỀU KIỆN PHUN SẤY DỊCH CHIẾT HÀ THỦ Ô ĐỎ (FALLOPIA MULTIFLORA (THUNB.)) Ở QUY MÔ PHÒNG THÍ NGHIỆM,paper:2,paper:1
+paper_seen,W4380628533,Cải thiện cảm biến sinh học nhận diện nhóm kháng sinh ức chế sự tổng hợp protein của vi khuẩn,paper:2,paper:1
+paper_seen,W4414887980,Thực trạng trang thiết bị trên tàu lưới vây khơi ở vùng biển Đông Nam Bộ,paper:4,paper:2
+paper_seen,W7160237763,HOÀNG HẬU TỐNG THỊ LAN NHÌN TỪ DIỄN NGÔN LỊCH SỬ ĐẾN DIỄN NGÔN VĂN HỌC (NGHIÊN CỨU TRƯỜNG HỢP TỪ DỤ THÁI HẬU CỦA TRẦN THÙY MAI),paper:5,paper:6
+paper_seen,W7202214607,"TỔ CHỨC KHÔNG GIAN KIẾN TRÚC TRƯỜNG HỌC PHỔ THÔNG NHIỀU CẤP HỌC TIÊN TIẾN, HIỆN ĐẠI, CHẤT LƯỢNG CAO PHÙ HỢP QUY HOẠCH ĐÔ THỊ HÀ NỘI, GIAI ĐOẠN 2030-2050",paper:5,news:3
+paper_seen,W4362653916,Sự thay đổi quan niệm về LGBT trong xã hội Việt Nam đương đại - trường hợp tiểu thuyết của Bùi Anh Tấn,paper:5,paper:6
+paper_seen,W4413833613,KHẢO SÁT CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN CHẤT LƯỢNG CHẢ NẤM BÀO NGƯ (Pleurotus ostreatus),paper:4,paper:2
+paper_seen,W4321365754,Đánh giá các yếu tố tác động tới sự phát triển của thị trường xây dựng tại Việt Nam,paper:2,paper:5
+paper_seen,W4382068326,"Ứng dụng PLS-SEM trong phân tích sự sẵn lòng chi trả dịch vụ môi trường rừng ngập mặn tại xã Phù Long, huyện Cát Bà, thành phố Hải Phòng",paper:5,paper:1
+paper_seen,W4400332830,Nghiên cứu một số yếu tố ảnh hưởng đến động lực học tiếng Anh của Điều dưỡng tại Bệnh viện Đa khoa Thành phố Cần Thơ năm 2023,paper:6,paper:3
+paper_seen,W4281476554,"BẢO VỆ VÀ PHÁT HUY GIÁ TRỊ VĂN HÓA TỘC NGƯỜI CƠ TU TRÊN ĐỊA BÀN HUYỆN ĐÔNG GIANG, TỈNH QUẢNG NAM",paper:5,paper:6
+paper_seen,W2947856403,"Loại màu thuốc nhuộm bằng các chủng nấm FBV25, FBV28 và FBVLA1 cố định trên vật liệu polypropylene",paper:1,paper:2
+paper_seen,W4414466054,"ĐẶC ĐIỂM LÂM SÀNG, CẬN LÂM SÀNG VÀ KẾT QUẢ ĐIỀU TRỊ VIÊM MÀNG NÃO MỦ, TẠI BỆNH VIỆN QUÂN Y 110, TỪ THÁNG 1/2020 ĐẾN THÁNG 12/2024",paper:1,paper:3
+paper_seen,W4205393690,MỘT SỐ PHƯƠNG PHÁP GIÁO DỤC ÂM NHẠC PHỔ THÔNG HIỆN ĐẠI,paper:6,paper:5
+paper_seen,W7204556808,CÁC NHÂN TỐ TÁC ĐỘNG TỚI SỰ THAM GIA THỊ TRƯỜNG CÁC-BON CỦA DOANH NGHIỆP LÂM NGHIỆP: TRƯỜNG HỢP TỈNH QUẢNG NAM,paper:4,paper:5
+paper_seen,W7215578011,"Toàn văn bài phát biểu của đồng chí Nguyễn Xuân Thắng, Ủy viên Bộ Chính trị, Giám đốc Học viện Chính trị quốc gia Hồ Chí Minh, Chủ tịch Hội đồng Lý luận Trung ương tại Hội thảo khoa học: “Sức mạnh không giới hạn và những thách thức khó dự báo của trí tuệ",paper:1,news:0
+paper_seen,W7115680534,KHẢO SÁT HOẠT TÍNH SINH HỌC CỦA MỘT SỐ DẪN CHẤT CARBOHYDRAZIDE,paper:1,paper:2
+paper_seen,W2950392361,Khảo sát và đánh giá tính diệt khuẩn và tính mẫn cảm da của sản phẩm nước rửa tay từ dầu dừa tỉnh Bến Tre,paper:3,paper:1
+paper_seen,W3197745986,"ĐÁNH GIÁ HIỆU QUẢ KINH TẾ VÀ MÔI TRƯỜNG CỦA VIỆC SỬ DỤNG ĐÈN LED CHUYÊN DỤNG TRONG CÂU MỰC TẠI XÃ HẢI DƯƠNG, THỊ XÃ HƯƠNG TRÀ, TỈNH THỪA THIÊN HUẾ",paper:4,paper:5
+paper_seen,W7215622228,Xây dựng cơ sở dữ liệu quản lý khoa học phục vụ chuyển đổi số tại trường Đại học Kiến trúc Hà Nội: Building a scientific management database to serve digital transformation at Hanoi Architectural University,paper:5,paper:1
+paper_seen,W4321325596,Tối ưu đa mục tiêu giàn thép với biến thiết kế rời rạc sử dụng phân tích trực tiếp,paper:1,paper:2
+paper_seen,W7234665114,"Nghiên cứu tỷ lệ phối trộn rơm rạ, bã mía để sản xuất giá thể và sử dụng giá thể trồng rau",paper:1,paper:4
+paper_seen,W4415602499,Đào tạo nhân lực ngành công nghệ thông tin đáp ứng yêu cầu tuyển dụng của các doanh nghiệp trong bối cảnh chuyển đổi số,paper:1,paper:5
+paper_seen,W7215469674,"TỈNH ỦY, THÀNH ỦY VÙNG ĐỒNG BẰNG SÔNG HỒNG LÃNH ĐẠO PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA GẮN VỚI PHÁT TRIỂN DU LỊCH GIAI ĐOẠN HIỆN NAY: Trần Văn Vững",paper:6,paper:5
+paper_seen,W4392479500,THAI GIÁO Từ bào thai đến người trưởng thành,paper:3,paper:6
+paper_seen,W7215447182,Tôn giáo trong tư tưởng Lê Quý Đôn: một tiếp cận triết học về sự dung hợp tôn giáo,paper:5,paper:6
+paper_seen,W4402065940,"Hoạt tính kháng oxy hóa, kháng viêm và kháng khuẩn của cao chiết ethanol từ tảo guột liềm (Caulerpa taxifolia) thu thập tại Hòn Sơn, tỉnh Kiên Giang",paper:4,paper:2
+paper_seen,W7218320465,Cách tân của tiểu thuyết lịch sử Việt Nam thời kỳ Đổi mới trên phương diện khắc họa nhân vật lịch sử (qua khảo sát một số tác phẩm tiêu biểu),paper:5,paper:6
+paper_seen,W7215462608,"Nâng cao chất lượng giáo dục thẩm mỹ cho hạ sĩ quan, binh sĩ Lữ đoàn 146, Bộ Tư lệnh Vùng 4 Hải quân trong bối cảnh chuyển đổi số",paper:6,paper:5
+paper_seen,W2756278670,NGHIÊN CỨU TUYỂN CHỌN GIỐNG NGÔ LAI MỚI TRIỂN VỌNG TẠI TỈNH QUẢNG NGÃI,paper:4,paper:1
+paper_seen,W4301254934,Xác định hàm lượng và thẩm định quy trình định lượng acid Oleanolic trong cây Đinh Lăng (Polyscias fruticosa (L.) Harms) trồng tại tỉnh Đắk Lắk bằng phương pháp HPLC,paper:3,paper:1
+paper_seen,W4412587222,Gánh nặng chăm sóc và yếu tố liên quan của người chăm sóc chính người bệnh rối loạn tâm thần và hành vi do sử dụng rượu điều trị nội trú tại Bệnh viện Tâm thần Trung ương 1,paper:5,paper:3
+paper_seen,W7204589673,HỘI NHẬP KINH TẾ VÀ CHIẾN LƯỢC XUẤT KHẨU TRÁI CÂY Ở ĐỒNG BẰNG SÔNG CỬU LONG,paper:4,paper:5
+paper_seen,W4206135451,Ứng dụng lý thuyết đồ thị để tìm kiếm tự động các vòng khép trong lưới trắc địa,paper:2,paper:1
+paper_seen,W7222561737,"ẢNH HƯỞNG CỦA CẮT TỈA VÀ LIỀU LƯỢNG PHÂN BÓN ĐẾN NĂNG SUẤT VÀ CHẤT LƯỢNG QUẢ TRÁM ĐEN TRỒNG TẠI HUYỆN HỮU LŨNG, TỈNH LẠNG SƠN",paper:1,paper:4
+paper_seen,W7215585156,"Tổ chức không gian tưởng niệm nạn nhân thiên tai tại thôn làng Nủ, xã Phúc Khánh, huyện Bảo Yên, tỉnh Lào Cai: Organizing a memoriam space for natural disaster victims in Lang Nu village, Phuc Khanh commune, Bao Yen district, Lao Cai province",paper:6,paper:2
+paper_seen,W7215499906,"LỄ VU LAN BÁO HIẾU: Trần Đăng Sinh, Nguyễn Thu Thủy",paper:6,paper:5
+paper_seen,W7215512069,Xây dựng môi trường văn hóa số trong kỷ nguyên phát triển mới,paper:6,paper:5
+paper_seen,W4362237282,Các yếu tố ảnh hưởng đến việc áp dụng truy xuất nguồn gốc trong chuỗi cung ứng nông sản tại Việt Nam,paper:2,paper:4
+paper_seen,W4205580950,Phương pháp hiệu chỉnh các kết quả bènh sai mạng lưới thiên văn trắc địa trong bài toán phục hồi điểm trắc địa bị mất,paper:1,paper:2
+paper_seen,W7216963238,Khảo sát hoạt tính sinh học của cao chiết methanol lá Mơ xanh (Paederia consimilis).,paper:1,paper:2
+paper_seen,W4206114904,Giới thiệu chuẩn chung cốt lõi về kĩ năng viết đối với học sinh phổ thông của bang California – Hoa Kì,paper:6,paper:5
+paper_seen,W4389514509,Nghiên cứu hiệu quả xử lý nước thải chăn nuôi lợn sau biogas bằng mô hình kết hợp bãi lọc trồng cây và hồ sinh học,paper:2,paper:1
+paper_seen,W7140184847,Nghiên cứu khả năng kích thích liền xương của vật liệu ZK60 khi được phủ hydroxyapatite (HA) trên thực nghiệm,paper:2,paper:3
+paper_seen,W4220844373,PHÂN TÍCH CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN VIỆC RA QUYẾT ĐỊNH LỰA CHỌN MẪU NGOẠI KIỂM TRA CHẤT LƯỢNG XÉT NGHIỆM,paper:3,paper:5
+paper_seen,W4405376940,Phân loại hư hỏng khung thép bằng mạng nơ ron tích chập một chiều và cơ chế chú ý kênh,paper:2,paper:1
+paper_seen,W7219394911,HIỆU QUẢ CỦA GIỜ HỌC THỬ NGHIỆM “ỨNG DỤNG HOẠT ĐỘNG PEER VÀO HÌNH THỨC THUYẾT TRÌNH KHÔNG CHUẨN BỊ TRƯỚC” - TỪ KẾT QUẢ ĐIỀU TRA BẢNG HỎI VÀ TRẢ LỜI PHỎNG VẤN,paper:6,paper:5
+paper_seen,W7223664669,CÔNG TÁC BẢO ĐẢM CHẤT LƯỢNG ĐỐI VỚI ĐÀO TẠO TRỰC TUYẾN TRONG BỐI CẢNH CHUYỂN ĐỔI SỐ TẠI TRƯỜNG ĐẠI HỌC MỞ HÀ NỘI,paper:5,paper:1
+paper_seen,W2222748569,"ẢNH HƯỞNG CỦA XÂM NHẬP MẶN ĐẾN VIỆC SỬ DỤNG ĐẤT TRỒNG LÚA Ở XÃ HƯƠNG PHONG, THỊ XÃ HƯƠNG TRÀ, TỈNH THỪA THIÊN HUẾ",paper:1,paper:4
+paper_seen,W7216615821,Dự báo nhiệt độ tối cao cho khu vực đồng bằng phía bắc Việt Nam bằng mạng thần kinh nhân tạo,paper:2,paper:1
+paper_seen,W2341764922,"Bàn thêm về khái niệm ""Giá trị đạo đức""",paper:6,paper:5
+paper_seen,W7215451194,"PHÁT HUY VAI TRÒ CỦA TRIẾT HỌC MÁC - LÊNIN TRONG GIÁO DỤC LÝ TƯỞNG, ĐẠO ĐỨC CHO SINH VIÊN HIỆN NAY - TIẾP CẬN TỪ GÓC ĐỘ LÝ LUẬN VÀ THỰC TIỄN",paper:5,paper:6
+paper_seen,W7122415206,"Thực trạng trầm cảm, lo âu, stress và một số yếu tố liên quan của sinh viên năm thứ tư hệ bác sĩ Trường Đại học Y Hà Nội năm học 2024 – 2025",paper:3,paper:5
+paper_seen,W4321794066,Đặc điểm giao tiếp chức năng ở trẻ rối loạn phổ tự kỷ mức độ 3 theo tiêu chuẩn dsm-5,paper:3,paper:5
+paper_seen,W4205306819,MỘT PHÂN TÍCH TRI THỨC LUẬN VỀ KHÁI NIỆM TÍCH PHÂN SUY RỘNG,paper:6,paper:2
+paper_seen,W4405280091,ĐẤU TRANH PHẢN BÁC LẠI CÁC LUẬN ĐIỆU XUYÊN TẠC QUÁ TRÌNH SỬA ĐỔI LUẬT ĐẤT ĐAI Ở VIỆT NAM HIỆN NAY,paper:4,paper:5
+paper_seen,W4311118657,"NGHIÊN CỨU CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN HIỆU QUẢ KINH TẾ MỘT SỐ LOẠI HÌNH SỬ DỤNG ĐẤT SẢN XUẤT NÔNG NGHIỆP TRÊN ĐỊA BÀN HUYỆN A LƯỚI, TỈNH THỪA THIÊN HUẾ",paper:5,paper:4
+paper_seen,W4388809030,CÁC LỄ TIẾT THƯỜNG NIÊN CỦA NGƯỜI THEO ĐẠO CÔNG GIÁO,paper:6,paper:5
+paper_seen,W4393355632,"BẢO TỒN VÀ PHÁT HUY GIÁ TRỊ LỄ HỘI KHÔ GIÀ GIÀ CỦA NGƯỜI HÀ NHÌ ĐEN, XÃ Y TÝ, HUYỆN BÁT XÁT, TỈNH LÀO CAI TRONG PHÁT TRIỂN DU LỊCH",paper:6,paper:5
+paper_seen,W7155062243,"Sở thích sinh con trai và một số yếu tố liên quan ở những cặp vợ chồng sinh con năm 2021 tại thị xã Ba Đồn, tỉnh Quảng Bình",paper:5,paper:3
+paper_seen,W4402521117,RÈN LUYỆN PHƯƠNG PHÁP ỨNG DỤNG TOÁN XÁC SUẤT VÀO GIẢI NHANH MỘT SỐ DẠNG BÀI TẬP DI TRUYỀN NGƯỜI CHO SINH VIÊN NGÀNH SƯ PHẠM SINH HỌC,paper:1,paper:5
+paper_seen,W4387656698,Đánh giá độc tính cấp và tác dụng chống viêm của bài thuốc viêm họng mạn tính HV trên động vật thực nghiệm,paper:1,paper:3
+paper_seen,W7164189431,TẠO TÍN HIỆU QUANG HỌC NGẪU NHIÊN BẰNG BỘ LIÊN KẾT PHI TUYẾN,paper:1,paper:2
+paper_seen,W4205471849,Phương pháp phân tích khí hồng ngoại buồng tĩnh kín và ứng dụng trong việc xác định lượng carbon phát thải qua hô hấp đất tại rừng ngập mặn Cần Giờ,paper:4,paper:1
+paper_seen,W3116111369,THẨM ĐỊNH PHƯƠNG PHÁP PHÂN TÍCH DƯ LƯỢNG CÁC HOẠT CHẤT THUỐC TRỪ SÂU CHLORPYRIFOS VÀ CARBOSULFAN TRONG RAU CẢI XANH BẰNG PHƯƠNG PHÁP SẮC KÝ GHÉP KHỐI PHỔ (GC-MS/MS) KẾT HỢP VỚI KỸ THUẬT XỬ LÝ MẪU QUECHERS,paper:2,paper:1
+paper_seen,W7234682833,"Phân tích thu nhập của hộ gia đình khu vực Đồng Tháp Mười, tỉnh Long An",paper:4,paper:5
+paper_seen,W4413434122,AI: Rượu Mới Bầu Da Cũ - Thách Đố Và Cơ Hội Từ Quan Điểm LuânLý Công Giáo,paper:1,paper:6
+paper_seen,W4393007881,ĐẶC ĐIỂM SINH HỌC CỦA LOÀI NẤM CORDYCEPS TAKAOMONTANA PHÂN LẬP TẠI VƯỜN QUỐC GIA HOÀNG LIÊN VÀ PÙ MÁT,paper:4,paper:1
+paper_seen,W1863462686,Education for environment: A useful concept,paper:5,paper:6
+paper_seen,W4411989038,"KIỂM KÊ KHÍ NHÀ KÍNH TẠI CÔNG TY TNHH OPTRONTEC VINA, KHU CÔNG NGHIỆP BÁ THIỆN II, HUYỆN BÌNH XUYÊN, TỈNH VĨNH PHÚC",paper:1,paper:2
+paper_seen,W7214763665,Khung sàng lọc và xác định mức độ can thiệp cảnh quan đối với các đảo ven bờ Việt Nam,paper:5,paper:2
+paper_seen,W2948960602,ĐÁNH GIÁ SỰ BIẾN ĐỘNG CẤU TRÚC CẢNH QUAN KHÔNG GIAN XANH Ở THÀNH PHỐ HUẾ GIAI ĐOẠN 2001-2016,paper:1,paper:5
+paper_seen,W7215641187,PHỤ NỮ KHMER VÀ VIỆC GIỮ GÌN TIẾNG MẸ ĐẺ (KHẢO SÁT ĐỊA BÀN THÀNH PHỐ TRÀ VINH),paper:6,paper:5
+paper_seen,W4206159843,Nghiên cứu đánh giá một số ứng dụng công nghệ viễn thám hỗ trợ công tác quản lý tuyến biên giới – Thí điểm trên địa bàn tỉnh Lai Châu,paper:5,paper:1
+paper_seen,W4404513139,THỰC TRẠNG QUẢN LÝ ĐÀO TẠO Ở CÁC TRƯỜNG TRUNG CẤP PHẬT HỌC KHU VỰC ĐÔNG NAM BỘ,paper:1,paper:5
+paper_seen,W4388145987,Chưng cất tinh dầu rễ cỏ Hương bài (Vetiveria zizanioides L.) với sự hỗ trợ của enzyme,paper:2,paper:1
+paper_seen,W7167427189,Đặc điểm bước đầu đa hình rs13266634 gen SLC30A8 và mối liên quan với các chỉ số đường huyết ở bệnh nhân đái tháo đường,paper:1,paper:3
+paper_seen,W4411765400,Mối quan hệ phi tuyến tính giữa đầu tư cho nghiên cứu và phát triển với sản xuất năng lượng tái tạo: Bài học từ các quốc gia Trung Á,paper:2,paper:5
+paper_seen,W7167597983,PHÂN LẬP VÀ TUYỂN CHỌN VI KHUẨN CÓ KHẢ NĂNG OXY HÓA LƯU HUỲNH TỪ NƯỚC THẢI SINH HOẠT TẠI THÀNH PHỐ CẦN THƠ,paper:2,paper:1
+paper_seen,W4403362090,Đánh giá hiệu quả của việc sử dụng Azota.vn trong học tập môn xác suất thống kê của sinh viên Y khoa tại Trường Đại học Y Dược Thái Bình,paper:1,paper:3
+paper_seen,W4386850613,TÍNH HỢP LÝ CỦA BA ĐỊNH LUẬT NEWTON VỀ CHUYỂN ĐỘNG,paper:1,paper:2
+paper_seen,W7171840808,Một góc nhìn về báo chí Việt Nam qua hồi ký Bốn mươi năm “nói láo” của Vũ Bằng và Bốn mốt năm làm báo của Hồ Hữu Tường,paper:6,paper:5
+paper_seen,W4307808651,Tiếp cận chuyển đổi sinh thái - xã hội lý thuyết liên ngành cho phát triển bền vững Đồng bằng sông Cửu Long,paper:1,paper:5
+paper_seen,W7215422337,"Survey on physical and chemical composition of Lai Vung Citrus reticulata Blanco, Dong Thap",paper:3,paper:2
+paper_seen,W7234638279,"Thực trạng và một số giải pháp nâng cao hiệu quả thực hiện kết luận số 36-KL/TW ngày 23/6/2022 của Bộ chính trị về bảo đảm an ninh nguồn nước và an toàn đập, hồ chứa nước đến năm 2030, tầm nhìn đến năm 2045",paper:1,paper:5
+paper_seen,W3152723901,"Thực trạng sử dụng tri thức bản địa về các loài động thực vật trong chăm sóc sức khỏe của các tộc người thiểu số tại huyện Lạc Dương, tỉnh Lâm Đồng",paper:1,paper:3
+paper_seen,W4205509786,Khảo sát độ chính xác máy dò công trình ngầm hoạt động theo phương pháp cảm ứng điện từ,paper:1,paper:2
+paper_seen,W4401596502,XÂY DỰNG ỨNG DỤNG DẠY HỌC TRỰC TUYẾN (E-LEARNING) VỀ THÍ NGHIỆM MÁY ĐIỆN,paper:5,paper:1
+paper_seen,W7223110591,"ĐÁNH GIÁ CÔNG TÁC THU HỒI ĐẤT PHỤC VỤ PHÁT TRIỂN CÁC KHU, CỤM CÔNG NGHIỆP TRÊN ĐỊA BÀN CÁC PHƯỜNG PHÍA BẮC CỦA TỈNH NINH BÌNH",paper:4,paper:5
+paper_seen,W7217779738,NGHIÊN CỨU VỀ NHỮNG KHÓ KHĂN TRONG VIỆC HỌC TỪ VỰNG CỦA SINH VIÊN ĐẠI HỌC CHUYÊN NGÀNH NGÔN NGỮ ANH: NGHIÊN CỨU TÌNH HUỐNG TẠI MỘT TRƯỜNG ĐẠI HỌC Ở ĐỒNG BẰNG SÔNG CỬU LONG,paper:5,paper:6
+paper_seen,W4400129053,"ẢNH HƯỞNG CỦA PROTEIN LvCTL3 TÁI TỔ HỢP LÊN CHỈ TIÊU MIỄN DỊCH, TĂNG TRƯỞNG VÀ KHẢ NĂNG KHÁNG BỆNH AHPND TRÊN TÔM THẺ CHÂN TRẮNG (Litopenaeus vannamei) DO Vibrio parahaemolyticus",paper:3,paper:4
+paper_seen,W2914737454,Một thuật toán mới cho mô hình chuỗi thời gian mờ Heurictic trong dự báo chứng khoán.,paper:5,paper:1
+paper_seen,W7234688074,"PHÂN LẬP, TUYỂN CHỌN CHỦNG VI NẤM CÓ KHẢ NĂNG KÍ SINH GÂY CHẾT SÂU ĐẦU ĐEN (Opisina arenosella Walker) GÂY HẠI TRÊN CÂY DỪA TẠI TỈNH BẾN TRE",paper:4,paper:1
+paper_seen,W4380490036,Đánh giá tiềm năng trồng cây cọc rào Jatropha curcas L. tại Tỉnh Lâm Đồng cho sản xuất nhiên liệu sinh học,paper:4,paper:2
+paper_seen,W2803095852,KHÔNG GIAN VĂN HÓA PHẬT GIÁO HUẾ VÀ VẤN ĐỀ PHÁT TRIỂN DU LỊCH TÂM LINH,paper:5,paper:6
+paper_seen,W7217329984,Thực trạng hoạt động dạy học môn tiếng Anh ở các trường trung học phổ thông tỉnh An Giang theo tiếp cận năng lực,paper:6,paper:5
+paper_seen,W4283578545,Ứng dụng mô hình hóa để dự báo dịch COVID-19 tại Thành phố Hồ Chí Minh từ tháng 4 đến tháng 7/2021,paper:1,paper:3
+paper_seen,W4399901971,"BẢO TỒN VÀ PHÁT HUY GIÁ TRỊ VĂN HÓA DÂN TỘC DAO LÀNG NẶM ĐĂM, XÃ QUẢN BẠ, HUYỆN QUẢN BẠ, TỈNH HÀ GIANG TRONG PHÁT TRIỂN DU LỊCH",paper:5,paper:6
+paper_seen,W4412733824,CA LÂM SÀNG MẮC HỘI CHỨNG MELAS MANG BIẾN THỂ m.3243A>G,paper:1,paper:3
+paper_seen,W4401962016,HIỆU QUẢ CẢN TIA UVB CỦA MỘT SỐ CHẤT HỮU CƠ VÀ VÔ CƠ,paper:3,paper:2
+paper_seen,W2235221226,Về những đặc trưng cơ bản của tri thức,paper:6,paper:5
+paper_seen,W7213978894,ĐIỀU TRA DỊCH HẠI TRÊN CÁC LOÀI THUỘC CHI PANAX L. TẠI SA PA – LÀO CAI,paper:4,paper:1
+paper_seen,W7234676676,"FRACTAL GEOMETRY, APPLICATIONS, AND SOME REMAINING PROBLEMS",paper:1,paper:2
+paper_seen,W7220488625,NÂNG CAO GIÁ TRỊ GIA TĂNG HÀNG RAU QUẢ Ở VIỆT NAM,paper:4,paper:5
+paper_seen,W4403989240,HOẠT TÍNH SINH HỌC CỦA MỘT SỐ CHỦNG VI NẤM NỘI SINH PHÂN LẬP TỪ CÂY DƯỢC LIỆU HỌ THÔNG ĐẤT VIỆT NAM,paper:1,paper:2
+paper_seen,W4316924318,NGHIÊN CỨU ĐẶC ĐIỂM DỊCH TỄ HỌC CÁC VỤ NGỘ ĐỘC THỰC PHẨM TẠI NAM ĐỊNH GIAI ĐOẠN 2010 - 2019,paper:2,paper:3
+paper_seen,W4410877167,NGHIÊN CỨU MÀNG HYDROGEL CHỨA KEO ONG ĐỊNH HƯỚNG GIÚP LÀM LÀNH VẾT THƯƠNG TRÊN DA,paper:4,paper:1
+paper_seen,W4391446463,THẾ GIỚI NGHỆ THUẬT THƠ NGUYỄN ĐỨC SƠN,paper:5,paper:6
+paper_seen,W7220595002,VỀ DẠY HỌC CÔNG THỨC NHÂN MỘT TỔNG VỚI MỘT SỐ TRONG MÔN TOÁN Ở TIỂU HỌC,paper:5,paper:1
+paper_seen,W2613478896,"BẢO TỒN VÀ PHÁT TRIỂN NGUỒN LỢI NGAO DẦU (MERETRIX MERETRIX) TẠI BÃI BỒI VEN BIỂN GIAO THỦY, NAM ĐỊNH",paper:4,paper:1
+paper_seen,W4307434359,Một phương pháp ứng dụng mẫu nén và học máy để phát hiện Flycam trong môi trường có chồng lấn với tín hiệu WiFi,paper:1,paper:2
+paper_seen,W4409600525,"ĐỊNH HƯỚNG PHÁT TRIỂN KHU CÔNG NGHIỆP, CỤM CÔNG NGHIỆP XANH TRÊN ĐỊA BÀN TỈNH PHÚ THỌ",paper:2,paper:5
+paper_seen,W7234674313,DESIGN AND SIMULATION OF A DIFFRACTIVE OPTICAL ELEMENT–BASED SPECTRAL SPLITTING SYSTEM FOR EFFICIENT SEPARATION OF VISIBLE AND INFRARED SOLAR RADIATION,paper:1,paper:2
+paper_seen,W4416837857,THIẾT KẾ ÁP PHÍCH TRONG TIẾN TRÌNH CHUYỂN ĐỔI SỐ: TÁI CẤU TRÚC NGÔN NGỮ THỊ GIÁC VÀ CHỨC NĂNG TRUYỀN THÔNG,paper:1,paper:6
+paper_seen,W7234682756,"Phân lập, tuyển chọn chuẩn vi khuẩn Acetobacter có khả năng oxi hóa ethanol cao và thử nghiệm lên men giấm dứa",paper:1,paper:2
+paper_seen,W3116956912,HIỆU QUẢ CỦA PHƯƠNG PHÁP XẾP MÔ VÀ ĐỐT ÁO MÔ ĐẾN SINH TRƯỞNG VÀ NĂNG SUẤT NẤM RƠM (Volvariella volvacea) TRỒNG NGOÀI TRỜI,paper:3,paper:4
+paper_seen,W3157043951,"TÁC ĐỘNG CỦA VIỆC THU HỒI ĐẤT ĐỂ XÂY DỰNG NHÀ MÁY ĐIỆN MẶT TRỜI ĐẾN CHĂN THẢ GIA SÚC CỦA CỘNG ĐỒNG ĐỊA PHƯƠNG Ở XÃ CHƯ GU, HUYỆN KRÔNG PA, TỈNH GIA LAI",paper:5,paper:4
+paper_seen,W7124697232,HIỆN TRẠNG VÀ GIẢI PHÁP GIẢM THIỂU Ô NHIỄM MÔI TRƯỜNG KHÔNG KHÍ TẠI CÁC CƠ SỞ CHĂN NUÔI LỢN TRÊN ĐỊA BÀN TỈNH THÁI BÌNH,paper:2,paper:4
+paper_seen,W4412569383,"Nghiên cứu thực vật học, hàm lượng polyphenol và hoạt tính sinh học của các cao chiết hoa muồng hoàng yến (Cassia fistula L.)",paper:1,paper:3
+paper_seen,W3120153229,NGHIÊN CỨU QUY TRÌNH TÁCH CHIẾT POLYSACCARIDE TỔNG TỪ THÂN CÂY SÂM XUYÊN ĐÁ (MYXOPYRUM SMILACIFOLIUM WALL. BLUME) VÀ ĐÁNH GIÁ HOẠT TÍNH CHỐNG OXY HÓA,paper:2,paper:1
+paper_seen,W7172431894,QUY HOẠCH ĐÔ THỊ MIỀN NÚI THÍCH ỨNG BIẾN ĐỔI KHÍ HẬU CỰC ĐOAN TẠI VIỆT NAM VÀ TỈNH CAO BẰNG,paper:1,paper:5
+paper_seen,W7217923640,Một số chỉ tiêu sinh lí sinh sản của giống lợn cỏ địa phương miền núi tỉnh Thừa Thiên - Huế,paper:1,paper:4
+paper_seen,W7220336165,"CUỐN SÁCH “KIÊN QUYẾT, KIÊN TRÌ ĐẤU TRANH PHÒNG, CHỐNGTHAM NHŨNG, TIÊU CỰC, GÓP PHẦN XÂY DỰNG ĐẢNG VÀ NHÀ NƯỚCTA NGÀY CÀNG TRONG SẠCH, VỮNG MẠNH” VÀ SỰ ẢNH HƯỞNGĐỐI VỚI ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH HIỆN NAY",paper:5,news:2
+paper_seen,W7234673501,THỰC TRẠNG GIÁO DỤC HOÀ NHẬP TRẺ TỰ KỶ TẠI MỘT SỐ TRƯỜNG MẦM NON TRÊN ĐỊA BÀN THÀNH PHỐ HÀ NỘI,paper:3,paper:5
+paper_seen,W7212259598,"Đánh giá khả năng chắn của đứt gãy tại cấu tạo A, tầng Oligocene, khu vực Đông Bắc bể trầm tích Cửu Long",paper:1,paper:2
+paper_seen,W4404116243,THỜI GIAN VÀ HIỆN THỰC TRONG “NHẬT KÝ NGƯỜI XEM ĐỒNG HỒ” CỦA NGUYỄN QUANG THIỀU,paper:6,news:2
+paper_seen,W4285013728,KHẢO SÁT ĐỘ DÀY THÀNH NGỰC TRONG CHỌN LỰA PHƯƠNG PHÁP LẬP KẾ HOẠCH XẠ TRỊ UNG THƯ VÚ ĐÃ PHẪU THUẬT,paper:1,paper:3
+paper_seen,W3036536295,Phân mảnh phôi và các ảnh hưởng trên kết quả điều trị hỗ trợ sinh sản,paper:3,paper:1
+paper_seen,W4395046266,Ứng dụng phương pháp học tăng cường đa tác nhân giải bài toán lựa chọn phương tiện hỏa lực trong hệ thống tự động hóa chỉ huy-điều khiển,paper:2,paper:1
+paper_seen,W2791551116,MỘT SỐ THỦ PHÁP LIÊN VĂN BẢN TRONG TIỂU THUYẾT LỊCH SỬ CỦA NGUYỄN XUÂN KHÁNH,paper:5,paper:6
+paper_seen,W4283032592,ẢNH HƯỞNG CỦA LHRHa VÀ NHIỆT ĐỘ NƯỚC ĐẾN SINH SẢN CỦA CÁ TỲ BÀ BƯỚM HỔ (Sewellia lineolata),paper:1,paper:4
+paper_seen,W3214653726,TỔNG LUẬN MỘT SỐ QUAN ĐIỂM VỀ GỖ LỚN,paper:4,paper:5
+paper_seen,W4402053279,NHỮNG THÁCH THỨC VÀ CƠ HỘI TRONG PHÁT TRIỂN PHẦN MỀM TƯ VẤN DINH DƯỠNG CÁ THỂ HÓA TẠI VIỆT NAM,paper:3,paper:1
+paper_seen,W7234665915,MỘT SỐ HOẠT ĐỘNG BỒI DƯỠNG GIÁO VIÊN MỸ THUẬT ĐÁP ỨNG CHƯƠNG TRÌNH GIÁO DỤC PHỔ THÔNG MỚI,paper:6,paper:5
+paper_seen,W4308717738,"THỰC TRẠNG VÀ MỘT SỐ YẾU TỐ LIÊN QUAN ĐẾN KIẾN THỨC, THỰC HÀNH VỀ PHẢN ỨNG SAU TIÊM VẮC XIN COVID-19 CỦA PHỤ HUYNH TẠI TRƯỜNG TRUNG HỌC CƠ SỞ QUANG TRUNG THÀNH PHỐ VINH NĂM 2022",paper:5,paper:3
+paper_seen,W7215635728,Đại hội Đại biểu Hội Triết học Việt Nam lần thứ II (nhiệm kỳ 2026 – 2031),paper:6,paper:5
+paper_seen,W7165648006,Kiến trúc hồ dữ liệu: lưu trữ và phân tích dữ liệu lớn trong các tổ chức tài chính- ngân hàng,paper:5,paper:1
+paper_seen,W4382811752,"Nghiên cứu chiết xuất cao ớt từ quả ớt (CAPSICUM FRUTESCENS L.) trồng tại huyện Thanh Bình, tỉnh Đồng Tháp",paper:2,paper:1
+paper_seen,W7219981617,Developing an Information System to Manage Business Connections and Support Employment for Students at University of Phan Thiet,paper:1,paper:5
+paper_seen,W4379045075,Tối ưu hoá điều kiện ép dầu từ đầu và phụ phẩm phần bụng cá hồi bằng phương pháp ép kiểu vit với sự hỗ trợ của sóng vi ba,paper:1,paper:2
+paper_seen,W4413768682,Ứng dụng hệ thống học rộng trong đồng bộ hệ thống hỗn loạn Genesio,paper:1,paper:2
+paper_seen,W2253887515,SỰ HÌNH THÀNH VÀ PHÁT TRIỂN CỦA CHẾ ĐỘ NÔ LỆ DA ĐEN Ở MỸ,paper:6,paper:5
+paper_seen,W3213694969,TỔNG HỢP VẬT LIỆU SIÊU HẤP THỤ NƯỚC TỪ SỢI RƠM: ẢNH HƯỞNG CỦA CHẤT XÚC TÁC,paper:4,paper:2
+paper_seen,W4205480264,Nghiên cứu sự hài lòng khi tham gia hợp tác xã của nông hộ tại tỉnh Hậu Giang,paper:5,paper:4
+paper_seen,W4405794499,ĐÁNH GIÁ KHẢ NĂNG DỰ BÁO NHIỆT ĐỘ THẤP NHẤT VÀ CAO NHẤT TRUNG BÌNH HẠN ĐẾN 01 NĂM BẰNG PHƯƠNG PHÁP THỐNG KÊ SAU MÔ HÌNH,paper:1,paper:2
+paper_seen,W4382811799,Nghiên cứu định lượng trans-resveratrol trong nho và một số sản phẩm từ nho bằng HPLC-PDA,paper:3,paper:1
+paper_seen,W3164856507,Nguyễn Ái Quốc – Hồ Chí Minh và văn học Pháp,paper:5,paper:6
+paper_seen,W7225364017,Lập cơ sở dữ liệu rừng trồng bảo tồn và cảnh quan tại Trường Đại học Tây Nguyên,paper:4,paper:1
+paper_seen,W7203967096,Xuất khẩu thủy sản Việt Nam sang Nhật Bản trong bối cảnh gia tăng các hàng rào kỹ thuật và môi trường,paper:4,paper:5
+paper_seen,W3118869017,Thực trạng nhiễm ấu trùng sán lá nhỏ trên cá nước ngọt tại một số điểm nghiên cứu của tỉnh Bình Định và Bắc Giang,paper:3,paper:4
+paper_seen,W4392145850,Nghiên cứu biến tính và đánh giá hiệu quả xử lý chất độc yperit của vải than hoạt tính Busofit,paper:1,paper:2
+paper_seen,W4400663006,Mô hình khám phá ý kiến khách hàng về ứng dụng IoT tại các cửa hàng bán lẻ dựa trên phương pháp phân tích quan điểm và máy học kết hợp,paper:1,paper:5
+paper_seen,W4386057584,Một số yếu tố liên quan đến stress ở nhân viên y tế tại Bệnh viện Đại học Y Hà Nội và Bệnh viện Đại học Y Thái Bình,paper:3,paper:5
+paper_seen,W4387455677,Sự hài lòng của sinh viên điều dưỡng về chương trình đào tạo tại Trường Đại học Y khoa Phạm Ngọc Thạch,paper:3,paper:5
+paper_seen,W4408094052,Vai trò của xu hướng mua sắm điều tiết các nhân tố thúc đẩy và cản trở lên hành vi mua lại thực phẩm hữu cơ,paper:1,paper:5
+paper_seen,W4375867332,Một số yếu tố ảnh hưởng đến sự hài lòng của người học là điều dưỡng đối với hoạt động đào tạo của Bệnh viện Phụ sản Hà Nội,paper:5,paper:3
+paper_seen,W4392259364,Đánh giá hiệu quả của vaccine bất hoạt phòng bệnh mù mắt do liên cầu khuẩn gây ra ở cá bớp nuôi tại Khánh Hòa,paper:3,paper:4
+paper_seen,W7117114772,Kết quả nuôi cấy và kháng nấm đồ ở những phụ nữ viêm âm đạo do nấm đến khám tại Bệnh viện Phụ sản Trung ương,paper:3,paper:1
+paper_seen,W7125826868,Đánh giá tác dụng giảm đau của viên nang An Dạ trên thực nghiệm,paper:3,paper:1
+paper_seen,W4416233282,Phát triển hệ thống giám sát đèn giao thông bằng trí tuệ nhân tạo,paper:1,paper:2
+paper_seen,W7123532856,"Tối ưu hóa hiệu quả kinh tế công tác bảo trì công trình ven biển: Đề xuất mô hình tích hợp LCC, CBA và công nghệ số trong bối cảnh biến đổi khí hậu",paper:2,paper:1
+paper_seen,W7217634967,Mô hình Michi-no-Eki tại Nhật Bản và hàm ý quản trị cho phát triển hệ thống phân phối sản phẩm One Village One Product tại Việt Nam,paper:4,paper:5
+paper_seen,W7214738708,CÁC MỤC TỪ VỀ LỄ HỘITRONG MỘT SỐ CÔNG TRÌNH BÁCH KHOAỞ VIỆT NAM,paper:6,paper:5
+paper_seen,W4213355267,Chiến lược kiến trúc đối với biến đổi khí hậu tại nhà ở nông thôn Vĩnh Long,paper:6,paper:4
+paper_seen,W3120220547,Xây dựng và thẩm định phương pháp xác định đồng thời 6-benzylaminopurine và forchlorfenuron trong giá đỗ bằng kỹ thuật sắc ký lỏng khối phổ hai lần,paper:2,paper:1
+paper_seen,W7222735344,TÀI NGUYÊN ĐẤT VÀ CÂY TRỒNG HÀNG NĂM TRÊN VÙNG ĐẤT VEN BIỂN TỈNH THANH HÓA,paper:5,paper:4
+paper_seen,W4312771979,"NUÔI VỖ CÁ LEO – Wallago attu (BLOCH & SCHNEIDER, 1801) BẰNG CÁC LOẠI THỨC ĂN KHÁC NHAU",paper:4,paper:1
+paper_seen,W4391527193,RỐI LOẠN LO ÂU Ở SINH VIÊN Y HỌC DỰ PHÒNG TRƯỜNG ĐẠI HỌC Y HÀ NỘI NĂM 2023 VÀ MỘT SỐ YẾU TỐ LIÊN QUAN,paper:3,paper:5
+paper_seen,W7220636982,MỘT SỐ ĐẶC ĐIỂM LÂM HỌC CỦA LOÀI VÙ HƯƠNG (Cinnamomum balansae Lecomte) TẠI VƯỜN QUỐC GIA BẾN EN,paper:4,paper:1
+paper_seen,W3118059134,"XÁC ĐỊNH MÃ VẠCH DNA, THÀNH PHẦN HÓA HỌC VÀ KHẢ NĂNG KHÁNG KHUẨN TỪ CAO CHIẾT ETHANOL CỦA PHÂN LOÀI JASMINUM ANNAMENSE SUBSP. ANNAMENSE (HỌ OLEACEAE)",paper:2,paper:1
+paper_seen,W4416758813,25. ỨNG DỤNG PHƯƠNG PHÁP SẮC KÝ LỎNG KHỐI PHỔ (LC-MS/MS) ĐỂ PHÂN TÍCH HÀM LƯỢNG BISPHENOL A TRONG NƯỚC TIỂU,paper:3,paper:1
+paper_seen,W7215559844,ĐÁNH GIÁ THỰC TRẠNG NĂNG LỰC KHÉO LÉO CỦA NAM HỌC SINH ĐỘI TUYỂN BÓNG ĐÁ TRƯỜNG TRUNG HỌC PHỔ THÔNG PHAN HUY CHÚ - THẠCH THẤT - HÀ NỘI,paper:3,paper:5
+paper_seen,W7140214732,Đánh giá chất lượng tinh dịch và hiệu quả thụ tinh nhân tạo ở vịt Hòa Lan (Anas platyrhynchos domesticus),paper:4,paper:3
+paper_seen,W4415944609,57. ĐÁNH GIÁ BIỂU HIỆN TÍN HIỆU IL-6 VÀ SIL-6R TRÊN MỘT SỐ DÒNG TẾ BÀO UNG THƯ BIỂU MÔ ĐƯỜNG MẬT LIÊN QUAN ĐẾN CƠ CHẾ KHÁNG GEMCITABINE IN VITRO,paper:3,paper:1
+paper_seen,W7164155310,"PHÂN LẬP, TUYỂN CHỌN VI KHUẨN TÍA QUANG HỢP CÓ KHẢ NĂNG XỬ LÝ SULFIDE VÀ CHẤT HỮU CƠ",paper:2,paper:1
+paper_seen,W4315696742,ỨNG DỤNG NANO VÀNG TRONG HỖ TRỢ CHẨN ĐOÁN VÀ ĐIỀU TRỊ UNG THƯ,paper:2,paper:3
+paper_seen,W4405714761,Báo cáo hai trường hợp phenylketon niệu phát hiện muộn với chẩn đoán rối loạn phổ tự kỷ ở giai đoạn trẻ nhỏ,paper:1,paper:3
+paper_seen,W7172472723,Cải cách thủ tục hành chính trong lĩnh vực đầu tư xây dựng - Giải pháp phục hồi nền kinh tế,paper:5,news:3
+paper_seen,W7160429759,Nghiên cứu về ý định tái chế rác thải điện tử của người tiêu dùng: vai trò điều tiết của nhận thức về tái chế phi chính thức,paper:2,paper:5
+paper_seen,W7126275707,"Đánh giá sự cải thiện điểm trầm cảm, lo âu, căng thẳng (DASS - 21) sau truyền tế bào gốc trung mô tự thân từ mô mỡ ở phụ nữ mắc rối loạn chức năng tình dục",paper:1,paper:3
+paper_seen,W4409536454,Phân lập vi khuẩn có khả năng gây độc trên ruồi giấm Drosophila melanogaster,paper:4,paper:1
+paper_seen,W4400137843,AN ANALYSIS OF THE PRESIDENTIAL LIVE DEBATES BETWEEN DONALD TRUMP AND JOE BIDEN: A CASE STUDY OF GRICE’S COOPERATIVE PRINCIPLE,paper:6,paper:5
+paper_seen,W4406126304,Khảo sát các yếu tố ảnh hưởng đến quá trình chế biến bánh phồng bổ sung rong nho (Caulerpa lentillifera) và bột đậu xanh (Vigna radiata),paper:3,paper:2
+paper_seen,W7167593794,"ẢNH HƯỞNG CỦA LIỀU LƯỢNG PHÂN BÓN N-P-K ĐẾN SINH TRƯỞNG, PHÁT TRIỂN, NĂNG SUẤT VÀ HIỆU QUẢ KINH TẾ GIỐNG LÚA VIỆT THÀNH 213 TẠI TỈNH THANH HÓA",paper:1,paper:4
+paper_seen,W7220354857,KHẢO SÁT PHỔ HẤP THỤCỦA CHẤM LƢỢNG TỬ PHỎNG CẦU DẠNG DẸT,paper:1,paper:2
+paper_seen,W4392412298,Mối liên quan giữa tuổi năm sinh và tuổi xương đốt sống cổ ở trẻ em từ 6 đến 8 tuổi,paper:6,paper:3
+paper_seen,W3197462813,"Thực trạng tiêm vắc xin viêm gan B liều sơ sinh tại Việt Nam, giai đoạn 2010 – 2019",paper:5,paper:3
+paper_seen,W7215375520,Development and experimental implementation of software supporting quantitative exam quality assessment at Quang Ninh University of Industry,paper:1,paper:5
+paper_seen,W7215192286,Đồ án tốt nghiệp - phương tiện xây dựng thương hiệu cá nhân cho sinh viên ngành thiết kế nội thất: Graduation project - a tool for building a personal brand for interior design students,paper:5,paper:6
+paper_seen,W7212402768,So sánh mô hình hồi quy CORVI với các thuật toán học máy và học sâu trong ước tính sinh khối rừng ngập mặn trên mặt đất từ dữ liệu Sentinel-1 và Sentinel-2 tại miền Bắc Việt Nam,paper:4,paper:1
+paper_seen,W7220339523,"THỰC TRẠNG GIAO ĐẤT LÂM NGHIỆP CHO CỘNG ĐỒNG MIỀN NÚIHUYỆN MINH HÓA, TỈNH QUẢNG BÌNH",paper:4,paper:1
+paper_seen,W4406415967,Các yếu tố ảnh hưởng đến dự định ứng dụng công nghệ cao trong sản xuất nông nghiệp của thanh niên Việt Nam,paper:4,paper:5
+paper_seen,W7218031788,6. QUẢN LÝ GIÁO DỤC LỐI SỐNG VĂN HÓA CHO HỌC VIÊN TRONG BỐI CẢNH CHUYỂN ĐỔI SỐ Ở CÁC NHÀ TRƯỜNG QUÂN ĐỘI,paper:1,paper:5
+paper_seen,W7216681693,Nghiên cứu khả năng thay thế đạm hóa học của hai chủng vi khuẩn Burkholderia vietnamiensis KG1 và Burkholderia vietnamiensis CT1 trên giống lúa cao sản OM2517,paper:4,paper:1
+paper_seen,W4413435147,Lời chủ chăn: Shepherd’s Letter,paper:6,news:2
+paper_seen,W4391238867,"Sự hỗ trợ xã hội và mức độ trầm cảm, lo âu, stress ở bệnh nhân ung thư điều trị tại Khoa Ung bướu, Bệnh viện Trường Đại học Y - Dược Huế năm 2022",paper:3,paper:5
+paper_seen,W7135411052,XÂY DỰNG QUY TRÌNH ĐỊNH LƯỢNG FORMALDEHYD TRONG ĐẬU PHỤ BẰNG PHƯƠNG PHÁP UV-VIS,paper:2,paper:3
+paper_seen,W4417028033,Ứng dụng AI dự báo khoảng mở vỉa trong điều kiện dữ liệu địa vật lý giếng khoan hạn chế tại mỏ Tê Giác Trắng,paper:1,paper:2
+paper_seen,W7215303699,Quan điểm của V.I. Lênin trong tác phẩm Bệnh ấu trĩ “tả khuynh” trong phong trào cộng sản và bài học kinh nghiệm xây dựng đảng ở Việt Nam,paper:6,paper:5
+paper_seen,W7220500209,THỰC TRẠNG VÀ MỘT SỐ GIẢI PHÁP PHÁT TRIỂN THỊ TRƯỜNG LÂM SẢN VIỆT NAM TRONG GIAI ĐOẠN HIỆN NAY,paper:4,paper:5
+paper_seen,W7216857523,Một số biện pháp đảm bảo an toàn - phòng chống tai nạn thương tích cho trẻ tại các cơ sở giáo dục mầm non,paper:3,paper:5
+paper_seen,W7220642297,ĐÁNH GIÁ HIỆU QUẢ GÂY CHẾT TẾ BÀO HEP2 THEO CHƯƠNG TRÌNH GIAI ĐOẠN SỚM IN VITRO CỦA VIRUS VACCIN SỞI VÀ NIMOTUZUMAB,paper:1,paper:3
+paper_seen,W3146737667,Diễn ngôn giới thứ hai thể hiện qua một số truyện ngắn tiêu biểu của nhà văn Y Ban,paper:5,paper:6
+paper_seen,W4205184296,NGHIÊN CỨU MỘT SỐ HOẠT TÍNH SINH HỌC CỦA CAO CHIẾT ETHANOL TỪ LÁ VÀ QUẢ CÂY ĐỦNG ĐỈNH (Caryota mitis L.). ĐÁNH GIÁ KHẢ NĂNG ĐIỀU HÒA GLUCOSE THÔNG QUA HOẠT TÍNH ỨC CHẾ ENZYME a-GLUCOSIDASE,paper:3,paper:1
+paper_seen,W7222465906,"ĐA DẠNG CÔN TRÙNG CÁNH VẨY (Lepidoptera) TẠI KHU BẢO TỒN THIÊN NHIÊN PÙ HUỐNG, TỈNH NGHỆ AN",paper:4,paper:1
+paper_seen,W7164200278,THIẾT KẾ VÀ ĐÁNH GIÁ HỆ THỐNG THỦY CANH MÀNG DINH DƯỠNG TÍCH HỢP AIOT NHẰM KIỂM SOÁT CHẤT LƯỢNG RAU MÁ,paper:4,paper:1
+paper_seen,W7117703781,Mức độ biểu hiện của sinh ngà bất toàn trên bệnh nhân tạo xương bất toàn,paper:1,paper:3
+paper_seen,W7225362785,Tác động của vốn tín dụng ngân hàng đến thu nhập của nông hộ trên địa bàn tỉnh Đắk Lắk - Trường hợp nghiên cứu tại huyện Cư M’gar,paper:5,paper:4
+paper_seen,W7215158191,Ý nghĩa tư tưởng triết học chính trị của Tuân Tử với việc xây dựng con người theo quan điểm Đại hội XIV Đảng Cộng sản Việt Nam,paper:6,paper:5
+paper_seen,W4405858498,"Thực trạng quản lý hoạt động bồi dưỡng giáo viên các trường tiểu học quận Ninh Kiều, thành phố Cần Thơ",paper:5,paper:1
+paper_seen,W4306944183,"NGHIÊN CỨU TỐI ƯU HÓA QUY TRÌNH CHIẾT XUẤT CAO LỎNG TỪ CÂY CHÙM NGÂY, CHÓ ĐẺ RĂNG CƯA, CÀ GAI LEO",paper:2,paper:1
+paper_seen,W7220252935,"NGHIÊN CỨU MỘT SỐ ĐẶC ĐIỂM HÌNH THÁI, TẬP TÍNH, SINH TRƯỞNG CỦA DÚI MÓC LỚN (Rhizomys pruinosus Blyth, 1851) TRONG ĐIỀU KIỆN NUÔI NHỐT TẠI TỈNH BÌNH ĐỊNH",paper:4,paper:1
+paper_seen,W7234646334,Khảo sát xử lý nước ngầm bằng công nghệ Plasma lạnh,paper:1,paper:2
+paper_seen,W4415283542,"KIỂM KÊ KHÍ NHÀ KÍNH VÀ ĐỀ XUẤT GIẢI PHÁP GIẢM PHÁT THẢI TẠI CÔNG TY TNHH DIABELL VINA - KHU CÔNG NGHIỆP VÂN TRUNG, TỈNH BẮC GIANG",paper:1,paper:2
+paper_seen,W4417314692,Đặc điểm tự nhiên nơi có Kiền kiền phú quốc (Hopea pierrei Hance.) phân bố tại Việt Nam,paper:1,paper:4
+paper_seen,W7162492813,Potential of the use of Glubam structrure in construction in Vietnam,paper:1,paper:2
+paper_seen,W4407440749,XÁC ĐỊNH CÁC YẾU TỐ BỊ ẢNH HƯỞNG DO MỞ RỘNG KHÔNG GIAN ĐÔ THỊ THÀNH PHỐ HUẾ,paper:5,paper:2
+paper_seen,W7234671862,Ứng dụng mô hình FLOW3D đánh giá khả năng giảm sóng tràn của kết cấu kè dạng bậc,paper:1,paper:2
+paper_seen,W7218271738,Cơ hội và thách thức đối với các trường đại học hiện nay trong đào tạo BIM,paper:2,paper:5
+paper_seen,W4404592419,Từ ngữ chêm xen tiếng Anh trong giao tiếp văn phòng ở Ngân hàng Á Châu tại Thành phố Hồ Chí Minh,paper:6,paper:5
+paper_seen,W4412879013,Nâng cao sự tham gia của học sinh trong chủ đề “Phản ứng hoá học”: một nghiên cứu với truyện tranh khoa học,paper:6,paper:5
+paper_seen,W7202183788,MÔ HÌNH TOD TRONG PHÁT TRIỂN ĐÔ THỊ TẠI THỦ ĐÔ HÀ NỘI,paper:5,paper:2
+paper_seen,W4313425871,"Kiểm toán chất thải chăn nuôi heo trang trại ở huyện Lộc Ninh, tỉnh Bình Phước",paper:4,paper:1
+paper_seen,W4382984185,"TY LỆ HUYẾT THANH DƯƠNG TÍNH VỚI Toxocara canis Ở NGƯỜI DÂN TẠI XÃ EA PHÊ, HUYỆN KRÔNG PẮK, TỈNH ĐẮK LẮK",paper:3,paper:4
+paper_seen,W4307807304,Xây dựng mô hình chuyển đổi số ứng dụng công nghệ của công nghiệp 4.0 trong nuôi cá tra công nghiệp,paper:2,paper:5
+paper_seen,W7125801337,ẢNH HƯỞNG CỦA NĂM NHÓM TÍNH CÁCH ĐẾN KẾT QUẢ THI KỸ NĂNG Y KHOA: NGHIÊN CỨU TRÊN SINH VIÊN BÁC SĨ Y KHOA TẠI TRƯỜNG ĐẠI HỌC Y HÀ NỘI,paper:5,paper:3
+paper_seen,W2207388973,Nghiên cứu chế tạo vật liệu Nano chitosan làm chất hấp phụ protein ứng dụng trong dẫn truyền thuốc,paper:3,paper:2
+paper_seen,W7165764290,"Nghiên cứu đề xuất tổ hợp phương pháp đo vẽ lập bản đồ địa chất-khoáng sản và kết hợp nghiên cứu ĐCTV-ĐCCT, tỷ lệ 1:50.000 vùng đồng bằng châu thổ Việt Nam",paper:1,paper:2
+paper_seen,W4396896424,Các nhân tố ảnh hưởng đến ý định thực hành công nghệ thông tin xanh: bằng chứng thực nghiệm từ sinh viên Trường Đại học Cần Thơ,paper:2,paper:5
+paper_seen,W2946279841,KHÓ KHĂN HỌC ĐƯỜNG CỦA HỌC SINH ĐẦU TIỂU HỌC CÓ RỐI LOẠN TĂNG ĐỘNG GIẢM CHÚ Ý,paper:3,paper:5
+paper_seen,W4412191932,Đặc điểm kiểu gen và kiểu hình kháng kháng sinh của Escherichia coli phân lập từ thịt heo bán tại một số chợ truyền thống trên địa bàn thành phố Huế,paper:3,paper:2
+paper_seen,W7167843419,NGHIÊN CỨU MỘT SỐ YẾU TỐ CÔNG NGHỆ ẢNH HƯỞNG ĐẾN QUÁ TRÌNH TÁCH CHIẾT NƯỚC CHUỐI TRONG TỪ CHUỐI TIÊU HỒNG,paper:2,paper:1
+paper_seen,W4415501436,NÂNG CAO CÔNG TÁC BẢO MẬT THÔNG TIN CỦA KHÁCH HÀNG CỦA DỊCH VỤ NGÂN HÀNG SỐ TẠI THỊ TRƯỜNG VIỆT NAM,paper:1,paper:5
+paper_seen,W4396215694,Đánh giá hiệu quả chuyển gen trên tế bào u thần kinh đệm người của hệ vi bọt đa chức năng,paper:2,paper:1
+paper_seen,W7234675516,"Có một thương hiệu ""Xà phòng thơm Cô Ba"" trong lịch sử",paper:5,paper:6
+paper_seen,W4312213325,"Bảo vệ môi trường trong hoạt động tìm kiếm, thăm dò, khai thác dầu khí ngoài khơi Việt Nam",paper:2,paper:1
+paper_seen,W7155381163,"Thay đổi kiến thức, thái độ của cha mẹ có con dưới 5 tuổi bị tự kỷ đến khám tại Bệnh viện Sản Nhi Vĩnh Phúc",paper:5,paper:3
+paper_seen,W7215261881,Ứng dụng công nghệ số trong giám sát và ứng phó biến đổi khí hậu tại các đô thị Việt Nam: Application of digital technologies in monitoring and responding to climate change in urban areas of Vietnam,paper:5,paper:2
+paper_seen,W7204587986,"Thực trạng và một số giải pháp sử dụng hiệu quả đất nông nghiệp huyện Thủy Nguyên, thành phố Hải Phòng",paper:1,paper:4
+paper_seen,W4205184283,Ứng dụng phương pháp Hanzen trong xây dựng lưới khống chế đo vẽ về bản đồ địa giới hành chính,paper:2,paper:1
+paper_seen,W4229070075,"NGHIÊN CỨU KHẢ NĂNG ỨC CHẾ CỦA CHITOSAN VỚI CALCIUM GLUCONATE, POLYVINYL ALCOHOL ĐẾN NẤM MỐC GÂY HẠI PHÂN LẬP TỪ TRÁI DÂU TÂY THUỶ CANH",paper:1,paper:2
+paper_seen,W4417443301,VẮC XIN THƯƠNG HÀN Vi CỘNG HỢP TYViVAC-TT: XU HƯỚNG NGHIÊN CỨU VÀ TRIỂN KHAI TẠI VIỆT NAM,paper:1,paper:3
+paper_seen,W4413778597,"Phân tích hàm lượng tổng kim loại Pb và Cd có trong cải bẹ xanh - Brassica Juncea (L.) tại một số chợ truyền thống trên địa bàn thành phố Biên Hòa, tỉnh Đồng Nai",paper:1,paper:2
+paper_seen,W4285138593,TÁC ĐỘNG CỦA CỘNG ĐỒNG ĐỊA PHƯƠNG VÙNG ĐỆM ĐẾN TÀI NGUYÊN RỪNG TẠI VƯỜN QUỐC GIA PHONG NHA – KẺ BÀNG,paper:1,paper:4
+paper_seen,W3119455154,Xây dựng phương pháp định lượng nhanh vi khuẩn Bifidobacterium bifidum trong men vi sinh và sửa bột bằng kỹ thuật Real-Time PCR,paper:2,paper:3
+paper_seen,W4395047543,Nghiên cứu xây dựng thành phần đơn và đánh giá quá trình chuyển hóa 2-chloroethyl phenylsulfide của chất tiêu độc xanh trên cơ sở vonfram,paper:1,paper:2
+paper_seen,W7167419853,Phân tích các yếu ảnh hưởng đến chuyển đổi số trong doanh nghiệp ligictich tại Hà Nội: Tiếp cận theo khung TOE mở rộng,paper:2,paper:5
+paper_seen,W7216919829,Biên dịch học liệu tại HUFLIT: Giảng dạy dịch cấu trúc trong thời đại 4.0,paper:6,paper:5
+paper_seen,W4410185076,Nghiên cứu tạo và đánh giá biofilm của Staphylococus aureus trên một số bề mặt vật liệu,paper:1,paper:2
+paper_seen,W7215221921,Những chỉ dẫn của V.I. Lênin về xây dựng nền dân chủ xã hội chủ nghĩa và sự vận dụng của Đảng ta hiện nay,paper:6,paper:5
+paper_seen,W7220103269,Khảo sát vị trí việc làm của dược sĩ đại học tốt nghiệp Trường Đại học Y khoa Vinh năm 2023: Survey of job position for pharmacist graduating from Vinh Medical University in 2023,paper:3,paper:5
+paper_seen,W4283206059,ẢNH HƯỞNG CỦA MỘT SỐ YẾU TỐ CÔNG NGHỆ ĐẾN QÚA TRÌNH TRÍCH LY DẦU HẠT XOÀI,paper:1,paper:2
+paper_seen,W7220612500,Thúc đẩy hoạt động tái chế: Cân nhắc và gợi ý chính sách,paper:2,paper:5
+paper_seen,W4399983206,Xây dựng và điều khiển mô hình mực chất lỏng,paper:5,paper:2
+paper_seen,W4414660811,CẢI TIẾN CHƯƠNG TRÌNH ĐÀO TẠO NGÀNH CÔNG NGHỆ THÔNG TIN CỦA TRƯỜNG ĐẠI HỌC THÀNH ĐÔ ĐÁP ỨNG YÊU CẦU KIỂM ĐỊNH CHẤT LƯỢNG GIÁO DỤC,paper:1,paper:5
+paper_seen,W7217166825,Nghiên cứu đặc tính cơ bản của nước thải từ các công đoạn sản xuất của một số loại hình làng nghề chế biến nông sản,paper:2,paper:1
+paper_seen,W4381953772,GIÁ TRỊ BÌNH THƯỜNG CỦA THANG ĐIỂM DIGIT SPAN TRONG ĐÁNH GIÁ NHẬN THỨC TRÊN NGƯỜI VIỆT NAM,paper:5,paper:3
+paper_seen,W7220499290,"NGHIÊN CỨU MỘT SỐ ĐẶC ĐIỂM HÌNH THÁI HÀI CỐT LIỆT SĨ TẠI LÔ E, NGHĨA TRANG LIỆT SĨ TỈNH ĐẮK-LẮK",paper:6,paper:3
+paper_seen,W4393379809,"ĐÁNH GIÁ TÁC DỤNG ỨC CHẾ VI KHUẨN VÀ KHẢO SÁT HÀM LƯỢNG POLYPPHENOL, HOẠT TÍNH CHỐNG OXY HÓA CÁC DỊCH CHIẾT TỪ DƯỢC LIỆU CÚC TẦN (PLUCHEA INDICA)",paper:2,paper:1
+paper_seen,W4412640763,"ĐẶC ĐIỂM GEN MÃ HÓA KHÁNG NGUYÊN NadA, NHBA CÁC CHỦNG Neisseria meningitidis NHÓM HUYẾT THANH B PHÂN LẬP Ở VIỆT NAM GIAI ĐOẠN 2014 - 2024",paper:1,paper:3
+paper_seen,W2276102532,Nghiên cứu kéo dài thời gian bảo quản sản phẩm mít chế biên tươi,paper:1,paper:2
+paper_seen,W4404117425,Bàn về “cập nhật” trong cách mạng công nghệ 4.0,paper:6,paper:1
+paper_seen,W4385663805,Dấu ấn văn hóa Chămpa ở Hà Nam (dưới góc nhìn địa văn hóa - lịch sử),paper:5,paper:6
+paper_seen,W4413250287,Thực trạng giảm sức nghe của người lao động tiếp xúc với tiếng ồn công ty xi măng tại Nghệ An năm 2023 và một số yếu tố liên quan,paper:1,paper:3
+paper_seen,W2268151430,Thế giới do Mỹ tạo ra,paper:5,paper:6
+paper_seen,W7217065299,Thị trường nông sản nội địa sau khi gia nhập WTO,paper:5,paper:4
+paper_seen,W3117649830,XÂY DỰNG SỐ HÓA HỆ THỐNG QUẢN LÝ THIẾT BỊ TRONG TRƯỜNG ĐẠI HỌC CÔNG NGHIỆP THÀNH PHỐ HỒ CHÍ MINH,paper:1,paper:5
+paper_seen,W7215141134,Xây dựng và hoàn thiện quy trình nghiệp vụ công tác văn thư đáp ứng yêu cầu chuyển đổi số,paper:6,paper:5
+paper_seen,W4408059911,"HOÀN THIỆN CÔNG NGHỆ SẢN XUẤT, ĐÁNH GIÁ HOẠT TÍNH SINH HỌC CỦA SẢN PHẨM NANO ĐÔNG TRÙNG HẠ THẢO TAM ĐẢO",paper:3,paper:2
+paper_seen,W3216612275,"ỨNG DỤNG GIS VÀ VIỄN THÁM ĐÁNH GIÁ BIẾN ĐỘNG DIỆN TÍCH CÂY CAO SU DO ẢNH HƯỞNG CỦA BÃO SỐ 10 NĂM 2013 TẠI HUYỆN BỐ TRẠCH, TỈNH QUẢNG BÌNH GIAI ĐOẠN 2013-2019",paper:5,paper:1
+paper_seen,W7215226827,Lưu trữ điện tử trong bối cảnh chuyển đổi số ở Trung Quốc và kinh nghiệm đối với Việt Nam,paper:6,paper:5
+paper_seen,W7161786117,Method for inspecting the dimensions and geometry of steel formwork using 3D laser scanning technology,paper:1,paper:2
+paper_seen,W4414523276,"52. ĐẶC ĐIỂM LÂM SÀNG, CẬN LÂM SÀNG VÀ KẾT QUẢ ĐIỀU TRỊ VIÊM MÀNG NÃO, NÃO THẤT SAU PHẪU THUẬT SỌ NÃO TẠI KHOA HỒI SỨC NGOẠI BỆNH VIỆN BẠCH MAI",paper:1,paper:3
+paper_seen,W4387160034,Định hướng khai thác múa dân gian Khmer Nam Bộ thành sản phẩm du lịch tại thành phố Cần Thơ,paper:6,paper:5
+paper_seen,W2799474383,"XÂY DỰNG QUY TRÌNH XÁC ĐỊNH β2-AGONIST TRONG THỊT, GAN, THẬN HEO BẰNG PHƯƠNG PHÁP QUECHERS KẾT HỢP VỚI UPLC-MS/MS",paper:4,paper:2
+paper_seen,W2767485667,NHU CẦU TUYỂN DỤNG NHÂN LỰC TIẾNG HÀN - TÌM HIỂU TỪ GÓC ĐỘ CỦA SINH VIÊN TỐT NGHIỆP,paper:5,paper:6
+paper_seen,W7216892739,Phân loại khả năng sử dụng cho các loại hình sử dụng đất chính trên cơ sở nghiên cứu xói mòn tiềm năng lưu vực sông Âm,paper:4,paper:1
+paper_seen,W7220618149,Yếu tố ảnh hưởng chất lượng dạy và học trực tuyến: Góc nhìn của sinh viên ngôn ngữ Anh,paper:5,paper:6
+paper_seen,W4281732220,TÍNH CHẤT LÝ-HÓA CỦA TINH BỘT ĐẬU XANH TÁCH BẰNG PHƯƠNG PHÁP SỬ DỤNG CÁC CHẤT HỖ TRỢ KHÁC NHAU,paper:3,paper:2
+paper_seen,W4410063520,TIẾP CẬN CÁC PHƯƠNG PHÁP PHÂN LỚP DỮ LIỆU TRONG DỰ BÁO CHẤT LƯỢNG NƯỚC,paper:2,paper:1
+paper_seen,W4388509430,Đa dạng loài và đặc điểm phân bố của giun đất (Annelida: Oligochaeta) ở vùng Đông Nam Bộ - Việt Nam,paper:1,paper:4
+paper_seen,W3215972723,So sánh ý niệm về không gian trong tiếng Việt và tiếng Đức qua ví dụ “trên - dưới”,paper:5,paper:6
+paper_seen,W4288742270,"NIỀM TIN TÂM LINH VÀ BÀI HỌC ỨNG XỬ TRONG THEN CỦA NGƯỜI NÙNG Ở ĐỒNG HỶ, THÁI NGUYÊN",paper:5,paper:6
+paper_seen,W7223942376,Khơi thông dòng chảy nghệ thuật dân tộc trên báo chí số,paper:5,paper:6
+paper_seen,W7224842237,"Quan điểm về khả năng tích hợp gia sử sức khỏe vào tư vấn tiền hôn nhân của nhân viên y tế tại Trung tâm Y tế quận Tân Phú, Thành phố Hồ Chí Minh",paper:3,paper:5
+paper_seen,W2245341152,Xây dựng phần mềm tính đường đẳng liều của nguồn bức xạ Gamma dạng hình học mặt trụ,paper:2,paper:1
+paper_seen,W4390652992,"TÁC ĐỘNG CỦA CAO CHIẾT THẦU DẦU (Ricinus communis L.) ĐẾN SỰ SỐNG, TĂNG TRƯỞNG CỦA TÔM THẺ CHÂN TRẮNG (Litopenaus vannamei)",paper:3,paper:4
+paper_seen,W4281251450,"SỰ KHÁC BIỆT VỀ KIẾN THỨC, THỰC HÀNH TRONG CÁCH RỬA TAY VÀ ĐEO KHẨU TRANG GIỮA NAM VÀ NỮ TẠI BỆNH VIỆN THỐNG NHẤT TRONG ĐẠI DỊCH COVID-19",paper:5,paper:3
+paper_seen,W4375865241,BÌNH LUẬN ÁN LỆ SỐ 14/2017/AL VỀ CÔNG NHẬN ĐIỀU KIỆN CỦA HỢP ĐỒNG TẶNG CHO QUYỀN SỬ DỤNG ĐẤT MÀ ĐIỀU KIỆN ĐÓ KHÔNG ĐƯỢC GHI TRONG HỢP ĐỒNG,paper:4,paper:1
+paper_seen,W4407456718,ÁP DỤNG PHƯƠNG PHÁP KIỂM TRA DỮ LIỆU NGOẠI LAI VÀO VIỆC PHÁT HIỆN Ổ GÀ BẰNG ĐIỆN THOẠI THÔNG MINH,paper:2,paper:1
+paper_seen,W3198564787,ĐỊNH NGHĨA MỞ RỘNG VỀ NGHỆ THUẬT CỘNG ĐỒNG – CƠ SỞ ĐỂ ĐÁNH GIÁ HIỆU QUẢ VÀ TÁC ĐỘNG CỦA NGHỆ THUẬT CỘNG ĐỒNG TẠI VIỆT NAM,paper:6,paper:5
+paper_seen,W4321789415,"KIẾN THỨC, THÁI ĐỘ VÀ THỰC HÀNH PHÒNG CHỐNG COVID-19 CỦA NGƯỜI BỆNH TẠI BỆNH VIỆN Y HỌC CỔ TRUYỀN HÀ ĐÔNG NĂM 2021",paper:5,paper:3
+paper_seen,W7117238175,NGHIÊN CỨU XÂY DỰNG WEBGIS CHẤT LƯỢNG MÔI TRƯỜNG NƯỚC MẶT KHU VỰC HÀ NỘI,paper:5,paper:1
+paper_seen,W7165571555,HÌNH TƯỢNG NGƯỜI PHỤ NỮ TRONG HỘI HỌA ĐƯƠNG ĐẠI VIỆT NAM (1990–2025),paper:5,paper:6
+paper_seen,W4413484857,"CÁC BIỆN PHÁP TĂNG CƯỜNG TUYÊN TRUYỀN, GIÁO DỤC PHÒNG, CHỐNG MA TÚY TẠI TỈNH LÂM ĐỒNG (CŨ)",paper:3,paper:5
+paper_seen,W7203735344,KINH NGHIỆM THỰC HIỆN MÔ HÌNH KHÔNG GIAN CÔNG CỘNG TẠI MỘT SỐ NƯỚC ĐÔNG NAM Á VÀ BÀI HỌC CHO VIỆT NAM,paper:5,paper:2
+paper_seen,W4390768697,Tư duy thiết kế trong giáo dục an toàn giao thông cho học sinh trung học phổ thông tại Thành phố Hồ Chí Minh,paper:1,paper:5
+paper_seen,W4390652675,KHẢ NĂNG XỬ LÝ NƯỚC MẶT BỊ Ô NHIỄM CỦA CÂY PHÁT LỘC (Dracaena sanderiana) TRONG HỆ ĐẤT NGẬP NƯỚC NỔI,paper:2,paper:1
+paper_seen,W7220600611,Đánh giá 30 năm xây dựng và thực hiện pháp luật đất đai về giá đất,paper:4,paper:5
+paper_seen,W3015193921,NGHIÊN CỨU SỬ DỤNG CHẤM LƯỢNG TỬ CARBON TRONG PHÂN TÍCH hCG,paper:2,paper:1
+paper_seen,W7220620582,HỖ TRỢ PHÁT TRIỂN SẢN XUẤT TRONG CHƯƠNG TRÌNH 135 GIAI ĐOẠN 2016 - 2020,paper:4,paper:5
+paper_seen,W4285795540,Bước đầu đánh giá hiệu quả giảm triệu chứng và nồng độ vi rút cúm ở trẻ em viêm đường hô hấp khi sử dụng sản phẩm LiveSpo® Navax dạng xịt chứa bào tử lợi khuẩn Bacillus,paper:2,paper:3
+paper_seen,W7215533072,Thiết kế trường học phổ thông thích ứng với sự chuyển đổi của giáo dục và công nghệ: Designing high schools to adapt to the transformation of education and technology,paper:5,paper:2
+paper_seen,W4206419803,Thực trạng chất lượng cuộc sống của bà mẹ có con bại não điều trị tại Bệnh viện Phục hồi chức năng Ninh Bình,paper:5,paper:3
+paper_seen,W4402986374,Nghiên cứu sử dụng công cụ SR4D để đánh giá an toàn thiết kế đường theo tiêu chuẩn của chương trình đánh giá an toàn giao thông đường bộ toàn cầu iRAP,paper:2,paper:5
+paper_seen,W2908703779,BIẾN ĐỔI SINH KẾ CỦA NGƯỜI M’NÔNG DƯỚI TÁC ĐỘNG CỦA THỦY ĐIỆN BUÔN TUA SRAH,paper:5,paper:2
+paper_seen,W4414372208,Đánh giá thực trạng hoạt động khuyến nông trên địa bàn thị xã Quảng Yên tỉnh Quảng Ninh,paper:4,paper:5
+paper_seen,W7234681973,Nghiên cứu ứng dụng đập ngầm nhằm lưu trữ và chống thất thoát nước dưới đất trong các thành tạo đệ tứ không phân chia khu vực ven biển Nam Trung Bộ,paper:2,paper:1
+paper_seen,W7218067696,Tổng kết điều kiện khí tượng nông nghiệp vụ mùa năm 2003 ở tỉnh Nam Định,paper:4,paper:1
+paper_seen,W4410486684,"46. MÔ HÌNH NIỀM TIN SỨC KHỎE VÀ SỰ DO DỰ TIÊM CHỦNG VẮC-XIN PHÒNG COVID-19 Ở THAI PHỤ TẠI ĐÀ NẴNG, VIỆT NAM",paper:5,paper:3
+paper_seen,W3125875194,NĂNG LƯỢNG GIÓ NGOÀI KHƠI PHỤC VỤ PHÁT TRIỂN KINH TẾ BIỂN BỀN VỮNG TRONG BỐI CẢNH BIẾN ĐỔI KHÍ HẬU,paper:2,paper:5
+paper_seen,W3154799960,Khảo sát hiệu quả xử lý nước thải chăn nuôi heo sau bể biogas bằng công nghệ lọc sinh học kết hợp bãi lọc thực vật,paper:2,paper:1
+paper_seen,W1660463211,KẾT QUẢ THỰC HIỆN MÔ HÌNH 3 GIẢM 3 TĂNG Ở VIỆT NAM,paper:1,paper:4
+paper_seen,W4400327799,THUỘC TÍNH CỦA HỢP ĐỒNG LIÊN KẾT TRONG SẢN XUẤT LÚA: NGHIÊN CỨU SO SÁNH GIỮA TỈNH THỪA THIÊN HUẾ VÀ AN GIANG,paper:4,paper:1
+paper_seen,W4313358572,Nghiên cứu đánh giá ảnh hưởng của thời gian lưu nước đến hiệu quả xử lý chất thải sinh hoạt bằng công nghệ đồng phân hủy kết hợp lọc màng kỵ khí qua các kiểu bể phản ứng khác nhau,paper:2,paper:1
+paper_seen,W7215544172,"Nghiên cứu xây dựng và triển khai hệ thống phần mềm thi trắc nghiệm môn Tin học đại cương cho Khoa Công nghệ thông tin trường Đại học Kiến trúc Hà Nội: Research, build and deploy software system for the multiple-choice exam in General Informatics for Faculty of Information Technology, Hanoi Architectural University",paper:1,paper:2
+paper_seen,W4303859119,BÀO CHẾ DUNG DỊCH SÁT KHUẨN MIỆNG CHLORHEXIDINE 2% VÀ MỘT SỐ ĐẶC TÍNH CỦA SẢN PHẨM TRONG PHÒNG THÍ NGHIỆM,paper:1,paper:3
+paper_seen,W7216864781,"ẢNH HƯỞNG CỦA CHÍNH SÁCH TÀI CHÍNH ĐẤT ĐAI ĐẾN THU NGÂN SÁCH TẠI THÀNH PHỐ ĐỒNG HỚI, TỈNH QUẢNG BÌNH",paper:5,paper:4
+paper_seen,W4408674338,Thực hành phân tích gộp sử dụng STATA,paper:1,paper:3
+paper_seen,W7215223813,Bàn về chính trị bản sắc trong Bản sắc: Nhu cầu phẩm giá và chính trị phẫn nộ của Francis Fukuyama,paper:5,paper:6
+paper_seen,W7220611107,Hoàn thiện pháp luật về ký quỹ đối với dự án đầu tư kinh doanh bất động sản nhằm thúc đẩy phát triển nền kinh tế thị trường trong giai đoạn hiện nay,paper:2,paper:5
+paper_seen,W4407818356,Giải pháp mã kênh hiệu quả cho các mạng cảm biến không dây,paper:1,paper:2
+paper_seen,W4392393734,"GIẢI PHÁP NÂNG CAO HIỆU QUẢ DẠY VÀ HỌC THÀNH NGỮ, TỤC NGỮ TẠI KHOA TIẾNG ANH, TRƯỜNG ĐẠI HỌC MỞ HÀ NỘI",paper:5,paper:6
+paper_seen,W4231359895,Ứng dụng lưu chất CO2 siêu tới hạn trong nghiên cứu và sản xuất,paper:1,paper:2
+paper_seen,W7202216251,CHUYỂN ĐỔI TỪ QUẢN LÝ ĐÀO TẠO TRUYỀN THỐNG SANG QUẢN TRỊ TRẢI NGHIỆM NGƯỜI HỌC DỰA TRÊN DỮ LIỆU TRONG GIÁO DỤC MỞ,paper:1,paper:5
+paper_seen,W4381199223,"ẢNH HƯỞNG CỦA LIỀU LƯỢNG VÔI BỘT ĐẾN SINH TRƯỞNG, PHÁT TRIỂN VÀ NĂNG SUẤT GIỐNG LẠC V79 (Arachis hypogaea L.) TRỒNG TẠI PHÂN HIỆU TRƯỜNG ĐẠI HỌC LÂM NGHIỆP, TỈNH ĐỒNG NAI",paper:4,paper:1
+paper_seen,W7217659421,Sử dụng hệ thống chẩn đoán và khuyến cáo tích hợp (DRIS) để đánh giá dinh dưỡng N-P-K cho cây ngô trên vùng đất phù sa không bồi ở An Phú - An Giang,paper:4,paper:1
+paper_seen,W4206075966,Đặc điểm phân bố của lớp chân bụng (Gastropoda) ở khu vực nuôi trồng thủy sản trên tuyến sông Hậu,paper:4,paper:1
+paper_seen,W4205794338,Nghiên cứu ứng dụng phần mềm gCadas để xây dựng hồ sơ địa chính và dữ liệu không gian địa chính tại Việt Nam,paper:2,paper:4
+paper_seen,W4403440748,Nghiên cứu phương pháp xác định hàm lượng Bor trong nguyên liệu và trong thuốc hỏa thuật BH-NLP17,paper:1,paper:2
+paper_seen,W4417105972,"Tiềm năng phát triển du lịch văn hóa ở lễ hội SaYang và của người Chơ Ro tại huyện Châu Đức, tỉnh Bà Rịa – Vũng Tàu",paper:6,paper:5
+paper_seen,W4200238259,Các khía cạnh xã hội trong hoạt động quản lý rác thải sinh hoạt tại đô thị Việt Nam,paper:2,paper:5
+paper_seen,W3022186026,"THỰC TRẠNG QUẢN LÝ VÀ SỬ DỤNG NGUỒN NƯỚC MẶT PHỤC VỤ TƯỚI CHO ĐẤT TRỒNG LÚA TRONG ĐIỀU KIỆN HẠN HÁN TẠI HUYỆN HÒA VANG, THÀNH PHỐ ĐÀ NẴNG",paper:4,paper:1
+paper_seen,W4322487522,Thiết Kế Khóa MOOC Trong Dạy Thiết Kế Thời Trang – Nghiên Cứu Trường Hợp Môn Bố Cục Trang Trí,paper:1,paper:6
+paper_seen,W4405947564,NGHIÊN CỨU XÂY DỰNG QUY TRÌNH XÁC ĐỊNH HIỆU GIÁ HUYẾT THANH KHÁNG DẠI BẰNG PHƯƠNG PHÁP TRUNG HÒA TRÊN TẾ BÀO BHK21,paper:3,paper:1
+paper_seen,W4379034540,Ảnh hưởng của liều lượng LHRHa đến kết quả sinh sản trên cá rô đầu vuông (Anabas testudineus),paper:1,paper:4
+paper_seen,W4327668420,"Đánh giá chất lượng hoạt động liên kết giữa doanh nghiệp và nông hộ chăn nuôi bò sữa tại huyện Đơn Dương, tỉnh Lâm Đồng",paper:4,paper:5
+paper_seen,W4380627919,HOẠT TÍNH KHÁNG NẤM Colletotrichum spp. GÂY BỆNH THÁN THƯ TRÊN TRÁI XOÀI CÁT HÒA LỘC SAU THU HOẠCH CỦA VI KHUẨN LACTIC,paper:2,paper:1
+paper_seen,W7217767925,Nghiên cứu ảnh hưởng của một số yếu tố đến chất lượng dịch thủy phân các phế phẩm giàu đạm bằng chế phẩm Aspergillus oryzae N2,paper:2,paper:4
+paper_seen,W2906001493,A Nghiên cứu xử lý axit styphnic trong nước bằng hệ UV-H2O2/TiO2,paper:1,paper:2
+paper_seen,W2255022245,NGHIÊN CỨU SO SÁNH ĐỘNG THÁI ĂN MÒN THÉP CACBON,paper:2,paper:1
+paper_seen,W7113895319,Dạy học công nghệ thông tin trong bối cảnh chuyển đổi số: Nghiên cứu trường hợp Trường Cao đẳng Công nghiệp Quốc phòng,paper:1,paper:5
+paper_seen,W4233343531,Nhận thức lại đề tài khoa cử trong tiểu thuyết Nho lâm ngoại sử,paper:5,paper:6
+paper_seen,W7223113021,ĐÁNH GIÁ TIỀM NĂNG GIEO ƯƠM MỘT SỐ LOÀI CÂY NGẬP MẶN BẰNG BẦU BÊ TÔNG RỖNG PHỤC VỤ TRỒNG RỪNG PHÒNG HỘ VEN BIỂN,paper:4,paper:1
+paper_seen,W7135075689,Phát triển năng lực số cho bộ đội đặc công góp phần bảo tồn và phát huy giá trị truyền thống cách mạng,paper:2,paper:5
+paper_seen,W2944604681,Kỹ thuật mô phỏng tóc và xoáy tóc dựa vào trường vectơ trên đa tạp,paper:1,paper:2
+paper_seen,W4400137969,ỨNG DỤNG CÔNG NGHỆ THÔNG TIN TRONG DẠY HỌC CÁC MÔN KHOA HỌC XÃ HỘI VÀ NHÂN VĂN Ở CÁC TRƯỜNG SĨ QUAN QUÂN ĐỘI ĐÁP ỨNG CHUẨN ĐẦU RA,paper:1,paper:5
+paper_seen,W7215452292,"PHÒNG NGỪA TAI NẠN GIAO THÔNG LIÊN QUAN ĐẾN SỬ DỤNG RƯỢU, BIA THEO PHÁP LUẬT HÀN QUỐC VÀ MỘT SỐ GỢI MỞ CHO VIỆT NAM",paper:2,paper:5
+paper_seen,W4386009983,Mộng và cấu trúc tiểu thuyết Đinh Trang mộng của Diêm Liên Khoa,paper:5,paper:6
+paper_seen,W4285012027,Nghệ thuật xây dựng nhân vật trong loại hình tự sự văn học hiện đại dân tộc Thái,paper:5,paper:6
+paper_seen,W4414888650,Giải mã ý định tiếp tục lựa chọn bữa ăn bền vững dựa trên thực vật của giới trẻ,paper:1,paper:5
+paper_seen,W4402837461,Một số giải pháp giảm thiểu bất công bằng sức khỏe cho người dân tộc thiểu số tại tỉnh Hà Giang,paper:5,paper:3
+paper_seen,W7220619413,PHƯƠNG PHÁP LỰA CHỌN CƯA VÒNG XẺ GỖ,paper:5,paper:2
+paper_seen,W7218138513,Khảo sát sinh thái phục vụ đánh giá tác động môi trường dự án xây dựng cảng quốc tế Cái Mép - Thị Vải,paper:5,paper:1
+paper_seen,W7213259767,Ứng dụng phần mềm DongNai.LIS trong thực hiện Kế hoạch số 515/KH-BCA-BNN&MT tại thành phố Đồng Nai đất đai: thực tiễn thực hiện Kế hoạch 515 tại thành phố Đồng Nai,paper:2,paper:5
+paper_seen,W7220541191,Quản trị đất đai bền vững trong bối cảnh thích ứng với EUDR cơ hội và thách thức đối với Việt Nam,paper:4,paper:5
+paper_seen,W4391959233,DẠY HỌC THEO HƯỚNG PHÁT TRIỂN NĂNG LỰC MÔN ÂM NHẠC Ở TRƯỜNG PHỔ THÔNG,paper:6,paper:5
+paper_seen,W7225316897,"Quan điểm của chủ nghĩa Mác - Lênin về vấn đề Đảng lãnh đạo, nhà nước quản lý, nhân dân làm chủ",paper:6,paper:5
+paper_seen,W7218612345,Thực trạng giảng dạy tính chuyên nghiệp trong dạy - học lâm sàng và các yếu tố liên quan tại Trường Đại học Y Dược Thái Bình năm học 2025 - 2026,paper:5,paper:3
+paper_seen,W4407817220,Kết hợp thuật toán MUSIC và LMS trên mảng microphone dạng chữ nhật phục vụ trong phòng họp,paper:1,paper:2
+paper_seen,W4200209293,TỔNG HỢP ỐNG NANO CACBON BẰNG PHƯƠNG PHÁP LẮNG ĐỌNG PHA HƠI SỬ DỤNG XÚC TÁC FERROCENE(C10H10Fe)/NHÔM (Al) VÀ NGUỒN CACBON KHÍ AXETYLEN (C2H2),paper:2,paper:1
+paper_seen,W7213546650,"Khảo sát kiến thức, thái độ về thực hành giảm thiểu ô nhiễm rác thải nhựa và một số yếu tố liên quan của sinh viên Trường Đại học Y Dược Cần Thơ",paper:2,paper:5
+paper_seen,W7234682468,Xây dựng quy trình chiết xuất nọc ong và đánh giá tác dụng dược lý theo định hướng sử dụng hỗ trợ điều trị viêm khớp,paper:3,paper:1
+paper_seen,W4405794539,NGHIÊN CỨU ỨNG DỤNG HỌC SÂU ĐỂ DỰ BÁO DÒNG CHẢY NGÀY ĐẾN TRẠM ĐỒNG TRĂNG TRÊN SÔNG CÁI - NHA TRANG,paper:2,paper:1
+paper_seen,W7172408984,Giải pháp tự động hóa quản lý đăng tải video lên Youtube bằng hệ sinh thái Google,paper:1,news:1
+paper_seen,W7215148371,"Thực trạng về quyền sử dụng đất, quyền sở hữu nhà ở của cá nhân nước ngoài tại Việt Nam: Current status of land use rights and housing ownership rights of foreign individuals in Vietnam",paper:4,paper:5
+paper_seen,W2088851196,Nghiên cứu động học của phản ứng trùng hợp acrylamit sử dụng chất khơi mào amoni pesunfat,paper:2,paper:1
+paper_seen,W7124741964,"THÚC ĐẨY VAI TRÒ CỦA CÁC TỔ CHỨC ĐOÀN THỂ ĐỊA PHƯƠNG TRONG VIỆC BẢO VỆ VÀ PHÁT HUY TIẾNG NÓI, CHỮ VIẾT CỦA DÂN TỘC THÁI TẠI THANH HÓA",paper:6,paper:5
+paper_seen,W4392804823,Điều chế vật liệu từ tính Fe2O3/biochar bằng phương pháp thủy nhiệt ứng dụng loại bỏ Cu2+ trong nước,paper:1,paper:2
+paper_seen,W7218014456,DỰ ĐOÁN NHANH HẠN SỬ DỤNG CỦA FILLET CÁ TRA LẠNH ĐÔNG BẰNG PHƯƠNG PHÁP MÔ HÌNH TOÁN HỌC: ACCELERATED SHELF – LIFE PREDICTION OF FROZEN FILLET TRA CATFISH (Pangasius hypophthalmus) USING MATHEMATICAL MODELLING METHOD,paper:4,paper:2
+paper_seen,W4417100665,NGHIÊN CỨU ẢNH HƯỞNG CỦA NĂNG LỰC SẢN XUẤT VÀ SẢN LƯỢNG THÔNG QUA HỆ THỐNG CẢNG BIỂN ĐẾN HOẠT ĐỘNG XUẤT NHẬP KHẨU CỦA ASEAN,paper:2,paper:5
+paper_seen,W7220057799,"NGHIÊN CỨU CẤU TRÖC VÀ ĐỘ BỀN CỦA CLUSTER Ge10Crz(z: 2-;1-; 0 ; 1+, 2+) BẰNG PHƢƠNG PHÁP PHIẾM HÀM MẬT ĐỘ",paper:1,paper:2
+paper_seen,W4307808255,Vai trò của việc hoàn thiện pháp luật Việt Nam về vệ sinh dịch tễ đối với hàng nông sản xuất khẩu đáp ứng mục tiêu phát triển bền vững,paper:2,paper:4
+paper_seen,W4313022770,NGHIÊN CỨU CHỌN LỌC CHỦNG Spirulina CÓ NĂNG SUẤT VÀ CHẤT LƯỢNG CAO TỪ SUỐI NƯỚC NÓNG KIM BÔI - HÒA BÌNH,paper:2,paper:4
+paper_seen,W4409469608,KHAI THÁC VĂN HÓA ĐỊA PHƯƠNG TRONG ĐÀO TẠO GIÁO VIÊN MẦM NON Ở TRƯỜNG CAO ĐẲNG SƯ PHẠM,paper:5,paper:6
+paper_seen,W2001436550,Ph. Ăngghen về Tôn giáo - Di sản quý giá,paper:6,paper:5
+paper_seen,W7220494296,"Hậu Covid - 19, một số vấn đề đặt ra",paper:3,paper:5
+paper_unseen,W4386716026,Lựa chọn tiết diện dầm thép hợp lý với một số thuật toán tối ưu trong thiết kế cầu dầm thép chữ I liên hợp,paper:1,paper:2
+paper_unseen,W4415600812,NGHIÊN CỨU XÂY DỰNG TIÊU CHUẨN CƠ SỞ VIÊN NÉN BAO PHIM GLUCOPENTO,paper:1,paper:3
+paper_unseen,W4411842905,Nghiên cứu ứng dụng mặt hyperboloid một tầng tròn xoay trong thiết kế đồ án kiến trúc,paper:1,paper:2
+paper_unseen,W7167424495,NGHIÊN CỨU ĐA HÌNH RS1800566 GENE NQO1 VÀ BIỂU HIỆN GENE ASCL1 Ở BỆNH NHÂN NHIỄM ĐỘC TRINITROTOLUEN NGHỀ NGHIỆP,paper:3,paper:1
+paper_unseen,W7223426292,"Cơ chế đặc thù trong quản lý đất đai - tháo gỡ điểm nghẽn thể chế, khơi thông nguồn lực phát triển",paper:4,paper:5
+paper_unseen,W3172191717,Đánh giá hiệu quả tài chính và kinh tế xã hội của dự án tái chế phế thải xây dựng,paper:2,paper:5
+paper_unseen,W7217309061,Phát triển nền nông nghiệp công nghệ cao - định hướng chiến lược của Việt Nam,paper:5,paper:4
+paper_unseen,W7224523778,Phát triển thuật toán lai ghép kiến sư tử (ALO) để tối ưu chi phí logistics cho cấu kiện bê tông đúc sẵn,paper:1,paper:2
+paper_unseen,W7131436244,"Phân tích trường biến dạng và chuyển vị, cùng sự phát triển vết nứt trong kết cấu bê tông cốt thép lắp ghép bằng kỹ thuật tương quan ảnh số",paper:1,paper:2
+paper_unseen,W2955482791,Nghiên cứu ảnh hưởng của quá trình thi công đến an toàn xây dựng tại Việt Nam,paper:5,paper:2
+paper_unseen,W4389712016,Quản lý nước sạch ở thành phố Hà Nội trong giai đoạn hiện nay,paper:1,paper:5
+paper_unseen,W2953923414,Nghiên cứu xác định hệ số phát thải các chất khí ô nhiễm từ hoạt động đốt trấu trong phòng thí nghiệm,paper:1,paper:2
+paper_unseen,W3010588405,Nghiên cứu phương pháp tạo mô hình bề mặt phục vụ đo đạc biến dạng kết cấu bằng công nghệ tương quan hình ảnh,paper:1,paper:2
+paper_unseen,W4400902046,"An toàn, bảo mật thông tin trong chuyển đổi số",paper:1,paper:5
+paper_unseen,W4411427675,Nghiên cứu thực nghiệm về tác động động của dòng chảy bùn đá lên tường chắn cứng đơn,paper:5,paper:2
+paper_unseen,W4411842813,Nhận diện tính bản địa của nhà thờ công giáo kiến trúc gỗ tại Việt Nam,paper:5,paper:6
+paper_unseen,W4387139019,BÀO CHẾ VÀ ĐÁNH GIÁ HOẠT TÍNH SINH HỌC CỦA CAO KHÔ VỎ QUẢ MĂNG CỤT (GARCINIA MANGOSTANA L.) TẠI VIỆT NAM,paper:1,paper:3
+paper_unseen,W4386716030,Nghiên cứu xác định thời gian tắt dần sau động đất trong chuỗi tọa độ GNSS liên tục,paper:1,paper:2
+paper_unseen,W4386891270,Vai trò của nông dân trong phát triển nông nghiệp sinh thái ở tỉnh Thanh Hóa,paper:5,paper:4
+paper_unseen,W3217390318,Tối ưu tiết diện ngang kết cấu dàn theo điều kiện bền và chuyển vị bằng thuật toán Rao,paper:1,paper:2
+paper_unseen,W4403802393,NGHIÊN CỨU ĐẶC ĐIỂM LÂM SÀNG MẤT NGỦ VÀ MỐI LIÊN QUAN GIỮA VỊ TRÍ TỔN THƯƠNG NÃO VỚI MẤT NGỦ Ở BỆNH NHÂN NHỒI MÁU NÃO,paper:5,paper:3
+paper_unseen,W3186290852,Áp dụng phương pháp dòng tiền xác suất trong phân tích tài chính dự án đầu tư khi xét đến yếu tố bất định,paper:5,paper:1
+paper_unseen,W4415176379,TĂNG CƯỜNG TỶ LỆ TẾ BÀO UNG THƯ PHỔI CHẾT THEO CHƯƠNG TRÌNH BẰNG CHỦNG VIRUS VACCINE SỞI PHỐI HỢP CISPLATIN IN VITRO,paper:1,paper:3
+paper_unseen,W7162520502,NGHIÊN CỨU CHẤT LƯỢNG GIẤC NGỦ VÀ MỘT SỐ YẾU TỐ LIÊN QUAN Ở BỆNH NHÂN CÓ HỘI CHỨNG CHUYỂN HÓA,paper:5,paper:3
+paper_unseen,W3009709446,Phương pháp xử lý hiện tượng mô hình quá khớp trong xây dựng mô hình học sâu để ước lượng khả năng chịu tải của giàn phi tuyến,paper:2,paper:1
+paper_unseen,W4402962921,ĐÁNH GIÁ PHẢN ỨNG TẠI CHỖ VÀ TOÀN THÂN VỚI ĐĨA VẬT LIỆU MG ZK60 ĐƯỢC VÙI TRONG CƠ ĐÙI THỎ,paper:2,paper:3
+paper_unseen,W3186899437,Thí nghiệm đánh giá khả năng giảm sóng của cấu kiện bê tông rỗng,paper:1,paper:2
+paper_unseen,W4378195473,Lưu trữ trực tuyến và chuyển đổi số trong ngành Lưu trữ,paper:6,news:1
+paper_unseen,W4411842767,Lịch sử phát triển kiến trúc bệnh viện tại Việt Nam,paper:2,paper:6
+paper_unseen,W7162564712,"NGHIÊN CỨU BIẾN THỂ GENE GSTT1, GSTM1 VÀ MỘT SỐ CHỈ SỐ HUYẾT HỌC Ở BỆNH NHÂN NHIỄM ĐỘC TRINITROTOLUENE NGHỀ NGHIỆP",paper:1,paper:3
+paper_unseen,W4413417842,Đẩy mạnh chuyển đổi số trong các cơ quan nhà nước tại TP. Hồ Chí Minh,paper:5,news:1
+paper_unseen,W4294868091,"Đánh giá mối liên quan giữa kích thước bàn tay với kích thước chi trên, chiều cao đứng và cân nặng của sinh viên Trường Đại học Y Dược Thái Bình",paper:6,paper:3
+paper_unseen,W2883731865,Xây dựng năng lực để làm việc với BIM ở Việt Nam,paper:2,paper:5
+paper_unseen,W4388796394,Pháp luật về sử dụng đất kết hợp đa mục đích với yêu cầu phát triển bất động sản du lịch,paper:4,paper:5
+paper_unseen,W2986020325,Nghiên cứu khả năng áp dụng giải pháp đập hở khung thép ngăn lũ bùn đá tại khu vực miền núi phía Bắc Việt Nam,paper:2,paper:1
+paper_unseen,W4411842902,Xây dựng hệ thống câu hỏi trắc nghiệm khách quan dùng trong kiểm tra đánh giá học phần Vẽ kỹ thuật ở Trường Đại học Xây dựng Hà Nội,paper:1,paper:5
+paper_unseen,W7140923977,"Hoàn thiện công tác lập hồ sơ, lưu trữ tài liệu của Đảng trong bối cảnh chính quyền địa phương hai cấp",paper:6,paper:5
+paper_unseen,W4392246043,"THỰC TRẠNG MỘT SỐ YẾU TỐ LIÊN QUAN ĐẾN NGUY CƠ GÂY RA SỰ CỐ PHÓNG XẠ, HẠT NHÂN TRONG THỜI BÌNH",paper:2,paper:3
+paper_unseen,W4411842909,Đánh giá tình trạng dễ bị tổn thương do ngập lụt khu vực thị xã Thái Hòa,paper:1,paper:5
+paper_unseen,W2953766349,"Sự phát triển của thị trường công nghệ nhà xanh tại Việt Nam: Phân tích điểm mạnh, điểm yếu, cơ hội và thách thức",paper:2,paper:5
+paper_unseen,W4411842740,"Đánh giá thực trạng thiết kế chống tiếng ồn trong khách sạn, chung cư và văn phòng cao cấp ở Hà Nội",paper:1,paper:2
+paper_unseen,W7133225960,ỨC CHẾ TĂNG SINH TẾ BÀO VÀ KHẢ NĂNG TẠO CỤM TRÊN DÒNG UNG THƯ ĐẠI TRỰC TRÀNG CHUYỂN NẠP hyper-IL-6 CỦA PROTEIN TÁI TỔ HỢP sgp130Fc,paper:3,paper:1
+paper_unseen,W7224120072,KHẢO SÁT THÀNH PHẦN LIMONOID TRONG LÁ CÂY LÁT HOA (Chukrasia tabularis A. Juss.),paper:3,paper:1
+paper_unseen,W4389069849,"ĐÁNH GIÁ SỰ CẦN THIẾT, GIÁ TRỊ THỰC TIỄN VÀ MỨC ĐỘ HỢP LÝ TRONG ĐỔI MỚI PHƯƠNG PHÁP ĐÓNG GÓI CƠ SỐ TRANG BỊ, VẬT TƯ QUÂN Y CỦA TRẠM QUÂN Y TRUNG ĐOÀN BỘ BINH",paper:3,paper:5
+paper_unseen,W4387434071,Hóa đơn điện tử - thúc đẩy dịch vụ công trực tuyến toàn trình trong phát triển chính phủ điện tử,paper:5,paper:1
+paper_unseen,W4399765138,Quan điểm của chủ nghĩa Mác - Lênin về quyền trẻ em và sự vận dụng của Đảng Cộng sản Việt Nam,paper:5,paper:6
+paper_unseen,W7218064015,Một số giải pháp phát triển kinh tế tuần hoàn trong nông nghiệp Việt Nam,paper:5,paper:4
+paper_unseen,W4411842775,"Tổ chức không gian kiến trúc nhà ở truyền thống dân tộc Thái đen tại bản hiêu, pù luông, thanh hóa phục vụ du lịch cộng đồng",paper:2,paper:5
+paper_unseen,W2884605055,Ứng dụng công nghệ chụp không ảnh cận thám cung cấp thông tin cho mô hình BIM của dự án hạ tầng và giao thông,paper:1,paper:2
+paper_unseen,W4412769993,CHẨN ĐOÁN DI TRUYỀN TIỀN LÀM TỔ BỆNH RỐI LOẠN DỰ TRỮ GLYCOGEN TYPE 6,paper:1,paper:3
+paper_unseen,W4412420919,Nâng cao hiệu quả quản lý vận tải đường bộ - thực trạng và giải pháp,paper:5,paper:2
+paper_unseen,W4386713455,Xếp hạng rủi ro tai nạn lao động trong thi công phần thân nhà cao tầng,paper:5,paper:2
+paper_unseen,W4401969922,"KHẢO SÁT NGUYÊN NHÂN, YẾU TỐ ẢNH HƯỞNG ĐẾN KẾT QUẢ ĐIỀU TRỊ VIÊM ÂM ĐẠO TẠI BỆNH VIỆN ĐA KHOA VÙNG TÂY NGUYÊN",paper:1,paper:3
+paper_unseen,W2899120128,Tỷ lệ và độ chính xác của bản đồ số phục vụ quy hoạch và thiết kế công trình,paper:5,paper:2
+paper_unseen,W7217417457,"Giao tiếp, ứng xử trên môi trường mạng",paper:6,paper:5
+paper_unseen,W4411842760,Những giá trị sáng tạo trong thiết kế kiến trúc của KTS. Zaha Hadid qua các công trình,paper:2,paper:6
+paper_unseen,W4386891289,"Nâng cao hiệu quả quản lý và sử dụng các thiết chế văn hóa phường, xã trên địa bàn thành phố Đà Nẵng",paper:6,paper:5
+paper_unseen,W3214853842,"Nghiên cứu chế độ bay UAV trong khảo sát địa hình công trình dạng tuyến - ứng dụng cho đoạn đường đê Xuân Quan, Hà Nội",paper:1,paper:2
+paper_unseen,W4389069861,NGHIÊN CỨU XÂY DỰNG CÔNG THỨC HỆ NANO TỰ NHŨ HÓA CHỨA CURCUMIN,paper:3,paper:1
+paper_unseen,W4405457412,Giải pháp cung ứng dịch vụ logistics đối với xuất khẩu nông sản ở tỉnh Sơn La,paper:5,paper:4
+paper_unseen,W4392246115,ĐÁNH GIÁ ẢNH HƯỞNG CỦA ĐA HÌNH RS1048943 TRÊN GEN CYP1A1 VÀ ĐỨT GÃY DNA TINH TRÙNG,paper:3,paper:1
+paper_unseen,W4390410385,ĐÁNH GIÁ ẢNH HƯỞNG CỦA ÁNH SÁNG TỚI ĐỘ ỔN ĐỊNH CỦA DUNG DỊCH PROGESTERONE,paper:1,paper:3
+paper_unseen,W4313147763,Phân tích chiến lược áp dụng BIM vào dự án đầu tư xây dựng tại Đại học Quốc gia Thành phố Hồ Chí Minh,paper:2,paper:5
+paper_unseen,W4389070381,"ĐỊNH LƯỢNG ĐỒNG THỜI 6-SHOGAOL, 6-GINGEROL, 8-GINGEROL, 10-GINGEROL TRONG GỪNG (Zingiber officinale Rosc.) BẰNG PHƯƠNG PHÁP SẮC KÝ LỎNG HIỆU NĂNG CAO",paper:3,paper:1
+paper_unseen,W4361212231,Nghiên cứu giải pháp đánh giá ô nhiễm không khí khu vực khai thác mỏ đất đắp bằng dữ liệu Sentinel-5P Tropomi,paper:2,paper:1
+paper_unseen,W3214764591,Yếu tố tác động đến khả năng chuyển đổi phương tiện sang xe buýt của người dân Đà Nẵng,paper:5,paper:2
+paper_unseen,W7167422930,ĐÁNH GIÁ TÍNH AN TOÀN CỦA BÀI THUỐC TIÊU PHONG THANG TRÊN ĐỘNG VẬT THỰC NGHIỆM,paper:1,paper:3
+paper_unseen,W7167420162,MỐI LIÊN QUAN GIỮA PHÁT TRIỂN THẦN KINH GIAI ĐOẠN 3 TUỔI VỚI NĂNG LỰC HỌC TẬP GIAI ĐOẠN 8 TUỔI Ở NHÓM TRẺ SINH SỐNG XUNG QUANH KHU VỰC Ô NHIỄM DIOXIN,paper:5,paper:3
+paper_unseen,W3216477142,Đánh giá hiện trạng ô nhiễm và đề xuất giải pháp cải thiện chất lượng nước hồ đô thị tại Hà Nội,paper:2,paper:1
+paper_unseen,W4294935100,Thực trạng kiến thức về an toàn thực phẩm của người chế biến thức ăn đường phố tại huyện Chư Păh tỉnh Gia Lai năm 2021 - 2022,paper:2,paper:3
+paper_unseen,W7216909515,Xây dựng chính sách quản lý tài nguyên và môi trường thích ứng với biến đổi khí hậu ở đồng bằng sông Cửu Long - nhìn từ kinh nghiệm quốc tế,paper:1,paper:4
+paper_unseen,W4312693676,Đánh giá tác động của Công nghệ 4.0 đến doanh nghiệp Xây dựng trên địa bàn Thành phố Hồ Chí Minh,paper:2,paper:5
+paper_unseen,W4414075525,Phát triển đầu tư xây dựng công trình y tế xanh tại Việt Nam: Các tồn tại và rào cản,paper:2,paper:5
+paper_unseen,W4414269169,Một số vấn đề đặt ra trong quản lý nhà nước về y tế cấp cơ sở tại Hà Nội hiện nay,paper:3,paper:5
+paper_unseen,W4407180826,Nâng cao hiệu quả thu hút nhân tài tại tỉnh Bà Rịa - Vũng Tàu,paper:5,paper:2
+paper_unseen,W4389069820,PHÂN TÍCH DANH MỤC THUỐC ĐÃ SỬ DỤNG TẠI BỆNH VIỆN TRUNG ƯƠNG QUÂN ĐỘI 108 THEO GIAI ĐOẠN THỰC HIỆN THẦU NĂM 2020,paper:5,paper:3
+paper_unseen,W4408311285,ĐẶC ĐIỂM RỐI LOẠN LO ÂU VÀ CHẤT LƯỢNG CUỘC SỐNG Ở BỆNH NHÂN PARKINSON CÓ RỐI LOẠN LO ÂU,paper:3,paper:5
+paper_unseen,W3216226350,Nghiên cứu thực nghiệm áp dụng phương pháp tương quan điểm ảnh (DIC) trong đo đạc chuyển vị của dầm bê tông cốt thép làm việc chịu uốn,paper:1,paper:2
+paper_unseen,W2883569746,Hình học Fractal và tính chất tự đồng dạng thể hiện trong kiến trúc Việt Nam,paper:6,paper:1
+paper_unseen,W4402559393,Pháp luật về quản lý nguồn đóng góp tự nguyện hỗ trợ khắc phục do thiên tai trên thế giới và kinh nghiệm cho Việt Nam,paper:5,news:0
+paper_unseen,W4286307154,Nghiên cứu mối liên quan giữa biến đối đổi cấu trúc thùy trán và một số đặc điểm lâm sàng ở bệnh nhân nghiện rượu mạn tính,paper:5,paper:3
+paper_unseen,W7167285051,Nâng cao hiệu quả quản lý khai thác và bảo vệ nguồn lợi thủy sản ở tỉnh Quảng Trị,paper:5,paper:4
+paper_unseen,W4385875127,NÂNG CAO HIỆU QUẢ QUẢN LÝ NHÀ NƯỚC VỀ GIAO THÔNG ĐƯỜNG BỘ,paper:2,paper:5
+paper_unseen,W4417477410,"Xây dựng Quân đội tinh, gọn, mạnh, tiến lên hiện đại, bảo vệ vững chắc Tổ quốc trong kỷ nguyên mới",paper:5,news:0
+paper_unseen,W4390487648,TẠO DÒNG TẾ BÀO LAI SINH KHÁNG THỂ ĐƠN DÒNG KHÁNG KHÁNG NGUYÊN NS1 CỦA 4 TÝP VI RÚT DENGUE Ở QUY MÔ PHÒNG THÍ NGHIỆM,paper:3,paper:1
+paper_unseen,W4378195395,Hiệu quả trợ giúp pháp lý trên địa bàn tỉnh Tuyên Quang,paper:5,paper:3
+paper_unseen,W7171393739,NGHIÊN CỨU ĐA HÌNH DI TRUYỀN MỘT SỐ TRÌNH TỰ LẶP LẠI NGẮN (STR) LIÊN KẾT GENE PKD1 LIÊN QUAN ĐẾN BỆNH THẬN ĐA NANG,paper:1,paper:3
+paper_unseen,W3215834262,Diễn biến nồng độ bụi mịn PM2.5 và chỉ số chất lượng không khí (AQI) ở Hà Nội trong đợt bùng phát dịch bệnh Covid-19 lần thứ 4,paper:1,paper:3
+paper_unseen,W4413777893,THÀNH PHẦN HOÁ HỌC VÀ MỘT SỐ TÁC DỤNG SINH HỌC CỦA TINH DẦU LÁ HẸ (Allium tuberosum),paper:1,paper:2
+paper_unseen,W4408377873,"Nghiên cứu xây dựng mô hình ARIMA dự báo lũ lưu vực sông nhỏ, áp dụng thử nghiệm trên lưu vực sông Nậm Pàn",paper:2,paper:1
+paper_unseen,W7131400991,Giải pháp kết cấu đảm bảo ổn định cho hệ thống kết cấu tường có lỗ rỗng nhằm giảm sóng tràn lên đảo có thềm trước dốc lớn,paper:1,paper:2
+paper_unseen,W2884565724,Nghiên cứu phương pháp lựa chọn bảng mục từ ngành công trình xây dựng trong đề án “biên soạn bách khoa toàn thư Việt Nam”,paper:6,paper:2
+paper_unseen,W3105074989,Ước tính năng suất lao động trong xây dựng bằng phương pháp lấy mẫu công việc,paper:5,paper:2
+paper_unseen,W4415600772,"NGHIÊN CỨU TÁC DỤNG XUA, DIỆT MUỖI AEDES CỦA TINH DẦU PHONG LỮ THẢO",paper:1,paper:3
+paper_unseen,W2955848790,Đánh giá hiệu quả giảm sóng của kết cấu bến dạng phao nổi trụ neo,paper:1,paper:2
+paper_unseen,W4415176331,TỔNG HỢP VÀ ĐÁNH GIÁ TÁC DỤNG SINH HỌC CỦA PEPTIDE Cn-AMP3,paper:1,paper:2
+paper_unseen,W4307673310,ĐẶC ĐIỂM CỦA CHUYỂN ĐỘNG KHỐI U VÀ CÁC CƠ QUAN TRONG LỒNG NGỰC THEO NHỊP THỞ TRÊN CT 4D,paper:1,paper:3
+paper_unseen,W4404629438,Giải pháp nâng cao hiệu quả quản lý nhà nước về môi trường,paper:5,paper:1
+paper_unseen,W7224147253,Một số giải pháp giải quyết bất cập về chính sách thu hồi đất trong Luật Đất đai năm 2024,paper:5,paper:4
+paper_unseen,W4389069893,NGHIÊN CỨU ĐỘC TÍNH CẤP VÀ BÁN TRƯỜNG DIỄN CỦA VIÊN NANG MỀM HUP A TRÊN ĐỘNG VẬT THỰC NGHIỆM,paper:3,paper:1
+paper_unseen,W4406859968,XÁC ĐỊNH LOÀI VÀ PHÂN TÍCH ĐA HÌNH DI TRUYỀN GENE COX1 CỦA SÁN LÁ GAN NHỎ THU THẬP TỪ NGƯỜI TẠI MỘT XÃ THUỘC TỈNH YÊN BÁI NĂM 2020,paper:3,paper:1
+paper_unseen,W7167207705,"Ứng dụng trí tuệ nhân tạo trong công tác bảo vệ chủ quyền biển, đảo Việt Nam",paper:5,paper:1
+paper_unseen,W3216596317,Đánh giá xu hướng sử dụng giải pháp đỗ xe kết nối nhằm hạn chế xe máy đi vào nội đô thành phố Hà Nội,paper:5,paper:2

@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-11-23T08:40:53+00:00",
+  "source": "OpenAlex",
+  "openalex_filter": "language:vi,has_abstract:true,type:article,primary_location.source.type:journal",
+  "parameters": {
+    "seed": 42,
+    "max_records": null,
+    "cap_journal": 1000,
+    "cap_field": 5000,
+    "cap_unseen": 400,
+    "unseen_journal_size": [
+      150,
+      1500
+    ],
+    "unseen_purity": 0.8,
+    "valid": 0.1,
+    "test": 0.1,
+    "review_per_field": 20
+  },
+  "splits": {
+    "train": 20184,
+    "valid": 2523,
+    "test": 2523,
+    "test_unseen": 1200
+  },
+  "exclusions": {
+    "tóm tắt không phải tiếng Việt": 18820,
+    "tóm tắt quá ngắn": 1675,
+    "trùng lặp": 779,
+    "không có lĩnh vực": 7,
+    "không phải bài nghiên cứu": 40,
+    "thiếu tiêu đề": 2,
+    "vượt giới hạn tạp chí chưa gặp": 1488,
+    "vượt giới hạn tạp chí": 30106,
+    "vượt giới hạn lĩnh vực": 28727
+  },
+  "unseen_journals": {
+    "Khoa học kỹ thuật và công nghệ": "Journal of Science and Technology in Civil Engineering (JSTCE) - HUCE",
+    "Khoa học y, dược": "VietNam Military Medical Unisversity",
+    "Khoa học xã hội": "Quản lý Nhà nước"
+  }
+}

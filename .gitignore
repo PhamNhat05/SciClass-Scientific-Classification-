@@ -3,21 +3,20 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 
-# Dữ liệu lớn (hàng trăm MB, vượt giới hạn 100 MB/tệp của GitHub): notebook tự tải và tạo lại
-data/cache/
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-data/manifests/*
-!data/manifests/.gitkeep
-data/papers/*
-!data/papers/stats/
-Data/
+# Dữ liệu lớn (hàng trăm MB, vượt giới hạn 100 MB/tệp của GitHub): notebook tự tải và tạo lại.
+# Chỉ giữ thống kê dữ liệu bài nghiên cứu (Data/papers/stats) và các tệp .gitkeep.
+Data/cache/
+Data/raw/*
+!Data/raw/.gitkeep
+Data/processed/*
+!Data/processed/.gitkeep
+Data/manifests/*
+!Data/manifests/.gitkeep
+Data/papers/*
+!Data/papers/stats/
 
-# Mô hình: chỉ giữ gói đã đóng gói mà web dùng (Model/artifacts/sciclass); kết quả và các lần chạy ở trên máy
+# Mô hình: chỉ giữ gói đã đóng gói mà web dùng (Model/artifacts/sciclass) và kết quả mới nhất (Model/results); các lần chạy cũ ở trên máy
 Model/runs/
-Model/results/
 Model/artifacts/*
 !Model/artifacts/sciclass/
 

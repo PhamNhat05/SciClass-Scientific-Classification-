@@ -1,0 +1,481 @@
+﻿split,journal_name,field_name,accuracy,papers
+test,Accounting and Auditing Journal,Khoa học xã hội,1.0,6
+test,Can Tho University Journal of Science,Khoa học kỹ thuật và công nghệ,0.5833333333333334,12
+test,Can Tho University Journal of Science,Khoa học nhân văn,0.75,4
+test,Can Tho University Journal of Science,Khoa học nông nghiệp,0.8947368421052632,19
+test,Can Tho University Journal of Science,Khoa học tự nhiên,0.9,20
+test,Can Tho University Journal of Science,Khoa học xã hội,0.6666666666666666,3
+test,Can Tho University Journal of Science,"Khoa học y, dược",0.0,1
+test,Dalat University Journal of Science,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Dalat University Journal of Science,Khoa học nhân văn,1.0,1
+test,Dalat University Journal of Science,Khoa học nông nghiệp,1.0,1
+test,Dalat University Journal of Science,Khoa học xã hội,1.0,2
+test,Dong Thap University Journal of Science,Khoa học kỹ thuật và công nghệ,0.75,4
+test,Dong Thap University Journal of Science,Khoa học nhân văn,1.0,9
+test,Dong Thap University Journal of Science,Khoa học nông nghiệp,0.75,4
+test,Dong Thap University Journal of Science,Khoa học tự nhiên,0.8333333333333334,18
+test,Dong Thap University Journal of Science,Khoa học xã hội,0.8461538461538461,13
+test,HUE UNIVERSITY JOURNAL OF SCIENCE EARTH SCIENCE AND ENVIRONMENT,Khoa học tự nhiên,0.0,1
+test,HUE UNIVERSITY JOURNAL OF SCIENCE ECONOMICS AND DEVELOPMENT,Khoa học kỹ thuật và công nghệ,1.0,4
+test,HUE UNIVERSITY JOURNAL OF SCIENCE ECONOMICS AND DEVELOPMENT,Khoa học nhân văn,1.0,1
+test,HUE UNIVERSITY JOURNAL OF SCIENCE ECONOMICS AND DEVELOPMENT,Khoa học nông nghiệp,0.8620689655172413,29
+test,HUE UNIVERSITY JOURNAL OF SCIENCE ECONOMICS AND DEVELOPMENT,Khoa học tự nhiên,0.9,20
+test,HUE UNIVERSITY JOURNAL OF SCIENCE ECONOMICS AND DEVELOPMENT,Khoa học xã hội,0.8571428571428571,7
+test,HUE UNIVERSITY JOURNAL OF SCIENCE ECONOMICS AND DEVELOPMENT,"Khoa học y, dược",0.0,1
+test,HUE UNIVERSITY JOURNAL OF SCIENCE NATURAL SCIENCE,Khoa học kỹ thuật và công nghệ,0.8,5
+test,HUE UNIVERSITY JOURNAL OF SCIENCE NATURAL SCIENCE,Khoa học nông nghiệp,1.0,2
+test,HUE UNIVERSITY JOURNAL OF SCIENCE NATURAL SCIENCE,Khoa học tự nhiên,1.0,6
+test,HUE UNIVERSITY JOURNAL OF SCIENCE SOCIAL SCIENCES AND HUMANITIES,Khoa học nhân văn,0.9444444444444444,18
+test,HUE UNIVERSITY JOURNAL OF SCIENCE SOCIAL SCIENCES AND HUMANITIES,Khoa học nông nghiệp,1.0,3
+test,HUE UNIVERSITY JOURNAL OF SCIENCE SOCIAL SCIENCES AND HUMANITIES,Khoa học xã hội,0.7142857142857143,14
+test,HUE UNIVERSITY JOURNAL OF SCIENCE TECHNIQUES AND TECHNOLOGY,Khoa học kỹ thuật và công nghệ,0.75,4
+test,HUE UNIVERSITY JOURNAL OF SCIENCE TECHNIQUES AND TECHNOLOGY,Khoa học tự nhiên,1.0,3
+test,Heavy metals and arsenic concentrations in water agricultural soil and rice in Ngan Son district Bac Kan province Vietnam,Khoa học kỹ thuật và công nghệ,0.0,2
+test,Heavy metals and arsenic concentrations in water agricultural soil and rice in Ngan Son district Bac Kan province Vietnam,"Khoa học y, dược",0.0,1
+test,Hoa Binh University Journal of Science and Technology,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Hoa Binh University Journal of Science and Technology,Khoa học nhân văn,1.0,2
+test,Hoa Binh University Journal of Science and Technology,Khoa học xã hội,1.0,3
+test,Hoa Binh University Journal of Science and Technology,"Khoa học y, dược",1.0,1
+test,JOURNAL OF CONTROL VACCINES AND BIOLOGICALS,Khoa học kỹ thuật và công nghệ,0.0,1
+test,JOURNAL OF CONTROL VACCINES AND BIOLOGICALS,Khoa học tự nhiên,0.75,4
+test,JOURNAL OF CONTROL VACCINES AND BIOLOGICALS,"Khoa học y, dược",0.6666666666666666,3
+test,JOURNAL OF ETHNIC MINORITIES RESEARCH,Khoa học nhân văn,0.6666666666666666,3
+test,JOURNAL OF ETHNIC MINORITIES RESEARCH,Khoa học xã hội,1.0,2
+test,Journal of 108 - Clinical Medicine and Phamarcy,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Journal of 108 - Clinical Medicine and Phamarcy,Khoa học tự nhiên,1.0,1
+test,Journal of 108 - Clinical Medicine and Phamarcy,"Khoa học y, dược",1.0,40
+test,Journal of Clinical Medicine- Hue Central Hospital,Khoa học tự nhiên,1.0,1
+test,Journal of Construction,Khoa học kỹ thuật và công nghệ,1.0,4
+test,Journal of Construction,Khoa học tự nhiên,0.0,2
+test,Journal of Construction,Khoa học xã hội,0.5,2
+test,Journal of Finance & Accounting Research,Khoa học kỹ thuật và công nghệ,0.6666666666666666,3
+test,Journal of Finance & Accounting Research,Khoa học tự nhiên,0.0,1
+test,Journal of Finance & Accounting Research,Khoa học xã hội,1.0,18
+test,Journal of Forestry Science and Technology,Khoa học nông nghiệp,1.0,1
+test,Journal of Forestry Science and Technology,Khoa học tự nhiên,1.0,1
+test,Journal of Health and Development Studies,"Khoa học y, dược",0.8,5
+test,Journal of Hydro-meteorology,Khoa học kỹ thuật và công nghệ,0.5714285714285714,7
+test,Journal of Hydro-meteorology,Khoa học nông nghiệp,0.5,6
+test,Journal of Hydro-meteorology,Khoa học tự nhiên,0.9830508474576272,59
+test,Journal of Hydro-meteorology,Khoa học xã hội,0.0,1
+test,Journal of Measurement Control and Automation,Khoa học kỹ thuật và công nghệ,1.0,2
+test,Journal of Military Science and Technology,Khoa học kỹ thuật và công nghệ,0.8857142857142857,35
+test,Journal of Military Science and Technology,Khoa học nông nghiệp,0.0,2
+test,Journal of Military Science and Technology,Khoa học tự nhiên,0.6363636363636364,11
+test,Journal of Science & Technology University of Economics - Technology for Industries,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Journal of Science Educational Science,Khoa học nhân văn,1.0,1
+test,Journal of Science Social Science,Khoa học nhân văn,1.0,2
+test,Journal of Science Social Science,Khoa học xã hội,0.5,2
+test,Journal of Science Technology and Engineering Mien Tay Construction University,Khoa học kỹ thuật và công nghệ,1.0,6
+test,Journal of Science Technology and Engineering Mien Tay Construction University,Khoa học tự nhiên,1.0,1
+test,Journal of Science and Development Economics,Khoa học kỹ thuật và công nghệ,0.8,5
+test,Journal of Science and Development Economics,Khoa học nhân văn,1.0,1
+test,Journal of Science and Development Economics,Khoa học nông nghiệp,1.0,1
+test,Journal of Science and Development Economics,Khoa học tự nhiên,1.0,2
+test,Journal of Science and Development Economics,Khoa học xã hội,0.5,2
+test,Journal of Science and Development Economics,"Khoa học y, dược",0.0,1
+test,Journal of Science and Education,Khoa học xã hội,1.0,3
+test,Journal of Science and Technique,Khoa học kỹ thuật và công nghệ,1.0,3
+test,Journal of Science and Technique,Khoa học tự nhiên,0.0,1
+test,Journal of Science and Technology,Khoa học kỹ thuật và công nghệ,0.9,10
+test,Journal of Science and Technology,Khoa học nhân văn,0.5,2
+test,Journal of Science and Technology,Khoa học nông nghiệp,1.0,2
+test,Journal of Science and Technology,Khoa học tự nhiên,0.8,10
+test,Journal of Science and Technology,Khoa học xã hội,1.0,12
+test,Journal of Science and Technology,"Khoa học y, dược",0.5,2
+test,Journal of Science and Technology - HaUI,Khoa học kỹ thuật và công nghệ,1.0,9
+test,Journal of Science and Technology - HaUI,Khoa học tự nhiên,0.5,4
+test,Journal of Science and Technology - HaUI,Khoa học xã hội,1.0,1
+test,Journal of Science and Technology - HaUI,"Khoa học y, dược",1.0,1
+test,Journal of Science and Technology - IUH,Khoa học kỹ thuật và công nghệ,0.8823529411764706,17
+test,Journal of Science and Technology - IUH,Khoa học nhân văn,1.0,2
+test,Journal of Science and Technology - IUH,Khoa học nông nghiệp,1.0,1
+test,Journal of Science and Technology - IUH,Khoa học tự nhiên,0.7894736842105263,19
+test,Journal of Science and Technology - IUH,Khoa học xã hội,1.0,4
+test,Journal of Science and Technology - IUH,"Khoa học y, dược",0.0,1
+test,Journal of Science and Technology on Information security,Khoa học tự nhiên,1.0,6
+test,Journal of Scientific training and Sports coaching,Khoa học xã hội,1.0,1
+test,Journal of Thu Dau Mot University,Khoa học kỹ thuật và công nghệ,1.0,5
+test,Journal of Thu Dau Mot University,Khoa học nhân văn,1.0,2
+test,Journal of Thu Dau Mot University,Khoa học nông nghiệp,0.6666666666666666,3
+test,Journal of Thu Dau Mot University,Khoa học tự nhiên,0.42857142857142855,7
+test,Journal of Thu Dau Mot University,Khoa học xã hội,0.9090909090909091,11
+test,Journal of Thu Dau Mot University,"Khoa học y, dược",0.5,2
+test,Journal of Traditional and Development,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Journal of Traditional and Development,Khoa học xã hội,1.0,2
+test,Journal of Vietnamese Environment,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Journal of Vietnamese Environment,Khoa học nhân văn,0.0,1
+test,Journal of Vietnamese Environment,Khoa học tự nhiên,1.0,3
+test,Journal of Vietnamese Environment,Khoa học xã hội,0.0,1
+test,Journal on Information Technologies & Communications,Khoa học tự nhiên,1.0,2
+test,Khoa Học Công Giáo và Đời Sống,Khoa học nhân văn,1.0,8
+test,Khoa Học Công Giáo và Đời Sống,Khoa học tự nhiên,0.0,1
+test,Ministry of Science and Technology Vietnam,Khoa học kỹ thuật và công nghệ,1.0,1
+test,"Nghiên cứu Con người (nay là Tạp chí Nghiên cứu Con người, Gia đình và Giới)",Khoa học nhân văn,1.0,1
+test,"Nghiên cứu Con người (nay là Tạp chí Nghiên cứu Con người, Gia đình và Giới)",Khoa học xã hội,1.0,4
+test,Nghiên cứu Tôn Giáo,Khoa học nhân văn,0.8,5
+test,Nghiên cứu Tôn Giáo,Khoa học xã hội,1.0,1
+test,Nghiên cứu Địa lý nhân văn,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Nghiên cứu Địa lý nhân văn,Khoa học nông nghiệp,1.0,2
+test,Nghiên cứu Địa lý nhân văn,Khoa học tự nhiên,0.6666666666666666,3
+test,Nghiên cứu Địa lý nhân văn,Khoa học xã hội,1.0,4
+test,PROCEEDINGS,Khoa học xã hội,1.0,1
+test,Petrovietnam Journal,Khoa học kỹ thuật và công nghệ,0.875,8
+test,Petrovietnam Journal,Khoa học tự nhiên,0.3333333333333333,3
+test,Pham Ngoc Thach Journal of Medicine and Pharmacy,"Khoa học y, dược",1.0,4
+test,Phát triển bền vững Vùng,Khoa học nông nghiệp,0.3333333333333333,3
+test,Phát triển bền vững Vùng,Khoa học xã hội,0.875,8
+test,Political Theory Journal,Khoa học nhân văn,0.75,4
+test,Political Theory Journal,Khoa học xã hội,1.0,15
+test,SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY,Khoa học kỹ thuật và công nghệ,0.5,6
+test,SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY,Khoa học nhân văn,0.875,8
+test,SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY,Khoa học nông nghiệp,0.8,5
+test,SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY,Khoa học tự nhiên,0.875,8
+test,SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY,Khoa học xã hội,0.6666666666666666,9
+test,TAP CHI SINH HOC,Khoa học tự nhiên,1.0,1
+test,TNU Journal of Science and Technology,Khoa học kỹ thuật và công nghệ,0.7727272727272727,22
+test,TNU Journal of Science and Technology,Khoa học nhân văn,0.9166666666666666,12
+test,TNU Journal of Science and Technology,Khoa học nông nghiệp,0.5,4
+test,TNU Journal of Science and Technology,Khoa học tự nhiên,0.75,16
+test,TNU Journal of Science and Technology,Khoa học xã hội,0.8333333333333334,6
+test,TNU Journal of Science and Technology,"Khoa học y, dược",0.3333333333333333,3
+test,Tap chi Moi truong,Khoa học kỹ thuật và công nghệ,0.75,4
+test,Tap chi Moi truong,Khoa học nông nghiệp,0.0,2
+test,Tap chi Moi truong,Khoa học xã hội,1.0,1
+test,Tay Nguyen Journal of Science,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tay Nguyen Journal of Science,Khoa học nhân văn,1.0,3
+test,Tay Nguyen Journal of Science,Khoa học nông nghiệp,0.0,2
+test,Tay Nguyen Journal of Science,Khoa học tự nhiên,1.0,3
+test,Tay Nguyen Journal of Science,Khoa học xã hội,0.6666666666666666,3
+test,Tay Nguyen Journal of Science,"Khoa học y, dược",0.6666666666666666,3
+test,Technical Education Science/Giáo dục Kỹ thuật,Khoa học kỹ thuật và công nghệ,1.0,14
+test,Technical Education Science/Giáo dục Kỹ thuật,Khoa học tự nhiên,0.3333333333333333,3
+test,Technical Education Science/Giáo dục Kỹ thuật,Khoa học xã hội,1.0,1
+test,The Transport and Communications Science Journal,Khoa học kỹ thuật và công nghệ,0.9696969696969697,33
+test,The University of Danang - Journal of Science and Technology,Khoa học kỹ thuật và công nghệ,1.0,5
+test,The University of Danang - Journal of Science and Technology,Khoa học nhân văn,1.0,7
+test,The University of Danang - Journal of Science and Technology,Khoa học xã hội,1.0,2
+test,Thông tin Khoa học xã hội,Khoa học nông nghiệp,1.0,1
+test,Thông tin Khoa học xã hội,Khoa học xã hội,0.8,5
+test,Triết học,Khoa học nhân văn,0.3333333333333333,3
+test,TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC QUỐC TẾ HỒNG BÀNG,Khoa học kỹ thuật và công nghệ,0.5,2
+test,TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC QUỐC TẾ HỒNG BÀNG,Khoa học nhân văn,0.6666666666666666,3
+test,TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC QUỐC TẾ HỒNG BÀNG,Khoa học nông nghiệp,0.0,2
+test,TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC QUỐC TẾ HỒNG BÀNG,Khoa học tự nhiên,1.0,4
+test,TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC QUỐC TẾ HỒNG BÀNG,Khoa học xã hội,1.0,2
+test,TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC QUỐC TẾ HỒNG BÀNG,"Khoa học y, dược",0.9444444444444444,18
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KHOA HỌC XÃ HỘI,Khoa học kỹ thuật và công nghệ,1.0,1
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KHOA HỌC XÃ HỘI,Khoa học nhân văn,1.0,3
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KHOA HỌC XÃ HỘI,Khoa học tự nhiên,0.0,2
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KHOA HỌC XÃ HỘI,Khoa học xã hội,1.0,3
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KINH TẾ VÀ QUẢN TRỊ KINH DOANH,Khoa học nông nghiệp,0.3333333333333333,3
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KINH TẾ VÀ QUẢN TRỊ KINH DOANH,Khoa học tự nhiên,0.0,3
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KINH TẾ VÀ QUẢN TRỊ KINH DOANH,Khoa học xã hội,0.9375,16
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KỸ THUẬT VÀ CÔNG NGHỆ,Khoa học kỹ thuật và công nghệ,0.8,5
+test,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KỸ THUẬT VÀ CÔNG NGHỆ,Khoa học tự nhiên,1.0,2
+test,TẠP CHÍ KINH TẾ - CÔNG NGHIỆP,Khoa học kỹ thuật và công nghệ,1.0,2
+test,TẠP CHÍ KINH TẾ - CÔNG NGHIỆP,Khoa học xã hội,1.0,2
+test,TẠP CHÍ PHÁP LUẬT VÀ THỰC TIỄN,Khoa học kỹ thuật và công nghệ,0.0,1
+test,TẠP CHÍ PHÁP LUẬT VÀ THỰC TIỄN,Khoa học xã hội,1.0,1
+test,TẠP CHÍ PHÒNG CHỐNG BỆNH SỐT RÉT VÀ CÁC BỆNH KÝ SINH TRÙNG,"Khoa học y, dược",0.75,4
+test,Tạp Chí Khoa Học - Đại Học Cửu Long,Khoa học nhân văn,1.0,1
+test,Tạp chí Công nghiệp Kinh tế và Quản lý,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Công nghiệp Kinh tế và Quản lý,Khoa học xã hội,1.0,2
+test,Tạp chí Công nghệ Ngân hàng,Khoa học tự nhiên,0.0,1
+test,Tạp chí Công nghệ Ngân hàng,Khoa học xã hội,1.0,11
+test,Tạp chí Da liễu học Việt Nam,Khoa học tự nhiên,1.0,1
+test,Tạp chí Da liễu học Việt Nam,"Khoa học y, dược",1.0,9
+test,Tạp chí Dinh dưỡng và Thực phẩm,Khoa học kỹ thuật và công nghệ,0.6666666666666666,3
+test,Tạp chí Dinh dưỡng và Thực phẩm,Khoa học nông nghiệp,0.0,1
+test,Tạp chí Dinh dưỡng và Thực phẩm,Khoa học tự nhiên,1.0,1
+test,Tạp chí Dinh dưỡng và Thực phẩm,"Khoa học y, dược",0.8,10
+test,Tạp chí Dân tộc học và Tôn giáo học,Khoa học nhân văn,1.0,1
+test,Tạp chí Giáo chức,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Giáo chức,Khoa học nhân văn,0.8888888888888888,9
+test,Tạp chí Giáo chức,Khoa học tự nhiên,0.75,4
+test,Tạp chí Giáo chức,Khoa học xã hội,0.9285714285714286,14
+test,Tạp chí Khoa học,Khoa học kỹ thuật và công nghệ,1.0,5
+test,Tạp chí Khoa học,Khoa học nhân văn,0.7407407407407407,27
+test,Tạp chí Khoa học,Khoa học nông nghiệp,0.5,2
+test,Tạp chí Khoa học,Khoa học tự nhiên,0.9,20
+test,Tạp chí Khoa học,Khoa học xã hội,0.85,20
+test,Tạp chí Khoa học,"Khoa học y, dược",0.3333333333333333,3
+test,Tạp chí Khoa học - Công nghệ Thủy Sản Trường Đại học Nha Trang,Khoa học kỹ thuật và công nghệ,1.0,6
+test,Tạp chí Khoa học - Công nghệ Thủy Sản Trường Đại học Nha Trang,Khoa học nông nghiệp,0.9714285714285714,35
+test,Tạp chí Khoa học - Công nghệ Thủy Sản Trường Đại học Nha Trang,Khoa học tự nhiên,0.5,2
+test,Tạp chí Khoa học - Công nghệ Thủy Sản Trường Đại học Nha Trang,"Khoa học y, dược",0.6666666666666666,3
+test,Tạp chí Khoa học - Trường Đại học Sư phạm TP Hồ Chí Minh,Khoa học nông nghiệp,0.5,2
+test,Tạp chí Khoa học - Trường Đại học Sư phạm TP Hồ Chí Minh,Khoa học xã hội,1.0,1
+test,Tạp chí Khoa học - Trường Đại học Thủ đô Hà Nội: Khoa học Xã hội và Giáo dục,Khoa học nhân văn,0.6666666666666666,3
+test,Tạp chí Khoa học - Trường Đại học Thủ đô Hà Nội: Khoa học Xã hội và Giáo dục,Khoa học xã hội,1.0,4
+test,Tạp chí Khoa học - Trường Đại học Thủ đô Hà Nội: Khoa học Xã hội và Giáo dục,"Khoa học y, dược",0.0,1
+test,Tạp chí Khoa học Biến đổi khí hậu,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Khoa học Biến đổi khí hậu,Khoa học tự nhiên,0.8888888888888888,9
+test,Tạp chí Khoa học Công nghệ Hàng hải,Khoa học kỹ thuật và công nghệ,0.9285714285714286,14
+test,Tạp chí Khoa học Công nghệ Xây dựng (KHCNXD) - ĐHXDHN,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Khoa học HUFLIT,Khoa học nhân văn,0.6666666666666666,3
+test,Tạp chí Khoa học HUFLIT,Khoa học tự nhiên,1.0,3
+test,Tạp chí Khoa học HUFLIT,Khoa học xã hội,1.0,3
+test,Tạp chí Khoa học Kiến trúc & Xây dựng,Khoa học kỹ thuật và công nghệ,1.0,15
+test,Tạp chí Khoa học Kiến trúc & Xây dựng,Khoa học nhân văn,0.75,4
+test,Tạp chí Khoa học Kiến trúc & Xây dựng,Khoa học nông nghiệp,0.0,1
+test,Tạp chí Khoa học Kiến trúc & Xây dựng,Khoa học tự nhiên,0.0,1
+test,Tạp chí Khoa học Kiến trúc & Xây dựng,Khoa học xã hội,0.0,4
+test,Tạp chí Khoa học Kiểm sát,Khoa học nông nghiệp,0.0,1
+test,Tạp chí Khoa học Kiểm sát,Khoa học xã hội,1.0,8
+test,Tạp chí Khoa học Lâm nghiệp,Khoa học nông nghiệp,0.9090909090909091,11
+test,Tạp chí Khoa học Lâm nghiệp,Khoa học tự nhiên,1.0,7
+test,Tạp chí Khoa học Lạc Hồng,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Khoa học Lạc Hồng,Khoa học xã hội,1.0,3
+test,Tạp chí Khoa học Ngoại ngữ,Khoa học nhân văn,0.9090909090909091,11
+test,Tạp chí Khoa học Quản lý và Kinh tế,Khoa học xã hội,1.0,2
+test,Tạp chí Khoa học Thương mại,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Khoa học Thương mại,Khoa học nông nghiệp,0.0,2
+test,Tạp chí Khoa học Thương mại,Khoa học tự nhiên,1.0,1
+test,Tạp chí Khoa học Thương mại,Khoa học xã hội,1.0,7
+test,Tạp chí Khoa học Trường Đại học Bà Rịa - Vũng Tàu,Khoa học tự nhiên,1.0,1
+test,Tạp chí Khoa học Trường Đại học Mở Hà Nội,Khoa học kỹ thuật và công nghệ,1.0,4
+test,Tạp chí Khoa học Trường Đại học Mở Hà Nội,Khoa học nhân văn,1.0,8
+test,Tạp chí Khoa học Trường Đại học Mở Hà Nội,Khoa học nông nghiệp,0.0,1
+test,Tạp chí Khoa học Trường Đại học Mở Hà Nội,Khoa học tự nhiên,0.4444444444444444,9
+test,Tạp chí Khoa học Trường Đại học Mở Hà Nội,Khoa học xã hội,0.6923076923076923,13
+test,Tạp chí Khoa học Trường Đại học Mở Hà Nội,"Khoa học y, dược",0.5,2
+test,Tạp chí Khoa học Trường Đại học Phan Thiết,Khoa học tự nhiên,0.0,1
+test,Tạp chí Khoa học Trường Đại học Trưng Vương,Khoa học tự nhiên,0.0,1
+test,Tạp chí Khoa học Tài nguyên và Môi trường,Khoa học kỹ thuật và công nghệ,1.0,4
+test,Tạp chí Khoa học Tài nguyên và Môi trường,Khoa học nông nghiệp,1.0,3
+test,Tạp chí Khoa học Tài nguyên và Môi trường,Khoa học tự nhiên,0.7142857142857143,7
+test,Tạp chí Khoa học Tài nguyên và Môi trường,Khoa học xã hội,0.0,1
+test,Tạp chí Khoa học Xã hội và Nhân văn (VNU Journal of Social Sciences and Humanities),Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Khoa học Xã hội và Nhân văn (VNU Journal of Social Sciences and Humanities),Khoa học nhân văn,1.0,16
+test,Tạp chí Khoa học Xã hội và Nhân văn (VNU Journal of Social Sciences and Humanities),Khoa học nông nghiệp,1.0,1
+test,Tạp chí Khoa học Xã hội và Nhân văn (VNU Journal of Social Sciences and Humanities),Khoa học xã hội,0.6428571428571429,14
+test,Tạp chí Khoa học pháp lý Việt Nam.,Khoa học xã hội,1.0,3
+test,Tạp chí Khoa học thể thao,Khoa học xã hội,1.0,2
+test,Tạp chí Khoa học thể thao,"Khoa học y, dược",0.5,2
+test,Tạp chí Khoa học và Công Nghệ,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Khoa học và Công Nghệ,Khoa học tự nhiên,0.5,4
+test,Tạp chí Khoa học và Công Nghệ,Khoa học xã hội,0.0,1
+test,Tạp chí Khoa học và Công nghệ - Trường Đại học Quảng Bình,Khoa học kỹ thuật và công nghệ,1.0,6
+test,Tạp chí Khoa học và Công nghệ - Trường Đại học Quảng Bình,Khoa học nhân văn,0.9090909090909091,11
+test,Tạp chí Khoa học và Công nghệ - Trường Đại học Quảng Bình,Khoa học nông nghiệp,0.6666666666666666,6
+test,Tạp chí Khoa học và Công nghệ - Trường Đại học Quảng Bình,Khoa học tự nhiên,0.7142857142857143,7
+test,Tạp chí Khoa học và Công nghệ - Trường Đại học Quảng Bình,Khoa học xã hội,0.875,8
+test,Tạp chí Khoa học và Công nghệ Cần Thơ,Khoa học tự nhiên,1.0,1
+test,Tạp chí Khoa học và Công nghệ Cần Thơ,"Khoa học y, dược",0.0,1
+test,Tạp chí Khoa học và Công nghệ Lâm nghiệp,Khoa học kỹ thuật và công nghệ,0.8571428571428571,14
+test,Tạp chí Khoa học và Công nghệ Lâm nghiệp,Khoa học nhân văn,1.0,1
+test,Tạp chí Khoa học và Công nghệ Lâm nghiệp,Khoa học nông nghiệp,0.75,20
+test,Tạp chí Khoa học và Công nghệ Lâm nghiệp,Khoa học tự nhiên,0.9,30
+test,Tạp chí Khoa học và Công nghệ Lâm nghiệp,Khoa học xã hội,0.5,2
+test,Tạp chí Khoa học và Công nghệ Thủy lợi,Khoa học kỹ thuật và công nghệ,0.75,4
+test,Tạp chí Khoa học và Công nghệ Thủy lợi,Khoa học nông nghiệp,1.0,1
+test,Tạp chí Khoa học và Công nghệ Thủy lợi,Khoa học tự nhiên,0.8,10
+test,Tạp chí Khoa học và Công nghệ Trường Đại học Hùng Vương,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Khoa học và Công nghệ Trường Đại học Hùng Vương,Khoa học nông nghiệp,1.0,4
+test,Tạp chí Khoa học và Công nghệ Trường Đại học Hùng Vương,Khoa học tự nhiên,1.0,1
+test,Tạp chí Khoa học và Công nghệ Trường Đại học Hùng Vương,Khoa học xã hội,0.75,4
+test,Tạp chí Khoa học và Công nghệ Trường Đại học Phạm Văn Đồng,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Khoa học và Công nghệ Trường Đại học Phạm Văn Đồng,Khoa học tự nhiên,1.0,1
+test,Tạp chí Khoa học và Công nghệ Trường Đại học Phạm Văn Đồng,Khoa học xã hội,1.0,2
+test,Tạp chí Khoa học và Công nghệ Y Dược,"Khoa học y, dược",1.0,2
+test,Tạp chí Khoa học và Công nghệ nhiệt đới,Khoa học kỹ thuật và công nghệ,1.0,4
+test,Tạp chí Khoa học và Công nghệ nhiệt đới,Khoa học nông nghiệp,0.0,1
+test,Tạp chí Khoa học và Công nghệ nhiệt đới,Khoa học tự nhiên,0.8333333333333334,6
+test,Tạp chí Khoa học và Công nghệ nhiệt đới,Khoa học xã hội,1.0,1
+test,Tạp chí Khoa học và Công nghệ- Đại học Công nghệ Đồng Nai,Khoa học tự nhiên,0.0,1
+test,Tạp chí Khoa học và công nghệ - Trường Đại học Thành Đông,Khoa học nông nghiệp,1.0,1
+test,Tạp chí Khoa học và công nghệ - Trường Đại học Thành Đông,Khoa học xã hội,1.0,1
+test,Tạp chí Khoa học và công nghệ nông nghiệp Trường Đại học Nông Lâm Huế,Khoa học kỹ thuật và công nghệ,0.8,5
+test,Tạp chí Khoa học và công nghệ nông nghiệp Trường Đại học Nông Lâm Huế,Khoa học nông nghiệp,0.7333333333333333,15
+test,Tạp chí Khoa học và công nghệ nông nghiệp Trường Đại học Nông Lâm Huế,Khoa học tự nhiên,0.6666666666666666,6
+test,Tạp chí Khoa học và công nghệ nông nghiệp Trường Đại học Nông Lâm Huế,Khoa học xã hội,0.0,3
+test,Tạp chí Khoa học và công nghệ nông nghiệp Trường Đại học Nông Lâm Huế,"Khoa học y, dược",0.3333333333333333,3
+test,Tạp chí Khoa học xã hội Thành phố Hồ Chí Minh,Khoa học nhân văn,0.6666666666666666,3
+test,Tạp chí Khoa học xã hội Thành phố Hồ Chí Minh,Khoa học xã hội,1.0,1
+test,Tạp chí Khoa học Điều dưỡng,Khoa học xã hội,0.0,4
+test,Tạp chí Khoa học Điều dưỡng,"Khoa học y, dược",0.9166666666666666,12
+test,Tạp chí Khoa học Đo đạc và Bản đồ,Khoa học kỹ thuật và công nghệ,0.7333333333333333,15
+test,Tạp chí Khoa học Đo đạc và Bản đồ,Khoa học nhân văn,0.0,1
+test,Tạp chí Khoa học Đo đạc và Bản đồ,Khoa học tự nhiên,0.875,16
+test,Tạp chí Khoa học Đo đạc và Bản đồ,Khoa học xã hội,0.0,1
+test,Tạp chí Khoa học Đại học Công Thương.,Khoa học kỹ thuật và công nghệ,0.8181818181818182,11
+test,Tạp chí Khoa học Đại học Công Thương.,Khoa học nông nghiệp,1.0,1
+test,Tạp chí Khoa học Đại học Công Thương.,Khoa học tự nhiên,1.0,4
+test,Tạp chí Khoa học Đại học Công Thương.,Khoa học xã hội,0.5,2
+test,Tạp chí Khoa học Đại học Hạ Long,Khoa học nhân văn,1.0,1
+test,Tạp chí Khoa học Đại học Văn Hiến,Khoa học nhân văn,1.0,9
+test,Tạp chí Khoa học Đại học Văn Hiến,Khoa học nông nghiệp,1.0,1
+test,Tạp chí Khoa học Đại học Văn Hiến,Khoa học tự nhiên,0.0,1
+test,Tạp chí Khoa học Đại học Văn Hiến,Khoa học xã hội,0.3333333333333333,3
+test,Tạp chí Khoa học Đại học Đông Á,Khoa học kỹ thuật và công nghệ,1.0,2
+test,Tạp chí Khoa học Đại học Đông Á,Khoa học nhân văn,0.6666666666666666,3
+test,Tạp chí Khoa học Đại học Đại Nam,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Khoa học Đại học Đại Nam,Khoa học nhân văn,1.0,1
+test,Tạp chí Khoa học Đại học Đại Nam,Khoa học tự nhiên,0.0,1
+test,Tạp chí Khoa học Đại học Đại Nam,Khoa học xã hội,1.0,1
+test,Tạp chí Khoa học- Trường Đại học Phú Yên,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Khoa học- Trường Đại học Phú Yên,Khoa học nhân văn,1.0,1
+test,Tạp chí Khoa học- Trường Đại học Phú Yên,Khoa học xã hội,1.0,3
+test,Tạp chí Kinh tế - Luật và Ngân hàng,Khoa học tự nhiên,1.0,1
+test,Tạp chí Kinh tế - Luật và Ngân hàng,Khoa học xã hội,0.8888888888888888,9
+test,Tạp chí Kinh tế và Ngân hàng châu Á,Khoa học xã hội,1.0,3
+test,Tạp chí Kinh tế và Phát triển,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Kinh tế và Phát triển,Khoa học nông nghiệp,0.5,2
+test,Tạp chí Kinh tế và Phát triển,Khoa học xã hội,1.0,12
+test,Tạp chí Nghiên cứu Chính sách và Phát triển,Khoa học xã hội,1.0,1
+test,Tạp chí Nghiên cứu Dược và Thông tin Thuốc,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Nghiên cứu Dược và Thông tin Thuốc,Khoa học tự nhiên,0.5,2
+test,Tạp chí Nghiên cứu Dược và Thông tin Thuốc,"Khoa học y, dược",1.0,1
+test,Tạp chí Nghiên cứu Khoa học và Phát triển,Khoa học nhân văn,1.0,2
+test,Tạp chí Nghiên cứu Khoa học và Phát triển,Khoa học tự nhiên,0.0,1
+test,Tạp chí Nghiên cứu Khoa học và Phát triển,Khoa học xã hội,1.0,2
+test,Tạp chí Nghiên cứu Sân khấu và điện ảnh,Khoa học nhân văn,1.0,9
+test,Tạp chí Nghiên cứu Triết học,Khoa học nhân văn,0.6842105263157895,19
+test,Tạp chí Nghiên cứu Triết học,Khoa học xã hội,0.7,10
+test,Tạp chí Nghiên cứu Tài chính - Marketing,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Nghiên cứu Tài chính - Marketing,Khoa học xã hội,1.0,4
+test,Tạp chí Nghiên cứu Y học,Khoa học tự nhiên,0.0,4
+test,Tạp chí Nghiên cứu Y học,Khoa học xã hội,0.0,1
+test,Tạp chí Nghiên cứu Y học,"Khoa học y, dược",0.9444444444444444,36
+test,Tạp chí Nghiên cứu dân tộc,Khoa học nhân văn,0.6666666666666666,6
+test,Tạp chí Nghiên cứu dân tộc,Khoa học nông nghiệp,1.0,1
+test,Tạp chí Nghiên cứu dân tộc,Khoa học tự nhiên,0.0,1
+test,Tạp chí Nghiên cứu dân tộc,Khoa học xã hội,0.8571428571428571,7
+test,Tạp chí Nghiên cứu khoa học kiểm toán,Khoa học xã hội,1.0,5
+test,Tạp chí Nghiên cứu khoa học – Đại học Sao Đỏ,Khoa học kỹ thuật và công nghệ,1.0,3
+test,Tạp chí Nghiên cứu khoa học – Đại học Sao Đỏ,Khoa học xã hội,1.0,3
+test,Tạp chí Nghiên cứu và Thực hành Nhi khoa,Khoa học tự nhiên,1.0,1
+test,Tạp chí Nghiên cứu và Thực hành Nhi khoa,"Khoa học y, dược",1.0,8
+test,Tạp chí Ngôn ngữ và Đời sống,Khoa học nhân văn,0.8333333333333334,6
+test,Tạp chí Nhi khoa,"Khoa học y, dược",0.75,4
+test,Tạp chí Phát triển Khoa học và Công nghệ,Khoa học kỹ thuật và công nghệ,0.8181818181818182,11
+test,Tạp chí Phát triển Khoa học và Công nghệ,Khoa học nhân văn,0.0,1
+test,Tạp chí Phát triển Khoa học và Công nghệ,Khoa học tự nhiên,0.8571428571428571,7
+test,Tạp chí Phát triển Khoa học và Công nghệ,Khoa học xã hội,1.0,1
+test,Tạp chí Phát triển Khoa học và Công nghệ,"Khoa học y, dược",0.0,1
+test,Tạp chí Phòng cháy và chữa cháy điện tử,Khoa học kỹ thuật và công nghệ,1.0,2
+test,Tạp chí Phòng cháy và chữa cháy điện tử,Khoa học xã hội,1.0,4
+test,Tạp chí Phẫu thuật và Tim mạch và Lồng ngực Việt Nam,"Khoa học y, dược",1.0,9
+test,Tạp chí Phụ sản,"Khoa học y, dược",0.8823529411764706,17
+test,Tạp chí Quản Lý Kinh tế,Khoa học xã hội,1.0,2
+test,Tạp chí Sinh hoạt lý luận,Khoa học xã hội,1.0,6
+test,Tạp chí Sinh lý học Việt Nam,"Khoa học y, dược",1.0,5
+test,Tạp chí Sức khỏe và Lão hóa,"Khoa học y, dược",1.0,1
+test,Tạp chí Thông tin khoa học lý luận chính trị - Những vấn đề lý luận phục vụ lãnh đạo,Khoa học nhân văn,0.5,2
+test,Tạp chí Thông tin khoa học lý luận chính trị - Những vấn đề lý luận phục vụ lãnh đạo,Khoa học tự nhiên,0.0,1
+test,Tạp chí Thông tin khoa học lý luận chính trị - Những vấn đề lý luận phục vụ lãnh đạo,Khoa học xã hội,1.0,5
+test,Tạp chí Tim Mạch Học Việt Nam,"Khoa học y, dược",1.0,3
+test,Tạp chí Triết học,Khoa học nhân văn,1.0,2
+test,Tạp chí Triết học và Đời sống,Khoa học nhân văn,1.0,1
+test,Tạp chí Triết học và Đời sống,Khoa học xã hội,1.0,1
+test,Tạp chí Truyền nhiễm Việt Nam,"Khoa học y, dược",1.0,7
+test,Tạp chí Tâm lý học,Khoa học xã hội,1.0,5
+test,Tạp chí Tâm lý học,"Khoa học y, dược",0.0,1
+test,Tạp chí Tổ chức nhà nước,Khoa học nhân văn,0.25,4
+test,Tạp chí Tổ chức nhà nước,Khoa học nông nghiệp,1.0,1
+test,Tạp chí Tổ chức nhà nước,Khoa học xã hội,1.0,10
+test,Tạp chí Việt Nam Hội nhập.,Khoa học nông nghiệp,0.0,1
+test,Tạp chí Việt Nam Hội nhập.,Khoa học xã hội,1.0,9
+test,Tạp chí Vật liệu & Xây dựng - Bộ Xây dựng,Khoa học kỹ thuật và công nghệ,0.9574468085106383,47
+test,Tạp chí Vật liệu & Xây dựng - Bộ Xây dựng,Khoa học nhân văn,0.0,2
+test,Tạp chí Vật liệu & Xây dựng - Bộ Xây dựng,Khoa học tự nhiên,0.6666666666666666,3
+test,Tạp chí Xây dựng và Đô thị,Khoa học kỹ thuật và công nghệ,1.0,9
+test,Tạp chí Xây dựng và Đô thị,Khoa học tự nhiên,0.0,1
+test,Tạp chí Xây dựng và Đô thị,Khoa học xã hội,0.8,5
+test,Tạp chí Y Dược Huế,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Y Dược Huế,Khoa học nhân văn,0.0,1
+test,Tạp chí Y Dược Huế,Khoa học tự nhiên,1.0,1
+test,Tạp chí Y Dược Huế,"Khoa học y, dược",1.0,10
+test,Tạp chí Y Dược Thái Bình,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Y Dược Thái Bình,Khoa học tự nhiên,0.0,1
+test,Tạp chí Y Dược Thái Bình,Khoa học xã hội,0.5,2
+test,Tạp chí Y Dược Thái Bình,"Khoa học y, dược",1.0,7
+test,Tạp chí Y Dược Thực hành 175,Khoa học xã hội,0.5,2
+test,Tạp chí Y Dược Thực hành 175,"Khoa học y, dược",1.0,4
+test,Tạp chí Y Dược học Cần Thơ,Khoa học kỹ thuật và công nghệ,0.0,1
+test,Tạp chí Y Dược học Cần Thơ,Khoa học tự nhiên,1.0,1
+test,Tạp chí Y Dược học Cần Thơ,Khoa học xã hội,1.0,1
+test,Tạp chí Y Dược học Cần Thơ,"Khoa học y, dược",1.0,33
+test,Tạp chí Y Dược Đại học Y Khoa Vinh,"Khoa học y, dược",0.6666666666666666,3
+test,Tạp chí Y học Cộng đồng,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Y học Cộng đồng,Khoa học tự nhiên,0.6666666666666666,3
+test,Tạp chí Y học Cộng đồng,Khoa học xã hội,0.3333333333333333,6
+test,Tạp chí Y học Cộng đồng,"Khoa học y, dược",0.9354838709677419,31
+test,Tạp chí Y học Dự phòng,Khoa học kỹ thuật và công nghệ,0.5,2
+test,Tạp chí Y học Dự phòng,Khoa học tự nhiên,0.3333333333333333,3
+test,Tạp chí Y học Dự phòng,Khoa học xã hội,0.25,4
+test,Tạp chí Y học Dự phòng,"Khoa học y, dược",0.9285714285714286,28
+test,Tạp chí Y học Quân sự,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Tạp chí Y học Quân sự,Khoa học nhân văn,0.0,1
+test,Tạp chí Y học Quân sự,Khoa học tự nhiên,0.5,4
+test,Tạp chí Y học Quân sự,"Khoa học y, dược",1.0,20
+test,Tạp chí Y học Thảm hoạ và Bỏng,"Khoa học y, dược",1.0,6
+test,Tạp chí Y học Việt Nam,Khoa học tự nhiên,0.0,1
+test,Tạp chí Y học Việt Nam,Khoa học xã hội,0.5,2
+test,Tạp chí Y học Việt Nam,"Khoa học y, dược",0.9487179487179487,39
+test,Tạp chí Y học lâm sàng Bệnh viện Trung Ương Huế,"Khoa học y, dược",1.0,21
+test,Tạp chí Y tế Công cộng,"Khoa học y, dược",1.0,1
+test,Tạp chí khoa học Chăn nuôi và Thú y,Khoa học nông nghiệp,1.0,2
+test,Tạp chí khoa học Chăn nuôi và Thú y,Khoa học tự nhiên,1.0,1
+test,Tạp chí Điện tử về Nông nghiệp và Môi trường,Khoa học kỹ thuật và công nghệ,0.8181818181818182,11
+test,Tạp chí Điện tử về Nông nghiệp và Môi trường,Khoa học nông nghiệp,0.8888888888888888,18
+test,Tạp chí Điện tử về Nông nghiệp và Môi trường,Khoa học tự nhiên,0.8888888888888888,27
+test,Tạp chí Điện tử về Nông nghiệp và Môi trường,Khoa học xã hội,0.0,1
+test,Tạp chí Điện tử về Nông nghiệp và Môi trường,"Khoa học y, dược",1.0,1
+test,Tạp chí Địa chất,Khoa học tự nhiên,0.0,1
+test,Tạp chí điện tử Khoa học và Công nghệ Giao thông,Khoa học kỹ thuật và công nghệ,0.9411764705882353,17
+test,Tạp chí điện tử Khoa học và Công nghệ Giao thông,Khoa học tự nhiên,1.0,2
+test,Tạp chí điện tử Khoa học và Công nghệ Giao thông,Khoa học xã hội,1.0,2
+test,Tạp chí điện tử Khoa học và Công nghệ QUI,Khoa học kỹ thuật và công nghệ,1.0,2
+test,Tạp chí điện tử Khoa học và Công nghệ QUI,Khoa học tự nhiên,0.0,1
+test,Tạp chí điện tử tiếng việt,Khoa học nhân văn,0.6666666666666666,3
+test,Tạp chí điện tử tiếng việt,Khoa học tự nhiên,1.0,1
+test,Tạp chí điện tử tiếng việt,Khoa học xã hội,0.9444444444444444,18
+test,Tập san Khoa học và kỹ thuật trường Đại học Bình Dương,Khoa học kỹ thuật và công nghệ,1.0,2
+test,Tập san Khoa học và kỹ thuật trường Đại học Bình Dương,Khoa học tự nhiên,1.0,2
+test,Tập san Khoa học và kỹ thuật trường Đại học Bình Dương,Khoa học xã hội,0.6666666666666666,3
+test,VNU JOURNAL OF ECONOMICS AND BUSINESS,Khoa học kỹ thuật và công nghệ,1.0,1
+test,VNU JOURNAL OF ECONOMICS AND BUSINESS,Khoa học xã hội,0.8333333333333334,6
+test,VNU Journal of Foreign Studies,Khoa học nhân văn,1.0,8
+test,VNU Journal of Foreign Studies,Khoa học xã hội,0.5,2
+test,VNU Journal of Science Earth and Environmental Sciences,Khoa học tự nhiên,0.0,1
+test,VNU Journal of Science Economics and Business,Khoa học xã hội,1.0,1
+test,VNU Journal of Science Medical and Pharmaceutical Sciences,Khoa học tự nhiên,1.0,1
+test,VNU Journal of Science Natural Sciences and Technology,Khoa học kỹ thuật và công nghệ,1.0,1
+test,VNU Journal of Science Policy and Management Studies,Khoa học xã hội,1.0,1
+test,Viet Nam Journal of Traditional Medicine and Pharmacy,Khoa học tự nhiên,0.6666666666666666,3
+test,Viet Nam Journal of Traditional Medicine and Pharmacy,"Khoa học y, dược",0.8333333333333334,6
+test,Vietnam Institute for Building Science and Technology,Khoa học kỹ thuật và công nghệ,1.0,3
+test,Vietnam Journal of Diabetes and Endocrinology,"Khoa học y, dược",0.8333333333333334,6
+test,Vietnam Journal of Endolaparoscopic Surgery,"Khoa học y, dược",1.0,10
+test,Vietnam Journal of Marine Science and Technology,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Vietnam Journal of Marine Science and Technology,Khoa học nông nghiệp,0.5,2
+test,Vietnam Journal of Marine Science and Technology,Khoa học tự nhiên,1.0,10
+test,Vietnam Journal of Otorhinolaryngology - Head and Neck Surgery,"Khoa học y, dược",1.0,3
+test,Vietnam Journal of Science and Technology,Khoa học kỹ thuật và công nghệ,0.5,2
+test,Vietnam Journal of Science and Technology/Science and Technology,Khoa học kỹ thuật và công nghệ,1.0,3
+test,Vietnam Journal of Science and Technology/Science and Technology,Khoa học nông nghiệp,0.0,1
+test,Vietnam Journal of Science and Technology/Science and Technology,Khoa học tự nhiên,1.0,1
+test,Vietnamese Journal of Radiology and Nuclear Medicine,Khoa học tự nhiên,0.0,1
+test,Vietnamese Journal of Radiology and Nuclear Medicine,"Khoa học y, dược",1.0,24
+test,Vinh University Journal of Science,Khoa học tự nhiên,0.0,1
+test,Y HOC TP HO CHI MINH,Khoa học kỹ thuật và công nghệ,1.0,1
+test,Y HOC TP HO CHI MINH,Khoa học tự nhiên,0.0,1
+test,Y HOC TP HO CHI MINH,Khoa học xã hội,0.0,1
+test,Y HOC TP HO CHI MINH,"Khoa học y, dược",1.0,15
+test_unseen,Journal of Science and Technology in Civil Engineering (JSTCE) - HUCE,Khoa học kỹ thuật và công nghệ,0.9580838323353293,334
+test_unseen,Journal of Science and Technology in Civil Engineering (JSTCE) - HUCE,Khoa học nhân văn,0.3333333333333333,3
+test_unseen,Journal of Science and Technology in Civil Engineering (JSTCE) - HUCE,Khoa học tự nhiên,0.35714285714285715,28
+test_unseen,Journal of Science and Technology in Civil Engineering (JSTCE) - HUCE,Khoa học xã hội,0.7428571428571429,35
+test_unseen,Quản lý Nhà nước,Khoa học kỹ thuật và công nghệ,0.75,4
+test_unseen,Quản lý Nhà nước,Khoa học nhân văn,0.2,5
+test_unseen,Quản lý Nhà nước,Khoa học nông nghiệp,0.6,5
+test_unseen,Quản lý Nhà nước,Khoa học tự nhiên,0.25,4
+test_unseen,Quản lý Nhà nước,Khoa học xã hội,0.9658792650918635,381
+test_unseen,Quản lý Nhà nước,"Khoa học y, dược",0.0,1
+test_unseen,VietNam Military Medical Unisversity,Khoa học kỹ thuật và công nghệ,0.5,6
+test_unseen,VietNam Military Medical Unisversity,Khoa học nhân văn,0.0,1
+test_unseen,VietNam Military Medical Unisversity,Khoa học tự nhiên,0.6060606060606061,33
+test_unseen,VietNam Military Medical Unisversity,Khoa học xã hội,0.2857142857142857,7
+test_unseen,VietNam Military Medical Unisversity,"Khoa học y, dược",0.9688385269121813,353

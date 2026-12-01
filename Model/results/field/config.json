@@ -1,0 +1,54 @@
+{
+  "smoke": false,
+  "fields": {
+    "1": "Khoa học tự nhiên",
+    "2": "Khoa học kỹ thuật và công nghệ",
+    "3": "Khoa học y, dược",
+    "4": "Khoa học nông nghiệp",
+    "5": "Khoa học xã hội",
+    "6": "Khoa học nhân văn"
+  },
+  "parameters": {
+    "seed": 42,
+    "tfidf": {
+      "max_features": 20000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "sublinear_tf": true,
+      "norm": "l2",
+      "use_idf": true,
+      "smooth_idf": true
+    },
+    "svm_c": [
+      0.1,
+      1,
+      10
+    ],
+    "knn_k": [
+      3,
+      5,
+      7,
+      11
+    ],
+    "mlp": {
+      "hidden_layer_sizes": [
+        128
+      ],
+      "activation": "relu",
+      "solver": "adam",
+      "learning_rate_init": 0.001,
+      "batch_size": 256,
+      "alpha": 0.0001
+    },
+    "mlp_epochs": 100,
+    "mlp_patience": 10,
+    "mlp_min_delta": 0.0001,
+    "smoke_rows_per_field": {
+      "train": 150,
+      "other": 40
+    }
+  }
+}

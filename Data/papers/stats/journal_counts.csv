@@ -1,0 +1,266 @@
+﻿journal_slug,journal_name,train,valid,test,test_unseen
+S4210225430,Tạp chí Y học Việt Nam,262,31,42,0
+S4210240506,Tạp chí Y học Cộng đồng,288,27,41,0
+S4210180384,TNU Journal of Science and Technology,448,66,63,0
+S4210201912,Tạp chí Khoa học,417,33,53,0
+S4210231016,Tạp chí Nghiên cứu Y học,276,37,41,0
+S7407063085,Tạp chí Giáo chức,272,42,28,0
+S4387285546,Tạp chí Y Dược học Cần Thơ,292,31,36,0
+S4210211333,Dong Thap University Journal of Science,345,54,48,0
+S5406938999,Tạp chí Y học Dự phòng,243,47,37,0
+S4210234087,Journal of 108 - Clinical Medicine and Phamarcy,287,31,42,0
+S4210169719,Can Tho University Journal of Science,536,80,59,0
+S4220651403,Tạp chí Khoa học và Công nghệ Lâm nghiệp,568,68,67,0
+S5407055912,Tạp chí Điện tử về Nông nghiệp và Môi trường,587,54,58,0
+S4387288674,Quản lý Nhà nước,0,0,0,400
+S4210184742,Journal of Hydro-meteorology,539,70,73,0
+S4387281822,VietNam Military Medical Unisversity,0,0,0,400
+S4387290390,Tạp chí Khoa học Trường Đại học Mở Hà Nội,340,37,37,0
+S2764545194,HUE UNIVERSITY JOURNAL OF SCIENCE ECONOMICS AND DEVELOPMENT,431,65,62,0
+S7407059066,Journal of Finance & Accounting Research,179,19,22,0
+S4210231760,Tạp chí Vật liệu & Xây dựng - Bộ Xây dựng,501,64,52,0
+S4210232880,HUE UNIVERSITY JOURNAL OF SCIENCE SOCIAL SCIENCES AND HUMANITIES,272,45,35,0
+S4387288352,TẠP CHÍ KHOA HỌC TRƯỜNG ĐẠI HỌC QUỐC TẾ HỒNG BÀNG,265,46,31,0
+S7407063149,Tạp chí điện tử tiếng việt,185,30,22,0
+S2764531453,Tạp chí Khoa học Xã hội và Nhân văn (VNU Journal of Social Sciences and Humanities),266,34,32,0
+S4220651663,Journal of Science and Technology,306,33,38,0
+S4387288866,Tạp chí Y học Quân sự,207,35,26,0
+S5407045228,Tạp chí Y học lâm sàng Bệnh viện Trung Ương Huế,185,25,21,0
+S4387288310,Tạp chí Kinh tế và Phát triển,142,14,15,0
+S4210221253,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KINH TẾ VÀ QUẢN TRỊ KINH DOANH,153,22,22,0
+S4210232482,Vietnamese Journal of Radiology and Nuclear Medicine,173,19,25,0
+S4210169966,Journal of Military Science and Technology,405,50,48,0
+S4210233885,SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY,248,32,33,0
+S4210217338,Y HOC TP HO CHI MINH,169,23,18,0
+S4210217432,Journal of Science and Technology - IUH,273,27,44,0
+S4210227382,Journal of Thu Dau Mot University,243,31,30,0
+S7407066100,Tạp chí Tổ chức nhà nước,131,12,15,0
+S4210222453,Journal of Science and Technology in Civil Engineering (JSTCE) - HUCE,0,0,0,400
+S7407067052,Tạp chí Nghiên cứu Triết học,214,29,29,0
+S4210231571,Tạp chí Khoa học và công nghệ nông nghiệp Trường Đại học Nông Lâm Huế,293,49,32,0
+S7407075315,Tạp chí Khoa học và Công nghệ - Trường Đại học Quảng Bình,200,19,38,0
+S4210175513,Tạp chí Phụ sản,127,12,17,0
+S5407045227,Tạp chí Y Dược Huế,147,15,13,0
+S4210208760,Tạp chí Khoa học Đo đạc và Bản đồ,241,36,33,0
+S4387289709,Tạp chí Khoa học - Công nghệ Thủy Sản Trường Đại học Nha Trang,313,38,46,0
+S4404677812,Tạp chí Công nghệ Ngân hàng,90,16,12,0
+S7407066461,Tạp chí Khoa học Kiến trúc & Xây dựng,222,28,25,0
+S4387288095,Accounting and Auditing Journal,88,9,6,0
+S4404677343,Political Theory Journal,87,11,19,0
+S4210197424,Tạp chí Khoa học Điều dưỡng,91,12,16,0
+S4210208582,Vietnam Journal of Diabetes and Endocrinology,92,15,6,0
+S4387279864,Tạp chí Khoa học Thương mại,85,3,11,0
+S4210221028,Tạp chí Nghiên cứu Tài chính - Marketing,71,9,5,0
+S4210227494,The Transport and Communications Science Journal,223,27,33,0
+S4387280878,Tạp chí Dinh dưỡng và Thực phẩm,125,10,15,0
+S5407045226,Tạp chí Kinh tế - Luật và Ngân hàng,79,7,10,0
+S5407026021,Hoa Binh University Journal of Science and Technology,116,13,7,0
+S4210230054,The University of Danang - Journal of Science and Technology,143,14,14,0
+S4210220667,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KHOA HỌC XÃ HỘI,94,14,9,0
+S4387291212,Viet Nam Journal of Traditional Medicine and Pharmacy,95,6,9,0
+S4210234217,Tạp chí Phẫu thuật và Tim mạch và Lồng ngực Việt Nam,63,14,9,0
+S4387285528,Tay Nguyen Journal of Science,107,15,15,0
+S4404669465,Tạp chí Việt Nam Hội nhập.,66,7,10,0
+S4387286932,Tạp chí Khoa học Đại học Văn Hiến,138,10,14,0
+S7407063784,Phát triển bền vững Vùng,73,16,11,0
+S4387290402,Tạp chí Truyền nhiễm Việt Nam,69,6,7,0
+S4404662412,Tạp chí Y Dược Thái Bình,75,8,11,0
+S7407066090,Tạp chí Khoa học và Công nghệ Thủy lợi,142,23,15,0
+S4387287033,Tạp chí điện tử Khoa học và Công nghệ Giao thông,102,19,21,0
+S4210197695,VNU Journal of Foreign Studies,169,14,10,0
+S4210194977,HUE UNIVERSITY JOURNAL OF SCIENCE NATURAL SCIENCE,141,25,13,0
+S4210191754,Vietnam Journal of Endolaparoscopic Surgery,69,4,10,0
+S4210182131,Tập san Khoa học và kỹ thuật trường Đại học Bình Dương,73,6,7,0
+S4404676643,Tạp chí Khoa học Tài nguyên và Môi trường,113,11,15,0
+S4210236159,Tạp chí Nghiên cứu dân tộc,86,13,15,0
+S4210193207,Tạp chí Y học Thảm hoạ và Bỏng,62,7,6,0
+S7407066509,Tạp chí Sinh hoạt lý luận,46,4,6,0
+S7407067950,Tạp chí Thông tin khoa học lý luận chính trị - Những vấn đề lý luận phục vụ lãnh đạo,53,10,8,0
+S4306531574,Tạp chí Phát triển Khoa học và Công nghệ,132,18,21,0
+S7407063799,Nghiên cứu Địa lý nhân văn,86,17,10,0
+S4210205708,Technical Education Science/Giáo dục Kỹ thuật,141,8,18,0
+S4404664161,Tạp chí Khoa học Đại học Công Thương.,116,16,18,0
+S5407054380,Tạp chí Khoa học Công nghệ Hàng hải,136,10,14,0
+S4210178002,Dalat University Journal of Science,106,11,5,0
+S4387280079,Tạp chí Khoa học,87,13,13,0
+S5407055458,Tạp chí Xây dựng và Đô thị,103,11,15,0
+S4210234728,Journal of Health and Development Studies,60,8,5,0
+S7407066645,Tạp chí Nghiên cứu khoa học – Đại học Sao Đỏ,92,6,6,0
+S4306532832,Thông tin Khoa học xã hội,59,3,6,0
+S4306531575,Tạp chí Tâm lý học,53,4,6,0
+S4210197191,Tạp chí Nhi khoa,69,8,4,0
+S4387289742,Pham Ngoc Thach Journal of Medicine and Pharmacy,62,8,4,0
+S4387281050,Tạp chí Da liễu học Việt Nam,66,6,10,0
+S4387289186,Tạp chí Khoa học Kiểm sát,39,6,9,0
+S4210203562,Tạp chí Nghiên cứu và Thực hành Nhi khoa,46,6,9,0
+S4404663121,Tạp chí Khoa học Lâm nghiệp,118,10,18,0
+S4387289995,Tạp chí Khoa học và Công nghệ Trường Đại học Hùng Vương,67,3,10,0
+S4387281364,VNU JOURNAL OF ECONOMICS AND BUSINESS,41,6,7,0
+S4404676281,Tạp chí Khoa học,89,9,11,0
+S4387282944,Tạp chí Khoa học Ngoại ngữ,107,18,11,0
+S4387284737,Journal of Science and Technology - HaUI,99,11,15,0
+S5407052025,Journal of Construction,98,15,8,0
+S4210200270,Petrovietnam Journal,89,19,11,0
+S4387287295,Tạp chí Nghiên cứu Khoa học và Phát triển,59,4,5,0
+S5407052273,Journal of Science and Education,49,5,3,0
+S4210181667,TẠP CHÍ KHOA HỌC ĐẠI HỌC MỞ THÀNH PHỐ HỒ CHÍ MINH - KỸ THUẬT VÀ CÔNG NGHỆ,91,6,7,0
+S4387279012,Tạp chí Khoa học Biến đổi khí hậu,82,8,10,0
+S4387280251,JOURNAL OF CONTROL VACCINES AND BIOLOGICALS,55,4,8,0
+S4387288677,Tạp chí Y Dược Thực hành 175,36,6,6,0
+S7407075922,Tạp chí Y Dược Đại học Y Khoa Vinh,40,3,3,0
+S7407067619,Tạp chí Lãnh đạo và Chính sách,31,8,0,0
+S4210218934,Tạp chí Sinh lý học Việt Nam,41,5,5,0
+S7407065995,Tạp chí Khoa học xã hội Thành phố Hồ Chí Minh,47,4,4,0
+S4210208121,Nghiên cứu Tôn Giáo,54,5,6,0
+S4387285508,Tạp chí Khoa học và Công nghệ nhiệt đới,72,4,12,0
+S5407056413,Journal of Science and Development Economics,40,4,12,0
+S4210207723,Journal of Science Social Science,57,5,4,0
+S5406993911,Tạp chí Khoa học HUFLIT,47,10,9,0
+S4387288288,TẠP CHÍ PHÒNG CHỐNG BỆNH SỐT RÉT VÀ CÁC BỆNH KÝ SINH TRÙNG,34,5,4,0
+S7407066058,Tạp chí Khoa học - Trường Đại học Thủ đô Hà Nội: Khoa học Xã hội và Giáo dục,38,5,8,0
+S7407066652,"Nghiên cứu Con người (nay là Tạp chí Nghiên cứu Con người, Gia đình và Giới)",23,5,5,0
+S4306533328,Triết học,52,2,3,0
+S4390296993,Tạp chí Khoa học Lạc Hồng,35,5,4,0
+S5406938956,TẠP CHÍ KINH TẾ - CÔNG NGHIỆP,34,3,4,0
+S7407057650,Tap chi Moi truong,55,4,7,0
+S7407066795,TẠP CHÍ PHÁP LUẬT VÀ THỰC TIỄN,23,6,2,0
+S4363606363,JOURNAL OF ETHNIC MINORITIES RESEARCH,28,3,5,0
+S4387285036,Tạp chí Tim Mạch Học Việt Nam,26,6,3,0
+S4387997772,Tạp chí Nghiên cứu Dược và Thông tin Thuốc,27,5,4,0
+S4210178456,Journal of Science Educational Science,25,2,1,0
+S4210220350,Vietnam Journal of Marine Science and Technology,40,7,13,0
+S4404669083,Tạp chí Nghiên cứu Sân khấu và điện ảnh,61,14,9,0
+S5407051615,Tạp chí Khoa học Đại học Đại Nam,38,1,4,0
+S4210237149,HUE UNIVERSITY JOURNAL OF SCIENCE TECHNIQUES AND TECHNOLOGY,46,8,7,0
+S4387290513,Tạp chí Khoa học Đại học Đông Á,29,6,5,0
+S7407075220,Tạp chí Khoa học - Trường Đại học Sư phạm TP Hồ Chí Minh,34,2,3,0
+S4306531571,Tạp chí Khoa học và Công Nghệ,45,5,6,0
+S4210198440,Journal of Asian Business and Economic Studies,17,1,0,0
+S4387291213,Vietnam Journal of Otorhinolaryngology - Head and Neck Surgery,21,3,3,0
+S7407056500,Tạp chí Nghiên cứu khoa học kiểm toán,13,1,5,0
+S7407055535,Journal of Traditional and Development,23,1,3,0
+S4210215873,Khoa Học Công Giáo và Đời Sống,55,4,9,0
+S7407075750,Tạp chí Phòng cháy và chữa cháy điện tử,27,5,6,0
+S7407054018,Journal of Science Technology and Engineering Mien Tay Construction University,41,1,7,0
+S4210192796,PROCEEDINGS,17,3,1,0
+S5407050283,Tạp chí Khoa học Trường Đại học Trưng Vương,21,3,1,0
+S4404677143,Tạp chí Công nghiệp Kinh tế và Quản lý,13,1,3,0
+S4210189059,Journal of Science and Technology on Information security,28,7,6,0
+S7407058006,Tạp chí Kinh tế và Ngân hàng châu Á,15,2,3,0
+S4210186260,Tạp chí Quản Lý Kinh tế,15,1,2,0
+S4210189557,Journal on Information Technologies & Communications,41,3,2,0
+S5407056480,Tạp Chí Khoa Học - Đại Học Cửu Long,20,5,1,0
+S4210173628,Journal of Clinical Medicine- Hue Central Hospital,14,2,1,0
+S7407065422,Tạp chí Ngôn ngữ và Đời sống,39,8,6,0
+S2764909137,Vietnam Journal of Science and Technology/Science and Technology,39,8,5,0
+S7407065934,Tạp chí Khoa học thể thao,14,3,4,0
+S7407059366,Tạp chí Khoa học Quản lý và Kinh tế,16,3,2,0
+S4210206533,VNU Journal of Science Legal Studies,14,1,0,0
+S7407066319,Tạp chí Khoa học- Trường Đại học Phú Yên,22,3,5,0
+S4210240690,Journal of Asian Business and Economic Studies,13,3,0,0
+S4404674452,Tạp chí Khoa học pháp lý Việt Nam.,9,5,3,0
+S5407054009,SCIENTIFIC JOURNAL OF TAN TRAO UNIVERSITY,23,2,3,0
+S7407057693,Tạp chí Khoa học và Công nghệ Y Dược,17,3,2,0
+S4387281087,TRA VINH UNIVERSITY JOURNAL OF SCIENCE,28,4,0,0
+S5407050282,Tạp chí Sức khỏe và Lão hóa,12,2,1,0
+S5407054809,Journal of Science - Vietnam Women s Academy,13,0,0,0
+S5407045224,Tạp chí Nghiên cứu Chính sách và Phát triển,13,0,1,0
+S7407064192,Tạp chí Triết học,14,3,2,0
+S7407059661,Tạp chí khoa học Chăn nuôi và Thú y,32,6,3,0
+S4210224456,VNU Journal of Science Policy and Management Studies,8,0,1,0
+S5406966112,Tạp chí Khoa học tiêu hóa Việt Nam,10,2,0,0
+S7407078155,Tạp chí Khoa học Trường Đại học Bà Rịa - Vũng Tàu,15,4,1,0
+S7407076298,Tạp chí Khoa học Trường Đại học Phan Thiết,13,3,1,0
+S5407053403,Tạp chí Khoa học Trường Đại học Hồng Đức,8,5,0,0
+S7407066716,Tạp chí Khoa học và công nghệ - Trường Đại học Thành Đông,13,1,2,0
+S7407078488,Tạp chí Khoa học và Công nghệ Trường Đại học Phạm Văn Đồng,21,0,4,0
+S4210231889,Ministry of Science and Technology Vietnam,24,0,1,0
+S4210199259,HUE UNIVERSITY JOURNAL OF SCIENCE EARTH SCIENCE AND ENVIRONMENT,25,1,1,0
+S4210174827,Heavy metals and arsenic concentrations in water agricultural soil and rice in Ngan Son district Bac Kan province Vietnam,23,2,3,0
+S4210207448,VNU Journal of Science Medical and Pharmaceutical Sciences,14,3,1,0
+S7407068027,Tạp chí Triết học và Đời sống,11,2,2,0
+S4387288940,Vietnam Institute for Building Science and Technology,23,1,3,0
+S7407059314,Tạp chí Địa chất,16,2,1,0
+S7407067156,Tạp chí Khoa học và Công nghệ- Đại học Công nghệ Đồng Nai,12,3,1,0
+S2764858707,Journal of Vietnamese Environment,15,3,6,0
+S4387282418,Journal of Science and Technique,22,2,4,0
+S4210197631,VNU Journal of Science Earth and Environmental Sciences,17,3,1,0
+S7407064480,Tạp chí Trắc địa - Bản đồ,12,3,0,0
+S4210196343,VNU Journal of Science Natural Sciences and Technology,15,1,1,0
+S5407045230,Journal of Measurement Control and Automation,13,4,2,0
+S7407068126,Tạp chí Khoa học và Công nghệ Cần Thơ,9,0,2,0
+S4210206864,Vietnam Journal of Biotechnology,14,0,0,0
+S7407065155,Journal of Science & Technology University of Economics - Technology for Industries,10,0,1,0
+S7407066966,Tạp chí Khoa học Đại học Hạ Long,11,0,1,0
+S4210209181,VNU Journal of Science Education Research,5,1,0,0
+S4387283774,HPU2 Journal of Science Natural Sciences and Technology,9,0,0,0
+S4210221599,Tạp chí Y tế Công cộng,3,0,1,0
+S4404664802,Tạp chí Châm cứu Việt Nam,6,0,0,0
+S4210205636,Science and Technology Development Journal,11,1,0,0
+S4210202888,Vietnam Journal of Science and Technology,10,1,2,0
+S4210176517,VNU Journal of Science Economics and Business,1,0,1,0
+S4220650867,Journal of Forestry Science and Technology,2,2,2,0
+S4387288619,Tạp chí Khoa học và Đào tạo Ngân hàng,7,0,0,0
+S7407058698,Tạp chí Dân tộc học và Tôn giáo học,8,0,1,0
+S7407067557,Tạp chí điện tử Khoa học và Công nghệ QUI,5,0,3,0
+S4210204035,Tạp chí Thư Viện Việt Nam,4,0,0,0
+S7407090028,Khoa học Dữ liệu và Trí tuệ Nhân tạo châu Á,4,1,0,0
+S4210170044,Tạp chí Thông tin và Tư liệu,0,0,0,0
+S4306533580,Tuvanmobifone.com,2,0,0,0
+S7407056383,VLUTE JOURNAL OF SCIENCE,5,0,0,0
+S7407056754,TTU Journal of Science,3,0,0,0
+S4210182386,Tạp chí Chính sách y tế,1,0,0,0
+S7407122442,Tạp chí Khoa học Quốc tế AGU,6,0,0,0
+S4387287224,Journal of International Economics and Management,1,1,0,0
+S4306539310,Икономически изследвания,2,1,0,0
+S2764365271,Journal of Computer Science and Cybernetics,3,0,0,0
+S5407052274,Journal of Scientific training and Sports coaching,1,0,1,0
+S4210219480,TAP CHI SINH HOC,1,1,1,0
+S4210177069,Tạp chí Khoa học Công nghệ Xây dựng (KHCNXD) - ĐHXDHN,3,0,1,0
+S4210196393,Science & Technology Development Journal - Engineering and Technology,3,0,0,0
+S4386621737,European Journal of Physical Education and Sport Science,0,0,0,0
+S4404675772,Tạp chí Khoa học Công nghệ Chăn nuôi,1,1,0,0
+S4210205832,Tạp chí Nghiên cứu Lịch sử,1,1,0,0
+S4210210201,Via Tourism Review,1,1,0,0
+S4210214620,Beteunam yeon-gu/Be'teu'nam yeon'gu/Beteunam yeongu,2,0,0,0
+S4387283171,Vinh University Journal of Science,1,0,1,0
+S5406993905,Tạp chí thần kinh học Việt Nam,2,0,0,0
+S4404675109,Tạp chí Sức khỏe Nội tiết.,3,0,0,0
+S5407053402,Tạp chí Khoa học Trường Đại học Hồng Đức,3,0,0,0
+S7407059576,Journal of Nigeria Languages’ Studies (NILAS),3,0,0,0
+S2764782618,OGIRISI a New Journal of African Studies,1,1,0,0
+S4306512350,hotroviettel.net,0,1,0,0
+S4210188557,SPAFA Journal,0,0,0,0
+S4210220839,Journal of Medicine and Pharmacy,0,0,0,0
+S4394736324,African Journal of Politics and Administrative Studies,2,0,0,0
+S5407051011,Tạp chí Khoa học Nông nghiệp Việt Nam,1,0,0,0
+S5407050872,Journal of Scientific training and Sports coaching,1,0,0,0
+S7407056568,Tạp chí Sức khỏe Việt,1,0,0,0
+S7407057623,Pollution and Diseases,0,1,0,0
+S4306494056,민족문화,1,0,0,0
+S2738697879,Journal of Southeast Asian American Education and Advancement,0,0,0,0
+S2764651184,Ajou Law Review,0,0,0,0
+S4210228857,동남아연구,0,0,0,0
+S4210186512,Articulando e Construindo Saberes,1,0,0,0
+S4210221716,Linguistica Brunensia,1,0,0,0
+S4210236731,Science and Technology Development Journal - Natural Sciences,0,0,0,0
+S4210237471,Science & Technology Development Journal - Economics - Law and Management,0,0,0,0
+S4210175051,Ethnomusicology,1,0,0,0
+S4306556306,科技信息,1,0,0,0
+S4306529123,"SAPIENTIA GLOBAL JOURNAL OF ARTS, HUMANITIES AND DEVELOPMENT STUDIES",0,0,0,0
+S4210206030,IKENGA International Journal of Institute of African Studies,0,1,0,0
+S4387282869,Academy of Social Sciences s VSSR,0,0,0,0
+S2764794760,The USV Annals of Economics and Public Administration,0,0,0,0
+S141665667,Zoosystema,0,0,0,0
+S4210223590,Science & Technology Development Journal - Social Sciences & Humanities,1,0,0,0
+S5407004869,TẠP CHÍ KHOA HỌC NGÔN NGỮ VÀ VĂN HÓA,0,1,0,0
+S5406966166,Tạp chí Ung thư học Việt Nam,1,0,0,0
+S4210182007,Conhecimento & Diversidade,0,0,0,0
+S4210181739,International Journal of Multidisciplinary Research and Growth Evaluation,0,0,0,0
+S5407056431,JOURNAL OF SCIENCE AND DEVELOPMENT ECONOMICS,0,0,0,0
+S4210168099,Journal of Science Quy Nhon University,0,0,0,0
+S7407058850,Tạp chí Khoa học và Công nghệ Trường Đại học Công nghệ Đông Á,0,0,0,0
+S4210208581,Journal of Science and Technology of Metal,1,0,0,0
+S4387284420,International Journal of Kannada Research,1,0,0,0
+S4210212897,UED Journal of Social Sciences Humanities and Education,0,1,0,0
+S7407090027,Khoa học Xã hội Nhân văn và Chính sách châu Á,1,0,0,0

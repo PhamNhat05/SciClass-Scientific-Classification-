@@ -1,0 +1,8 @@
+﻿,train,valid,test,test_unseen
+1 Khoa học tự nhiên,4000,500,500,65
+2 Khoa học kỹ thuật và công nghệ,4000,500,500,344
+"3 Khoa học y, dược",4000,500,500,354
+4 Khoa học nông nghiệp,1888,236,236,5
+5 Khoa học xã hội,4000,500,500,423
+6 Khoa học nhân văn,2296,287,287,9
+Tổng,20184,2523,2523,1200

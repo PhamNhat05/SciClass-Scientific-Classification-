@@ -1,0 +1,18 @@
+{
+  "parameters": {
+    "seed": 42,
+    "news_test_per_group": 2000
+  },
+  "labels": [
+    "news:0",
+    "news:1",
+    "news:2",
+    "news:3",
+    "paper:1",
+    "paper:2",
+    "paper:3",
+    "paper:4",
+    "paper:5",
+    "paper:6"
+  ]
+}
